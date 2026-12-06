@@ -54,6 +54,50 @@ The model:
 
 ---
 
+## Language bank (Randy field dump — Dec 6, 2026)
+
+Canonical 7 Steps wording confirmed. Phrases below are sorted from Randy’s voice notes. Borderline lines noted.
+
+### Step 1 — Goals
+
+| Level | Exact language |
+|---|---|
+| **Behavior** | “I’m too busy.” · “Don’t have time to get around to it yet.” · “I’ll do it when I can.” |
+| **Capability** | “This is complicated.” · “I’m not sure exactly what you want.” · “How am I supposed to know what it’s gonna cost to pay for my kids’ cars and universities and weddings and how much money I need for retirement?” · “This is just too complicated.” · “I don’t know what my average size account is.” |
+| **Beliefs** | *(thin so far — “too complicated” can hide “this won’t be worth the effort”)* |
+| **Identity** | *(gap — listen for “I’m not a million-dollar producer / that’s not who I am”)* |
+
+**Wrong fix watch:** Mindset pep talk when they say “I’ll do it when I can” (Behavior). Or dumping a longer goals workbook when they say “I don’t know my average account size” (Capability — they need a simple method, not more pressure).
+
+### Step 3 — Prospecting / appointments
+
+| Level | Exact language |
+|---|---|
+| **Behavior** | “I was planning to make calls, but I got slammed.” · “I had a client problem I had to fix.” |
+| **Capability** | “I just want to send an email and tell them I’m gonna call before I call so they’re ready.” *(method / sequence gap — may also mask Belief)* |
+| **Beliefs** | “Cold call doesn’t work.” |
+| **Identity** | “Hey man, this is just not me. I’m more of a networker.” |
+
+**Wrong fix watch:** Another BSAS script when they say “I’m more of a networker” (Identity). More accountability when they say “cold call doesn’t work” (Beliefs).
+
+### Step 4 — RHI (warm introductions)
+
+| Level | Exact language |
+|---|---|
+| **Behavior** | “I think I need to do more work on their account before I…” *(delay pattern — often Belief dressed as process)* |
+| **Capability** | “I don’t know who they know.” |
+| **Beliefs** | “I don’t want to impose on my clients.” · “I need to do more work on their account before I [have the right to ask].” |
+| **Identity** | “I’m just not comfortable asking.” |
+
+**Wrong fix watch:** RHI script drills when the real line is “I don’t want to impose” (Beliefs) or “not comfortable asking” (Identity). Research homework when they already know the clients but won’t ask (Beliefs).
+
+### Bank gaps to fill later
+- Step 1 Beliefs + Identity quotes
+- Step 3 clearer Capability freeze/gatekeeper lines
+- Steps 2, 5, 6, 7 still empty
+
+---
+
 ## The four levels (producer edition)
 
 | Level | Language cue | Diagnostic question | Wrong fix | Right fix |
