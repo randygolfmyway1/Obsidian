@@ -9,10 +9,10 @@
 | Asset | Location |
 |---|---|
 | Producer PDF worksheet | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem-Worksheet.pdf` |
-| PowerPoint deck (17 slides) | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem.pptx` |
+| PowerPoint deck (22 slides) | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem.pptx` |
 | Google Drive PDF | https://drive.google.com/file/d/1zl7Yfz8dQt35ivT9METinCnmgKEvh-fd/view |
-| Google Drive PPTX | https://docs.google.com/presentation/d/1YRiToFkO-Sfbs0H9AspF_rgrh79FtkUk/edit |
-| Google Slides (editable) | https://docs.google.com/presentation/d/1NsdVum3an31KUxfuu4_qFWr2GkUBmaFT9WPkFtPHPio/edit |
+| Google Drive PPTX (v2) | https://docs.google.com/presentation/d/1kA8yFSr4kkN35vmBPfHJwMLgCKzFFgR4/edit |
+| Google Slides v2 (expanded logical levels) | https://docs.google.com/presentation/d/1iseJWfeao5Wmeo2JBwTwp5P5xG6ufwbb3zzfYZcm8qg/edit |
 
 **Spine:** 7 Steps to 7 Figures + Dilts Behavior → Capability → Beliefs → Identity  
 **Seed Steps for live examples:** 1 Goals · 3 Prospecting · 4 RHI
