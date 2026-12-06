@@ -47,83 +47,107 @@ Producer: **Yes.** That was the belief change. Behavior followed.
 
 **Teaching point:** The labels are useless until people can *feel* each level. Most producers hear “Purpose / Identity / Beliefs” as jargon. Our job is to put **meaning** under every word — so they can hear themselves on the stack.
 
+
+### Dilts language (source of truth for labels)
+Primary source: Robert B. Dilts, [A Brief History of Logical Levels](https://www.nlpu.com/Articles/LevelsSummary.htm) (NLPU) · also [Logical Level Alignment](https://www.nlpu.com/Articles/LevelsAlignment.htm).
+
+**Dilts cascade rule (quote):** “The function of each level is to synthesize, organize and direct the interactions on the level below it. Changing something on an upper level would necessarily ‘radiate’ downward, precipitating change on the lower levels. Changing something on a lower level could, but would not necessarily, affect the upper levels.”
+
+**Dilts ABC’s of NLP:** Am (Identity) · Believe (Beliefs & Values) · Capable (Capabilities) · Do (Behavior) · Environment
+
+**Dilts Neuro-Logical Levels (our teaching names in parentheses)**
+
+| Dilts level | Dilts gloss | Dilts question | Dilts function (from his prose) |
+|---|---|---|---|
+| Spiritual → we teach **Purpose** | Vision & Purpose | For Whom? For What? | Sense of the larger system you belong to; vision, meaning, purpose for actions / role |
+| **A** Identity | Who I Am | Who? | Role & mission — the *who* behind why/how/what/where/when |
+| **B** Beliefs & Values | Belief system — Values and Meanings | Why? | Motivation & permission; how events are given meaning; core of judgment |
+| **C** Capabilities | Strategies and States | How? | Maps & plans — skills/strategies that select and direct behavior |
+| **D** Behavior | Specific Behaviors | What? | Actions & reactions — what you do within the environment |
+| **E** Environment | External Context | Where? When? | Constraints & opportunities — shared when/where context |
+
+**Note for Randy’s room:** We say **Purpose** (not “Spirit”) — same Dilts slot: *For Whom? For What?* / Vision & Purpose / belonging to a larger system.
+
+**Dilts alignment prompts (from his Level Alignment worksheet)** — use these when people only have empty jargon:
+- Environment: “When and where… external context?”
+- Behavior: “What specifically will I do?”
+- Capabilities: “How will I carry that out? What capabilities?”
+- Beliefs & Values: “Why those capabilities? What do I value? What do I believe?”
+- Identity: “Who am I when I act this way? What kind of person am I being called to become? What is my mission?”
+- Purpose / larger system: “Who else am I serving? What vision am I pursuing?”
+
 **Visual:** Vertical stack — Purpose at top, Environment at bottom.
 
 ### Meaning bank (teach one level at a time — not a table dump)
 
-#### Environment — “The water you swim in”
-- **Question:** Where / when / with whom?
-- **Lived meaning:** The room, calendar, tools, people, noise, and constraints that make action easy or impossible. Not motivation — **setup**.
-- **It is:** An open calendar block, a dialable list, a closed door, a gym bag by the door, kids asleep, CRM logged in.
+#### Environment — Dilts: *External Context* · Where? When? · Constraints & Opportunities
+- **Dilts:** Shared environment = *when* and *where* operations happen. Environmental factors determine the **context and constraints** under which people operate (and what people create into that environment).
+- **Our lived meaning:** The water you swim in — room, calendar, tools, people, noise. Not motivation — **setup**.
+- **It is:** Open calendar block · dialable list · closed door · gym bag by the door · CRM logged in.
 - **It is not:** “I should want it more.” Environment is logistics, not character.
-- **Healthy:** Context supports the action without a daily fight.
 - **Blocked feel:** “I never get a clean shot at this.”
 - **Producer hear:** “Open office — I can’t call.” · “Phone’s buried.” · “No list ready.”
-- **Life hear:** “Gym is 40 minutes away.” · “Kitchen full of junk.”
+- **Dilts prompt:** “When and where do I want to act…? What is the external context?”
 
-#### Behavior — “What actually happened”
-- **Question:** What am I doing / not doing?
-- **Lived meaning:** Observable action. Calendar truth. Did your hands and mouth do the thing — or not?
-- **It is:** Made the 20 dials. Sent the 5-Layer sequence. Asked for the intro. Wrote the service plan.
-- **It is not:** Intention, planning, “I was going to…,” research dressed as progress.
-- **Healthy:** The action shows up on schedule without a debate.
+#### Behavior — Dilts: *Specific Behaviors* · What? · Actions & Reactions
+- **Dilts:** What the person or organization **does** within the environment — patterns of work, interaction, communication; on the individual level: routines, habits, job-related activities. (“What I Do or have Done.”)
+- **Our lived meaning:** Calendar truth. Did your hands and mouth do the thing — or not?
+- **It is:** 20 dials · 5-Layer sent · intro asked · service plan written.
+- **It is not:** Intention. “I was going to…” Research dressed as progress.
 - **Blocked feel:** “I keep meaning to — and the week ends.”
 - **Producer hear:** “Got slammed.” · “Forgot.” · “I’ll do it when I can.”
-- **Life hear:** “Skipped again.” · “Didn’t open the laptop.”
+- **Dilts prompt:** “What specifically will I do in that context?”
 
-#### Capability — “Can I run the play under pressure?”
-- **Question:** How?
-- **Lived meaning:** Skill + strategy + process living in your nervous system — not a PDF on a shelf. The playbook you can execute when someone pushes back.
-- **It is:** BSAS when they stall. 5-Layer written and sequenced. RHI ask you can say out loud. A 3-day lift program you actually know.
-- **It is not:** Owning the tool while freezing in the moment. “I watched the video” ≠ Capability.
-- **Healthy:** Clear next move; reps make it smoother.
+#### Capabilities — Dilts: *Strategies and States* · How? · Maps & Plans
+- **Dilts:** Strategies, skills and capabilities by which you **select and direct** actions — *how* you generate and guide behaviors. Includes cognitive strategies (learning, memory, decision-making, creativity) that facilitate a behavior or task. (“What I am Capable of.”)
+- **Our lived meaning:** Can I run the play under pressure? Playbook in the nervous system — not a PDF on a shelf.
+- **It is:** BSAS when they stall · 5-Layer sequenced · RHI you can say out loud.
+- **It is not:** “I watched the video.” Freezing in the moment.
 - **Blocked feel:** “I don’t know what to say / do next.”
-- **Producer hear:** “I freeze at the gatekeeper.” · “Don’t know who they know.” · “This is complicated.”
-- **Life hear:** “I don’t know how to program a week of training.”
+- **Producer hear:** “I freeze at the gatekeeper.” · “This is complicated.”
+- **Dilts prompt:** “How will I carry out those behaviors? What capabilities do I have / need?”
 
-#### Beliefs & Values — “What’s true, and what wins the tradeoff”
-- **Question:** Why? What’s true? What’s important?
-- **Lived meaning (split them):**
-  - **Beliefs** = your map of reality. What you treat as true about how the world works (“cold call doesn’t work,” “they’ll hate being asked,” “this will get me seen and heard”).
-  - **Values** = what wins when two goods collide. Family vs. grind. Being liked vs. being useful. Comfort vs. growth. Values decide the tradeoff Beliefs argue about.
-- **It is:** “Outreach protects buyers from silence.” · “Consistency beats intensity.” · “Being seen and heard matters more than waiting to be discovered.”
-- **It is not:** A pep talk. Affirmations without evidence. Capability you refuse to use.
-- **Healthy:** Beliefs support the action; values make the tradeoff feel clean.
+#### Beliefs & Values — Dilts: *Belief system — Values and Meanings* · Why? · Motivation & Permission
+- **Dilts:** Values and beliefs provide the **motivation and guidelines** behind strategies and capabilities — *why* people do things the way they do. They provide the reinforcement (**motivation and permission**) that supports or inhibits particular capabilities and behaviors. “Values and beliefs determine how events are given meaning, and are at the core of judgment and culture.” (“What I Believe.”)
+- **Our lived meaning (keep them distinct in the room):**
+  - **Beliefs** = map of reality (“cold call doesn’t work,” “this gets me seen and heard”).
+  - **Values** = what wins the tradeoff (liked vs useful, comfort vs growth).
+- **It is:** “Outreach protects buyers from silence.” · “Being seen and heard matters.”
+- **It is not:** Pep talks. Affirmations without evidence.
 - **Blocked feel:** “I know how — I just can’t make myself.” (5-Layer story lives here.)
-- **Producer hear:** “Cold call doesn’t work.” · “I don’t want to impose.” · “People hate being interrupted.”
-- **Life hear:** “I’ll always quit.” · “I deserve this” (after stress spending).
-- **Coach test:** They have Environment + Behavior structure + Capability — and still stall. Ask: *What would have to be true for this to be worth doing?*
+- **Producer hear:** “Cold call doesn’t work.” · “I don’t want to impose.”
+- **Dilts prompts:** “Why those capabilities? What do I value? What do I believe?”
+- **Coach test:** Env + Behavior structure + Capability present — still stall → Beliefs/Values. *What would have to be true for this to be worth doing?*
 
-#### Identity — “Who this would make me”
-- **Question:** Who am I?
-- **Lived meaning:** The self-story that makes some actions feel natural and others feel like **betrayal of self**. Identity isn’t a job title on LinkedIn — it’s who you refuse to become, and who you’re proud to be.
-- **It is:** “I’m a trusted advisor who initiates hard conversations.” · “I’m someone who trains.” · “I’m building a 7-figure book.”
-- **It is not:** Fake bravado. A slogan you don’t believe. A Behavior checklist.
-- **Healthy:** The required action fits who you are — or who you’re becoming — so it doesn’t feel slimy.
-- **Blocked feel:** “That’s just not me.” Action feels like putting on the wrong skin.
-- **Producer hear:** “I’m more of a networker, not a hunter.” · “I’m not a pushy salesperson.” · “I’m just not comfortable asking.” · “I’m not a million-dollar producer.”
-- **Life hear:** “I’m not an athlete.” · “I’m not a disciplined person.”
+#### Identity — Dilts: *Who I Am* · Who? · Role & Mission
+- **Dilts:** Identity = the *who* behind the why/how/what/where/when. “Identity level processes involve people’s sense of **role and mission** with respect to their vision and the larger systems of which they are members.” Dilts also splits Identity into complementary forces: **ego** (survival, recognition, ambition) and **soul** (purpose, contribution, mission) — aligned when both pull the same way. (“What I Am.”)
+- **Our lived meaning:** Who this would make me — the self-story that makes some actions feel natural and others feel like **betrayal of self**.
+- **It is:** “Trusted advisor who initiates hard conversations.” · “I’m building a 7-figure book.”
+- **It is not:** LinkedIn title. Slogan you don’t believe. Behavior checklist.
+- **Blocked feel:** “That’s just not me.” Wrong skin.
+- **Producer hear:** “I’m a networker, not a hunter.” · “I’m not comfortable asking.”
+- **Dilts prompts:** “Who am I when I act this way? What kind of person am I being called to become? What is my mission?”
 - **Coach test:** Listen for **I am / I’m not**. Don’t prescribe call blocks to an Identity snag.
 
-#### Purpose — “For what — if this all works?”
-- **Question:** For what?
-- **Lived meaning:** The north star that makes the whole stack worth organizing. Not a poster slogan — the reason the book, the agency, the health, the marriage *exists*. Purpose answers: *If I got the result, what would that make possible that matters?*
-- **It is:** “So my family is free.” · “So I’m strong enough to play with my kids at 70.” · “So buyers aren’t left alone in silence with the wrong program.” · “So the agency outlives my grind.”
-- **It is not:** A revenue number alone. “Hit goal” without a human reason. Mission-speak you copied from someone else.
-- **Healthy:** Lower levels have a reason to realign. Hard days still point somewhere.
-- **Blocked feel:** “I don’t even know why I’m building this.” Effort feels hollow; Motivation dies after the first no.
-- **Producer hear:** “I don’t know why I’m building this book.” · “I’m just trying to keep up.”
-- **Life hear:** “I forgot what this was for.”
-- **Coach test:** If Purpose is fuzzy, Behavior becomes a random chore list. Reconnect Purpose → Goals (Step 1) before stacking tactics.
+#### Purpose — Dilts: *Spiritual / Vision & Purpose* · For Whom? For What?
+- **Dilts:** The level above Identity — perceptions of the **larger systems** to which you belong (“trans-mission”). Relates to a person’s sense of *for whom* or *for what* their actions are directed, “providing a sense of **vision, meaning and purpose** for their actions, capabilities, beliefs and role identity.” Alignment questions: “Who else am I serving? What is my mission? What vision am I pursuing?”
+- **Our teaching name:** **Purpose** (same slot — we don’t lead with “Spirit” in Mastermind).
+- **Our lived meaning:** If this all works — for what? The north star that makes the stack worth organizing.
+- **It is:** “So my family is free.” · “So buyers aren’t left in silence.” · “So the agency outlives my grind.”
+- **It is not:** Revenue number alone. Poster slogan. Copied mission-speak.
+- **Blocked feel:** “I don’t even know why I’m building this.” Hollow effort.
+- **Producer hear:** “I’m just trying to keep up.” · “I forgot what this was for.”
+- **Dilts prompts:** “Who else am I serving? What vision am I pursuing / representing?”
+- **Coach test:** Fuzzy Purpose → Behavior becomes a chore list. Reconnect Purpose → Goals (Step 1) before tactics.
 
 ### Teach sequence for Module 2
-1. Show the empty stack (six names) — “These are just words right now.”  
-2. Fill **Environment → Purpose** one level at a time with lived meaning (above).  
-3. Pause on **Beliefs vs Values** — most people mush them; keep them distinct.  
-4. Pause on **Identity vs Purpose** — Identity is who; Purpose is for what.  
-5. Bring back 5-Layer: Capability existed; Belief was empty of meaning until “seen and heard.”  
+1. Show Dilts’ empty stack (six names + his questions) — “These are just words until they mean something.”  
+2. Give **Dilts’ gloss** first (table above), then fill **Environment → Purpose** with lived meaning.  
+3. Pause on **Beliefs vs Values** — Dilts pairs them; we still separate map-of-truth vs tradeoff-winner in the room.  
+4. Pause on **Identity vs Purpose** — Dilts: Who? vs For Whom?/For What?  
+5. Quote Dilts’ radiate-down rule, then bring back 5-Layer: Capability existed; Belief lacked meaning until “seen and heard.”  
 
-**Outcome:** Audience can point to a level and say what it *means in their life*, not recite Dilts vocabulary.
+**Outcome:** Audience can use Dilts’ questions *and* say what each level means in their life — not empty NLP vocabulary.
 
 ---
 
