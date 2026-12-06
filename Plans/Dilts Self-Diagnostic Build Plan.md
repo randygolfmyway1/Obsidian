@@ -3,18 +3,54 @@
 **Audience:** Commercial insurance producers (self-serve) and coaches / agency owners (1:1s)  
 **Job:** Diagnose where someone is *actually* stuck on Dilts’ logical levels, then intervene at the snag — escalate **one level up** when same-level tools fail. Never solve a higher-level block with a lower-level tool.
 
+**Spine content:** [7 Steps to 7 Figures](https://app.notion.com/p/27728dbc4ef580a0860ada854b0dfd62) (Randy Schwantz / The Wedge Group) is the operating system. Dilts is the stuck-layer diagnostic on top of it — not a second curriculum.
+
+---
+
+## How 7 Steps relates to Dilts
+
+| Layer | Role |
+|---|---|
+| **7 Steps to 7 Figures** | *What* to do to build a million-dollar book |
+| **Dilts levels** | *Why* a producer is stuck executing a given Step |
+| **Bignition** | *Proof* — KPIs, call blocks, service plans make the shift visible |
+
+**Rule:** Situation picker = which of the 7 Steps is broken → language = Dilts level → intervention = that Step’s Wedge asset at the right level. Wrong coaching = throwing BSAS (Step 3 Capability) at a Step 3 Identity block.
+
+### The 7 Steps (Producer Playbook)
+
+1. **Goals** — Connect wealth-building to daily activity (My Goals, Perfect Day).
+2. **Differentiation** — 42 Wedge services so you beat the incumbent.
+3. **Prospecting & appointments** — Coveted middle-market appointments (BSAS, 5-Layer, database).
+4. **Warm introductions** — Red Hot Introductions from existing clients.
+5. **Pre-call strategy** — Prepare to beat the incumbent before the first sales call.
+6. **Selling with The Wedge** — Stop quoting; start winning (BOR).
+7. **Retention** — Written service plans that insulate best clients.
+
+### Step × Dilts map (likely snag + primary assets)
+
+| Step | Likely Dilts snag | Primary assets |
+|---|---|---|
+| 1. Goals | Identity / Beliefs | My Goals portal, 30/4/1 timeline, Perfect Day |
+| 2. Differentiation | Capability / Beliefs | Wedge Library, Money-Maker Wedges, LOA |
+| 3. Prospecting & appointments | Behavior → Identity | BSAS, 5-Layer VM/EM, call blocks, prospect DB |
+| 4. Warm introductions | Beliefs / Identity | RHI map + ask |
+| 5. Pre-call strategy | Behavior / Capability | Opportunity prep, pains, CRISP plan |
+| 6. Selling with The Wedge | Capability → Identity | Wedge Sales Call, Vision Box, BOR |
+| 7. Retention | Behavior / Beliefs | 5-Minute Service Plan, stewardship |
+
 ---
 
 ## Product thesis
 
-Most producer coaching fails because the coach throws a **Behavior** fix (more accountability) or a **Capability** fix (another script) at a **Belief** or **Identity** block.
+Most producer coaching fails because the coach throws a **Behavior** fix (more accountability) or a **Capability** fix (another script) at a **Belief** or **Identity** block — often while still “on” the right 7 Step.
 
 The model:
-1. Starts from one concrete stuck behavior (not a vague feeling).
+1. Starts from **which of the 7 Steps** is stuck (not a vague feeling).
 2. Listens to the **exact language** the producer uses to explain why.
-3. Confirms the level with diagnostic questions **bottom-up**.
-4. Names the stuck level + the **wrong fix** they’ve been using.
-5. Routes a **right-fix pack** (max 3 actions) + a **48-hour proof** assignment.
+3. Confirms the Dilts level with diagnostic questions **bottom-up**.
+4. Names **Step + stuck level** + the **wrong fix** they’ve been using.
+5. Routes a **right-fix pack from that Step** (max 3 actions) + a **48-hour proof** assignment.
 
 ---
 
@@ -48,70 +84,61 @@ The model:
 
 ## Diagnostic engine (7 steps)
 
-1. **Situation** — Pick one stuck behavior from the problem library.
-2. **Raw language** — Free-text: why it isn’t happening (exact words).
+1. **Which Step** — Pick the stuck Step from 7 Steps to 7 Figures.
+2. **Raw language** — Free-text: why that Step isn’t happening (exact words).
 3. **Cue scan** — Match phrases to Behavior / Capability / Beliefs / Identity.
 4. **Confirm ladder** — Ask diagnostic questions bottom-up; stop at first true snag.
-5. **Diagnose** — Name stuck level + quote the evidence language + flag wrong-fix risk.
-6. **Intervene** — Same-level right fix; escalate +1 if needed.
-7. **Proof loop** — One measurable action in 48 hours that validates the shift.
+5. **Diagnose** — Name Step + Dilts level + evidence quote + wrong-fix risk.
+6. **Intervene** — Right fix for that Step at that level; escalate +1 Dilts level if needed.
+7. **Proof loop** — One measurable action in 48 hours inside that Step (visible in Bignition).
 
 ---
 
-## Worked example — tough outreach calls
+## Worked example — Step 3 (Prospecting / BSAS) through Dilts
 
 ### 1. Behavior (Action)
 - **Say:** “I got busy,” “I forgot,” “I just didn’t get around to it.”
 - **Test:** Do they know how, and believe it works? → Yes = execution / habit issue.
-- **Fix:** Structure, calendar blocking, environmental triggers, basic accountability.
+- **Fix:** Perfect Day call blocks, environmental triggers, accountability cheatsheet — not more BSAS content.
 
 ### 2. Capability (Skill)
 - **Say:** “I don’t know what to say when they push back,” “I freeze up,” “I can’t get past the gatekeeper.”
-- **Test:** Hand them a proven playbook and drill it — would they do it? → Yes = skill gap.
-- **Fix:** Training, role-play, modeling, deliberate reps.
+- **Test:** Hand them BSAS + 5-Layer and drill it — would they do it? → Yes = skill gap.
+- **Fix:** Bold Statement Appointment Setting, role-play, deliberate reps.
 
 ### 3. Beliefs & Values (Why)
 - **Say:** “Cold outreach doesn’t work anymore,” “People hate being interrupted,” “It’s not worth the rejection.”
-- **Test:** They know how and have time, yet stall. Internal rules say pointless / dangerous / conflicts with being liked.
-- **Fix:** Not another script. Challenge with hard evidence, reframe what the action means, tie to a higher value they already hold.
+- **Test:** They know how and have time, yet stall.
+- **Fix:** Not another script. Pipeline receipts, reframe interrupt → protect buyer from silence, tie to Goal (Step 1) values.
 
 ### 4. Identity (Who)
 - **Say:** “I’m just not a hunter,” “I’m not a pushy salesperson,” “That’s just not who I am.”
 - **Test:** Notice “I am” / “I’m not.” Action feels like betrayal of self.
-- **Fix:** Redefine identity (e.g. “trusted advisor who initiates hard conversations”), then stack small undeniable wins.
+- **Fix:** Redefine as “trusted advisor who initiates hard conversations,” stack small booked-appointment wins.
+
+### Other high-yield crosswalks
+| 7 Steps focus | Dilts level | Language | Right fix |
+|---|---|---|---|
+| Step 4 · RHI | Beliefs | “Clients hate being asked” | Proof stories + value alignment |
+| Step 1 · Goals | Identity | “I’m not a million-dollar producer” | Goals as identity + 48h proof |
+| Step 6 · Wedge sell | Capability | “I don’t know how to run the call” | Wedge Sales Call drills |
+| Step 7 · Service plan | Behavior | “I didn’t write it up” | 5-Minute Service Plan habit |
 
 ---
 
-## Producer problem library (seed 10)
-
-| Stuck situation | Likely levels | Why it matters |
-|---|---|---|
-| Tough outreach / cold calls | Behavior → Identity | Highest volume snag |
-| Referral / intro asks | Beliefs / Identity | Fear of imposing |
-| Soft discovery | Capability / Beliefs | Polite ≠ productive |
-| Qualification courage | Beliefs / Identity | Keeping bad fits |
-| Next-step control | Capability / Behavior | Great meeting, no close |
-| Objection handling | Capability | Gatekeeper / price / timing |
-| Stalled deal follow-up | Beliefs / Behavior | Chase vs pressure |
-| Prospecting cadence | Behavior | Discipline gap |
-| Presentation / close | Identity / Beliefs | Pushy vs advisor |
-| Renewal book → hunting | Identity | Service identity trap |
-
----
-
-## Intervention packs (content to build)
+## Intervention packs (by Dilts level, drawn from 7 Steps assets)
 
 ### Behavior
-Call-block templates (Bignition), environmental triggers, peer accountability check-ins, “remove choice” day design.
+Perfect Day / call-block templates in Bignition, environmental triggers, accountability cheatsheet, “remove choice” day design, write the service plan today.
 
 ### Capability
-Bold Statement / gatekeeper drills, Yes–No–Maybe objection maps, CRISP next-step language, recorded role-play reps.
+BSAS, 5-Layer, RHI ask, Wedge Sales Call, Vision Box, pre-call LOA/pains, Yes–No–Maybe, CRISP next-step language, recorded role-play reps.
 
 ### Beliefs & Values
-Evidence-first pipeline receipts, reframe interrupt → protect the buyer from silence, tie action to a value they already hold.
+Evidence-first pipeline receipts, reframe interrupt → protect the buyer from silence, RHI proof stories, tie action back to Step 1 goals/values.
 
 ### Identity
-Swap “pushy hunter” for “trusted advisor who initiates hard conversations”; stack small wins until the new identity has proof.
+Swap “pushy hunter” / “I’m not a million-dollar producer” for “trusted advisor who initiates hard conversations and builds a 7-figure book”; stack small undeniable wins per Step.
 
 ---
 
@@ -119,17 +146,17 @@ Swap “pushy hunter” for “trusted advisor who initiates hard conversations�
 
 | Phase | Name | Outcome | Ship |
 |---|---|---|---|
-| 0 | Language bank | Real producer phrases per problem × level | Phrase lexicon + wrong-fix examples |
-| 1 | Static decision tree | Worksheet coaches run in 5–7 minutes | Obsidian / Notion one-pager |
-| 2 | Guided self-diagnostic | Producer completes alone; gets level + fix pack | Interactive flow (chat or form) |
-| 3 | Intervention library | Each level maps to Wedge / Mastermind / Bignition assets | Playbooks + evidence packs + identity scripts |
-| 4 | Coach + system loop | Leaders diagnose in 1:1s; activity proves the shift | Coach mode + Bignition signal hooks |
+| 0 | Language bank | Real phrases per **Step × Dilts level** (7×4 = 28 cells) | Lexicon + wrong-fix examples |
+| 1 | Static decision tree | Worksheet: Step → level → fix | Obsidian / Notion one-pager |
+| 2 | Guided self-diagnostic | Self-serve inside 7 Steps curriculum | Interactive flow (chat or form) |
+| 3 | Intervention library | Every Step asset tagged by Dilts level | Playbooks + evidence + identity scripts |
+| 4 | Coach + system loop | KPI miss → diagnose Step + level; leaders coach the level | Bignition coach mode |
 
 ### MVP shape (Phases 1–2)
 
-- **Input:** 1 stuck behavior, 2–4 sentences in their words, optional “what I already tried.”
-- **Process:** Score language cues → 1–2 confirm questions bottom-up → lock level.
-- **Output:** Stuck level + evidence quote + right-fix pack (≤3 actions) + 48-hour proof assignment.
+- **Input:** Which of the 7 Steps is stuck, 2–4 sentences in their words, optional “what I already tried on that Step.”
+- **Process:** Cue-scan Dilts level → 1–2 confirm questions bottom-up → lock Step + level.
+- **Output:** Step + stuck level + evidence quote + right-fix pack from that Step (≤3 actions) + 48-hour Bignition proof.
 
 ### Success metrics
 
@@ -139,20 +166,23 @@ Swap “pushy hunter” for “trusted advisor who initiates hard conversations�
 
 ---
 
-## Fit with 2026 Mastermind spine
+## Fit with the rest of the stack
 
-Aligns with “Show Me the Deal,” Discipline Gap, Beliefs Create Behavior, Prospecting Without Romance, Qualification Is a Courage Test, Wedge / CRISP / Yes–No–Maybe.
+- **Sales Fusion:** 7 Steps (producer) + 5 Steps to Extraordinary Growth (leader) + Bignition. Dilts is the producer stuck-layer inside 7 Steps; Accountability Coaching can reuse the same language for leaders.
+- **Chain series:** Chain links (Goals, BSAS, RHI, Pipeline, Service Plan) are Step content; Dilts explains a broken link without replacing the chain.
+- **2026 Mastermind:** “Show Me the Deal,” Discipline Gap, Beliefs Create Behavior, Prospecting Without Romance — Dilts is the diagnostic that decides which Mastermind tool to pull.
 
 ---
 
 ## Recommended next step
 
-**Phase 0–1 first:** write the language bank for outreach + qualification + referrals, then ship a one-page decision-tree worksheet producers and coaches can run this week — before any app UI.
+**Phase 0–1 first:** build the **7×4 language bank** starting with Steps **1, 3, and 4** (Goals, Prospecting/BSAS, RHI) — highest stuck volume — then ship a Step-first decision-tree worksheet before any app UI.
 
 ---
 
 ## Related
 
-- Canvas: Dilts Self-Diagnostic Build Plan (this agent run)
+- Canvas: [Dilts Self-Diagnostic Build Plan](https://cursor.com/canvas/store-ee42626e-df94-4720-ae8c-609bb0d20ce8/5913976b-4957-4400-8099-e4dd37a549b1)
+- Producer Playbook 7 Parts (Bignition cold-email / curriculum source)
 - Notion Mastermind theme notes (2026 “Show Me the Deal”)
-- Existing stub task: [[Producer Logic Tree]] (empty — candidate home for Phase 1 tree)
+- Existing stub task: Producer Logic Tree (empty — candidate home for Phase 1 tree)
