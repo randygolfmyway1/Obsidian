@@ -42,7 +42,15 @@ Golden rule: you rarely solve it at the level it shows up — and you never solv
 - **Dilts** = why you’re stuck on that Step  
 - **Bignition** = where the proof shows up  
 
-Quick table (share screen):
+### 2b. Logical levels setup (expand — do not rush) (~6–7 min)
+Don’t open with the cue table. Earn it:
+
+1. **What it is** — A map of stuckness: from what you do → how you do it → what you believe → who you think you are.  
+2. **Why it matters** — Wrong medicine / wasted weeks / faster breakthrough once the level is named.  
+3. **The stack** — Identity drives Beliefs drives Capability drives Behavior. Fix too low → snag returns.  
+4. **What each level means** (producer language) — Action / Skill / Why / Who.  
+5. **How you use it** — Pick Step → listen to language → confirm bottom-up → fix the right level.  
+6. **Then** the quick-reference cue table.
 
 | Level | Language cue | Wrong fix | Right fix |
 |---|---|---|---|
