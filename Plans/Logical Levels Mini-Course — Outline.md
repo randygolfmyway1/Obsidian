@@ -1,367 +1,529 @@
-# Logical Levels Mini-Course — Outline
+# Logical Levels Mini-Course — Outline (v2)
 
-**Title (working):** Logical Levels: Stop Fixing the Wrong Problem  
-**Runtime (Mastermind delivery):** ~60–75 min (or split into 2 Masterminds)  
-**Later:** Bignition Learning Center multi-lesson version of same spine  
+**Title:** Logical Levels: Stop Fixing the Wrong Problem  
+**Subtitle:** Why capable producers stall, and how to find the level where it is actually stuck  
+**Audience:** Commercial insurance producers and agency leaders  
+**Delivery:** Two Monday Masterminds (Part A ≈ 60 min, Part B ≈ 55 min), then the same spine as Bignition Learning Center lessons  
+**Model:** Robert Dilts' Neuro-Logical Levels. Six levels, in his order: Environment → Behavior → Capability → Beliefs & Values → Identity → Purpose (Dilts' "Spiritual / Vision & Purpose" slot)
 
 ---
 
-## Module 1 — The wrong-fix problem (8 min)
+## How to read this outline
 
-**Teaching point:** Change fails when the tool doesn’t match the level of the stuck.
+Three kinds of material, always labeled:
 
-**Anchor story (Randy — 5-Layer):**  
-Bignition’s **5-Layer Voicemail & Email** stacks problems so the producer is positioned as a problem-solver — when the prospect has a problem, they think of you. Without it (or something like it), you can have **200 cold prospects** who don’t know you from Adam. Even if you’re a great problem-solver, **they don’t know you exist**.
+- **[Randy]** — Randy's real story or a line taken verbatim from his field notes. Never altered.
+- **[Dilts]** — Dilts' own illustration or wording, quoted, with the source in [[Logical Levels — Dilts Sources]].
+- **[Composite]** — a teaching case built from patterns every agency has seen. It is not something that happened to Randy. Replace any composite with a real producer whenever one is available.
 
-Coaching was stuck at **Behavior**: “Just use the 5-Layer.”  
-Shift to **Beliefs**: “Would this help you be **seen and heard**, and increase the likelihood someone emails you back or takes your call — because they now know who you are and what you stand for?”  
-Producer: **Yes.** That was the belief change. Behavior followed.
+## What changed from v1
 
-**Teaching map of the story**
-| Level | What was happening |
+| v1 problem | v2 answer |
 |---|---|
-| Environment | 200 cold names in the database |
-| Behavior | Not running 5-Layer (coach pushing “use this”) |
-| Capability | Tool exists in Bignition (5-Layer) |
-| **Beliefs** | **Snag:** didn’t believe it would get them seen/heard/returned |
-| Identity | (not the primary snag here) |
-| Purpose | Being known as the problem-solver when they need help |
-
-**Framework:** Wrong medicine metaphor — Behavior prescription for a Belief block.
-
-**Examples (quick hits)**
-| Domain | Wrong fix | Real level |
-|---|---|---|
-| **5-Layer / prospecting** | “Just use the 5-Layer” (Behavior) | Belief: “This gets me seen & heard” |
-| Fitness | Another workout plan | Belief: “I’ll always quit” / Identity: “I’m not an athlete” |
-| Money | New budgeting app | Belief: “I deserve this” after stress |
-| Skill (golf) | Buy a new club | Capability: no deliberate practice system |
-| Sales | More dials | Belief: “cold call doesn’t work” |
-| Leadership | Another CRM mandate | Environment: no time block; or Identity: “I’m not a coach” |
-
-**Outcome:** Audience feels: “I’ve been fixing the wrong level.”
+| Levels were taught as labels plus slogans ("Purpose: provide for family") | Each level is taught through one of Dilts' own demonstrations, then shown inside an agency |
+| Capability vs Behavior was "can vs did" | Dilts' real distinction: one act vs the inner map that adapts a whole class of acts. Adds the "ritual" producer (activity without results) |
+| Examples were fitness, money, golf | Every example is a producer or agency leader situation |
+| Five famous lives with beliefs we wrote for them | Parked. Unsourced, and they pulled the room away from insurance (see the last section) |
+| Beliefs and Values split into two rows in places | Six levels everywhere, as Dilts teaches them. Beliefs and values are two things on one level |
+| Leader module was six bullets | Dilts' six kinds of support, his micro / macro / meta leadership, and the agency itself as a stack |
+| "Never drop down" | Corrected: find the highest real snag, shift it, then build every level under it |
+| Purpose was a poster | Dilts' ego and soul: ambition and mission as the two halves of a producer |
 
 ---
 
-## Module 2 — The full stack + lived meaning (22–25 min)
+## The two ideas the room should leave with
 
-**Teaching point:** The labels are useless until people can *feel* each level. Most producers hear “Purpose / Identity / Beliefs” as jargon. Our job is to put **meaning** under every word — so they can hear themselves on the stack.
+1. **"Not doing it" is six different problems.** Each one needs a different kind of help. Coaching usually fails because the help is aimed at the wrong level, not because the coach is wrong about the producer.
+2. **A stuck producer is not broken.** Their six levels are lined up. They are lined up around something other than the goal, usually around protecting what they already have. Find what the stack is organized to protect.
 
+---
 
-### Dilts language (source of truth for labels)
-Primary source: Robert B. Dilts, [A Brief History of Logical Levels](https://www.nlpu.com/Articles/LevelsSummary.htm) (NLPU) · also [Logical Level Alignment](https://www.nlpu.com/Articles/LevelsAlignment.htm).
+# PART A — SEE THE LEVELS
 
-**Dilts cascade rule (quote):** “The function of each level is to synthesize, organize and direct the interactions on the level below it. Changing something on an upper level would necessarily ‘radiate’ downward, precipitating change on the lower levels. Changing something on a lower level could, but would not necessarily, affect the upper levels.”
+## Module 1 — Two people who had the tool and didn't use it (8 min)
 
-**Dilts ABC’s of NLP:** Am (Identity) · Believe (Beliefs & Values) · Capable (Capabilities) · Do (Behavior) · Environment
+**[Randy] The 5-Layer story.** Bignition's 5-Layer Voicemail & Email stacks problems one on top of the other to position you as a problem solver, so when they have a problem, they think of you. Without it, or something like it, you have 200 cold prospects in your database who don't know you from Adam. Even if you are a good problem solver, they don't know you exist.
 
-**Dilts Neuro-Logical Levels (our teaching names in parentheses)**
+We were stuck with this producer at the behavior level: *use the 5-Layer.* When we went to the belief level, the question was: *"Would this help you be seen and heard, and increase the likelihood someone will email you back or take your call, because they now know who you are and what you stand for?"* They said yes. That was the belief change.
 
-| Dilts level | Dilts gloss | Dilts question | Dilts function (from his prose) |
+**[Dilts] The teacher who "couldn't spell."** Dilts was teaching his spelling strategy to special-education teachers. One raised her hand: *"You know, I think the NLP strategy for spelling is great and I use it on all my students. It just doesn't work for me."* He tested her. It did work. She could spell a word forwards and backwards. But "because she didn't believe that she could spell, she would discount her new ability."
+
+> "If people really believe they can't do something, they're going to find an unconscious way to keep the change from occurring. They'll find a way to interpret the results to conform to their existing belief."
+
+**Put them side by side**
+
+| | Dilts' teacher | Randy's producer |
+|---|---|---|
+| The tool | A spelling strategy | 5-Layer Voicemail & Email |
+| Could they run it? | Yes. Proved it on the spot | Yes. It was already in Bignition |
+| The fix that was tried | Teach the strategy again | "Use the 5-Layer" |
+| Where it was really stuck | Belief: "I can't spell" | Belief: this won't get me seen and heard |
+| What moved it | Work on the belief first | One question, one yes |
+
+**Teaching point:** In both cases the capability was never the problem. Two more training sessions would have changed nothing.
+
+**Ask the room:** "What is the tool you already own and aren't using?" Have them write it down. It is the thread for the rest of the course.
+
+---
+
+## Module 2 — Feel the levels before you learn them (8 min)
+
+**[Dilts] How he found the levels.** He noticed that people handle some criticisms far worse than others, even when the judgment is the same word. Read these aloud, slowly:
+
+1. That object in your environment is dangerous.
+2. Your actions in that particular context were dangerous.
+3. Your inability to make effective judgments is dangerous.
+4. Your beliefs and values are dangerous.
+5. You are a dangerous person.
+
+Same word, five times. In his words, people "feel progressively more offended or complimented" as the statement climbs. That climb is the model.
+
+**[Dilts] The spelling test.** Five things a teacher can say to a student who did poorly:
+
+| Level | The teacher says |
+|---|---|
+| Environment | "The noise in the room makes it difficult to take tests." |
+| Behavior | "You did poorly on this particular test." |
+| Capability | "You are not very good at spelling." |
+| Belief | "If you cannot spell well you cannot do well in school." |
+| Identity | "You are a stupid/learning disabled person." |
+
+**[Composite] The same thing in an agency.** A producer loses his third-largest account on a broker-of-record letter, three weeks before renewal. Five things his sales leader can say Monday morning:
+
+| Level | The leader says | What the producer can do with it |
+|---|---|---|
+| Environment | "That class of business got hammered this year. Tough market to defend." | Nothing. But he is not wounded |
+| Behavior | "You hadn't been in front of the CFO since last renewal." | Something specific, this week |
+| Capability | "You're not strong with financial buyers." | Something, if someone teaches him |
+| Belief | "If you can't hold your big accounts, you'll never build a real book." | Carries it for a year |
+| Identity | "Maybe you're just not a middle-market producer." | Hears it for the rest of his career |
+
+**Ask:** "Which one would you still be hearing at 2 a.m.? Which one could you act on Monday?"
+
+**Two applications (ours, built on Dilts' observation)**
+
+- **For leaders: correct low, recognize high.** Correct at the level where it can be fixed (behavior, capability). Recognize at the level where it lands (identity). Under pressure most leaders do the reverse: "You're just not a hunter" for the miss, "nice job on that one" for the win.
+- **For producers: watch the level of your own explanation.** After a loss, "that underwriter killed me" and "I'm not cut out for this" are the same event at two levels. The level you explain it at decides whether you pick up the phone tomorrow.
+
+---
+
+## Module 3 — The six levels inside an agency (15 min)
+
+**[Dilts] Two walk-throughs. Use both, back to back.**
+
+*The piano.* "The keys of a piano and notes on a page of sheet music are in the environment. Pushing down a piano key with one's finger is a behavior. Playing music (sight reading the notes and coordinating one's fingers to produce sounds in the right order) is a capability. Appreciating music is a function of beliefs and values. Being a musician is a combination of all of these processes."
+
+*The speed limit.* Pushing the gas pedal is a behavior. Holding the speed limit is a capability. "Respecting the speed limit is a result of valuing laws and believing that there are consequences if they are not kept. **If one does not value the speed limit, one will not maintain it, even if one is capable.** Being a good driver is a function of aligning all of these levels."
+
+**The same walk for a producer**
+
+| Level | Dilts' question | The piano | A first call on a prospect |
 |---|---|---|---|
-| Spiritual → we teach **Purpose** | Vision & Purpose | For Whom? For What? | Sense of the larger system you belong to; vision, meaning, purpose for actions / role |
-| **A** Identity | Who I Am | Who? | Role & mission — the *who* behind why/how/what/where/when |
-| **B** Beliefs & Values | Belief system — Values and Meanings | Why? | Motivation & permission; how events are given meaning; core of judgment |
-| **C** Capabilities | Strategies and States | How? | Maps & plans — skills/strategies that select and direct behavior |
-| **D** Behavior | Specific Behaviors | What? | Actions & reactions — what you do within the environment |
-| **E** Environment | External Context | Where? When? | Constraints & opportunities — shared when/where context |
+| Purpose | For whom? For what? | The audience, the music itself | The owner and the people on his payroll who are better protected because you showed up. Your family |
+| Identity | Who? | Being a musician | Being a producer, as opposed to an account manager with a producer's title |
+| Beliefs & Values | Why? | Appreciating music | Believing this buyer is better off for the conversation, and that it is worth an hour of your week |
+| Capability | How? | Playing music | Hearing "we're happy with our agent" and knowing three places to go from there |
+| Behavior | What? | Pressing one key | One dial. One voicemail. One question asked |
+| Environment | Where? When? | The keys and the sheet music | The list, the phone, Tuesday 8:00, the door, the renewal calendar |
 
-**Note for Randy’s room:** We say **Purpose** (not “Spirit”) — same Dilts slot: *For Whom? For What?* / Vision & Purpose / belonging to a larger system.
+### Level by level
 
-**Dilts alignment prompts (from his Level Alignment worksheet)** — use these when people only have empty jargon:
-- Environment: “When and where… external context?”
-- Behavior: “What specifically will I do?”
-- Capabilities: “How will I carry that out? What capabilities?”
-- Beliefs & Values: “Why those capabilities? What do I value? What do I believe?”
-- Identity: “Who am I when I act this way? What kind of person am I being called to become? What is my mission?”
-- Purpose / larger system: “Who else am I serving? What vision am I pursuing?”
+Teach one at a time. For each: Dilts' definition, what it is in an agency, what it sounds like when it is the snag, and one honest test.
 
+#### Environment — Where? When?
+- **[Dilts]** "Environmental factors determine the external opportunities or constraints a person has to react to."
+- **In an agency:** The calendar. The book itself: how many accounts, what size, who services them. The list. The market and carrier appetite. Who can hear you on the phone. Renewal season. The comp plan (to the producer it is environment; to the agency it is a statement of values).
+- **Sounds like:** places, times, things, other people. "It's 1/1 renewals." "I've got 140 accounts." "Two of them have open claims." "Nobody gave me a list."
+- **The trap:** Environment problems are real, common and cheap to fix. They are also the most respectable cover story on the stack.
+- **Test:** "If that were fixed by Friday, would you do it Monday?"
 
-### Capability vs Behavior — don’t confuse these (MUST LAND)
-This is the #1 Dilts mix-up in the room. Nail it before the five lives.
+#### Behavior — What?
+- **[Dilts]** "Behavior is made up of the specific actions or reactions taken within the environment."
+- **In an agency:** A single act you could film. The dial. The 5-Layer sent. The introduction asked for. The service plan written and delivered.
+- **Sounds like [Randy]:** "I'm too busy." "Don't have time to get around to it yet." "I'll do it when I can." "I was planning to make calls, but I got slammed." "I had a client problem I had to fix."
+- **The trap:** Behavior is where every stuck shows up, so it is where most coaching aims. It is only a behavior problem when everything above it checks out.
+- **Test:** "You know how, you believe it works, it feels like you, and it still isn't on the calendar?" Four yeses and it is structure. Any no and you are looking at a higher level.
 
-| | **BEHAVIOR** (Dilts: *What I Do*) | **CAPABILITIES** (Dilts: *What I am Capable of*) |
+#### Capability — How?
+- **[Dilts]** "Capabilities guide and give direction to behavioral actions through a mental map, plan or strategy." At this level "we are able to select, alter and adapt a class of behaviors to a wider set of external situations."
+- **In an agency:** The map in the producer's head. How they think about an incumbent relationship. What they listen for. What they do in the twenty seconds after the CFO says "send me a quote."
+- **Sounds like [Dilts]:** "know," "how," "am able," "think." **[Randy]:** "This is complicated." "I don't know what my average size account is." "I don't know who they know."
+- **The trap:** Watching the video is not capability. Neither is making the dials. See Module 4.
+- **Test:** Change the situation. A different buyer, a different stall. If the performance holds, it is capability. If it collapses, it was a memorized behavior.
+
+#### Beliefs & Values — Why?
+- **[Dilts]** "Beliefs and values provide the reinforcement (motivation and permission) that supports or denies capabilities." "Values and beliefs determine how events are given meaning."
+- **Two things on one level.** A *belief* is what I hold to be true, usually cause and effect: if I do this, that happens. A *value* is what matters most when two good things collide: the relationship or the growth, being liked or being useful.
+- **The word to teach is permission.** Beliefs do more than motivate. They give or withhold permission to use what you already know how to do.
+- **In an agency:** "Buyers buy on price." "Clients stay because I answer the phone." "You don't ask people who trust you for favors." Each one quietly decides which capabilities get used.
+- **Sounds like [Dilts]:** "if… then…," "one should…," "we have to…" **[Randy]:** "Cold call doesn't work." "I don't want to impose on my clients."
+- **The body tell [Dilts]:** beliefs involve "structures as deep as the autonomic nervous system (such as the heart and 'guts')." If the stomach tightens when you picture doing it, you are past capability.
+- **Test (the speed-limit test):** "You clearly can. What is it about doing it that isn't worth it to you?"
+
+#### Identity — Who?
+- **[Dilts]** Identity "consolidates whole systems of beliefs and values into a sense of self." It is "role and mission."
+- **In an agency:** "The relationship guy." "The technical one." "A networker." "A service agency." "A salesman, not a manager." None of these is a job title. Each one makes some actions feel natural and others feel like wearing someone else's clothes.
+- **Sounds like [Dilts]:** "I am a…" **[Randy]:** "Hey man, this is just not me. I'm more of a networker." "I'm just not comfortable asking."
+- **[Dilts] Two smokers.** One quits because it bothers other people: you are helping him change a habit. Another says, "If I can quit smoking, I can do anything. I can really be the person I've always wanted to be." With the second, "you'll be dealing with who the person is and who they'll become." Same behavior, different level. Two producers can skip the same call block for the same difference.
+- **Test:** "Picture yourself doing this every week for a year. Is that person you? Do you want to be that person?"
+
+#### Purpose — For whom? For what?
+- **[Dilts]** The level he calls spiritual: "we are a part of a larger system that reaches beyond ourselves as individuals to our family, community and global systems." It gives "vision, meaning and purpose" to everything under it. We teach it as **Purpose**.
+- **In commercial insurance the larger system is concrete.** Your family. The owner who personally guaranteed the loan. The people who get paid on Friday if the claim is handled right. The account team whose jobs your book feeds. Whoever owns the agency after you.
+- **Sounds like:** Not an objection. A flatness. "What's another hundred grand going to change?" "I'm just trying to keep up."
+- **The trap:** A revenue number is not a purpose. It is an ambition (Module 7). Both are needed.
+- **Test:** "If you hit the number, then what? Who besides you is better off?"
+
+---
+
+## Module 4 — Behavior is not capability (10 min)
+
+This is the distinction people confuse most, and v1 undersold it.
+
+**[Dilts]** "Behaviors without any inner map, plan or strategy to guide them… are like knee jerk reactions, habits or rituals. At the level of capability we are able to select, alter and adapt a class of behaviors to a wider set of external situations."
+
+| | Behavior | Capability |
 |---|---|---|
-| **Question** | What? | How? |
-| **Dilts gloss** | Specific Behaviors — Actions & Reactions | Strategies and States — Maps & Plans |
-| **Plain English** | Did it happen on the calendar? | Do you have the playbook in your nervous system? |
-| **You can see it?** | Yes — observable | Mostly no — inside (until it shows up as skillful action) |
-| **Evidence** | Dials made · email sent · ask spoken · workout done | Can run BSAS under pushback · can sequence 5-Layer · know the RHI ask cold |
-| **Missing sounds like** | “Got slammed.” “Forgot.” “I’ll do it when I can.” | “I don’t know what to say.” “I freeze.” “This is complicated.” |
-| **Wrong fix** | More pep talks / mindset when they simply didn’t do it | More accountability / “just do it” when they don’t know how |
-| **Right fix** | Structure, triggers, remove choice, accountability | Training, scripts, drills, deliberate reps |
+| What it is | One act, in one situation | The map that produces the right act when the situation changes |
+| Piano | Pressing a key | Playing music |
+| Producer | Reading the opening line | Hearing "we're happy with our agent" and knowing where to go |
+| Can you film it? | Yes | No. You see it as range |
+| Shows up in | The calendar, the call log | Results per attempt, and what happens off-script |
 
-**The acid test (use this every time):**
-1. Ask: *“If I sat with you and we drilled the exact playbook until you could run it — would you do it this week?”*
-2. **Yes, I’d do it** → Capability was the snag (or Environment). Train + reps.  
-3. **I already know how — I still don’t** → Not Capability. It’s Behavior (habit/structure) or Beliefs (permission) or Identity.  
-4. **I don’t know how / I’d still freeze** → Capability.
+**One line to remember:** Behavior is the act. Capability is the range.
 
-**One-line memory:**  
-**Capability = can.** · **Behavior = did.**
+**The four boxes.** Ask two questions: *Are they doing it? Do they have the map?*
 
-**Producer picture:**
-- Capability: “I can deliver the Bold Statement and handle the stall.”  
-- Behavior: “I made the 20 dials Tuesday 8–9am.”  
-- 5-Layer story: Capability was already in Bignition (*can*). Behavior was missing (*didn’t*). Real snag was Beliefs (*won’t — until seen & heard*).
-
-**Famous-life picture:**
-- Jordan Capability = the skill to take over a game. Jordan Behavior = the practice reps that day.  
-- Jobs Capability = product taste / knowing what to kill. Jobs Behavior = killing *this* project *this* week.  
-- Serena Capability = elite tennis. Serena Behavior = today’s training block.
-
-**Kitchen metaphor (optional in room):**  
-Capability = knowing the recipe and how to cook.  
-Behavior = whether dinner actually got made tonight.  
-Beliefs = whether cooking feels worth it.  
-Identity = “I’m not a cook.”  
-Purpose = feeding the people I love.
-
-**Visual:** Vertical stack — Purpose at top, Environment at bottom.
-
-### Meaning bank (teach one level at a time — not a table dump)
-
-#### Environment — Dilts: *External Context* · Where? When? · Constraints & Opportunities
-- **Dilts:** Shared environment = *when* and *where* operations happen. Environmental factors determine the **context and constraints** under which people operate (and what people create into that environment).
-- **Our lived meaning:** The water you swim in — room, calendar, tools, people, noise. Not motivation — **setup**.
-- **It is:** Open calendar block · dialable list · closed door · gym bag by the door · CRM logged in.
-- **It is not:** “I should want it more.” Environment is logistics, not character.
-- **Blocked feel:** “I never get a clean shot at this.”
-- **Producer hear:** “Open office — I can’t call.” · “Phone’s buried.” · “No list ready.”
-- **Dilts prompt:** “When and where do I want to act…? What is the external context?”
-
-#### Behavior — Dilts: *Specific Behaviors* · What? · Actions & Reactions
-- **vs Capability:** Behavior = **did**. Capability = **can**. Don’t mix them — see section above.
-- **Dilts:** What the person or organization **does** within the environment — patterns of work, interaction, communication; on the individual level: routines, habits, job-related activities. (“What I Do or have Done.”)
-- **Our lived meaning:** Calendar truth. Did your hands and mouth do the thing — or not?
-- **It is:** 20 dials · 5-Layer sent · intro asked · service plan written.
-- **It is not:** Intention. “I was going to…” Research dressed as progress.
-- **Blocked feel:** “I keep meaning to — and the week ends.”
-- **Producer hear:** “Got slammed.” · “Forgot.” · “I’ll do it when I can.”
-- **Dilts prompt:** “What specifically will I do in that context?”
-
-#### Capabilities — Dilts: *Strategies and States* · How? · Maps & Plans
-- **vs Behavior:** Capability = **can** (maps & skill). Behavior = **did** (calendar). Having Capability does not mean Behavior happened (5-Layer).
-- **Dilts:** Strategies, skills and capabilities by which you **select and direct** actions — *how* you generate and guide behaviors. Includes cognitive strategies (learning, memory, decision-making, creativity) that facilitate a behavior or task. (“What I am Capable of.”)
-- **Our lived meaning:** Can I run the play under pressure? Playbook in the nervous system — not a PDF on a shelf.
-- **It is:** BSAS when they stall · 5-Layer sequenced · RHI you can say out loud.
-- **It is not:** “I watched the video.” Freezing in the moment.
-- **Blocked feel:** “I don’t know what to say / do next.”
-- **Producer hear:** “I freeze at the gatekeeper.” · “This is complicated.”
-- **Dilts prompt:** “How will I carry out those behaviors? What capabilities do I have / need?”
-
-#### Beliefs & Values — Dilts: *Belief system — Values and Meanings* · Why? · Motivation & Permission
-- **Dilts:** Values and beliefs provide the **motivation and guidelines** behind strategies and capabilities — *why* people do things the way they do. They provide the reinforcement (**motivation and permission**) that supports or inhibits particular capabilities and behaviors. “Values and beliefs determine how events are given meaning, and are at the core of judgment and culture.” (“What I Believe.”)
-- **Our lived meaning (keep them distinct in the room):**
-  - **Beliefs** = map of reality (“cold call doesn’t work,” “this gets me seen and heard”).
-  - **Values** = what wins the tradeoff (liked vs useful, comfort vs growth).
-- **It is:** “Outreach protects buyers from silence.” · “Being seen and heard matters.”
-- **It is not:** Pep talks. Affirmations without evidence.
-- **Blocked feel:** “I know how — I just can’t make myself.” (5-Layer story lives here.)
-- **Producer hear:** “Cold call doesn’t work.” · “I don’t want to impose.”
-- **Dilts prompts:** “Why those capabilities? What do I value? What do I believe?”
-- **Coach test:** Env + Behavior structure + Capability present — still stall → Beliefs/Values. *What would have to be true for this to be worth doing?*
-
-#### Identity — Dilts: *Who I Am* · Who? · Role & Mission
-- **Dilts:** Identity = the *who* behind the why/how/what/where/when. “Identity level processes involve people’s sense of **role and mission** with respect to their vision and the larger systems of which they are members.” Dilts also splits Identity into complementary forces: **ego** (survival, recognition, ambition) and **soul** (purpose, contribution, mission) — aligned when both pull the same way. (“What I Am.”)
-- **Our lived meaning:** Who this would make me — the self-story that makes some actions feel natural and others feel like **betrayal of self**.
-- **It is:** “Trusted advisor who initiates hard conversations.” · “I’m building a 7-figure book.”
-- **It is not:** LinkedIn title. Slogan you don’t believe. Behavior checklist.
-- **Blocked feel:** “That’s just not me.” Wrong skin.
-- **Producer hear:** “I’m a networker, not a hunter.” · “I’m not comfortable asking.”
-- **Dilts prompts:** “Who am I when I act this way? What kind of person am I being called to become? What is my mission?”
-- **Coach test:** Listen for **I am / I’m not**. Don’t prescribe call blocks to an Identity snag.
-
-#### Purpose — Dilts: *Spiritual / Vision & Purpose* · For Whom? For What?
-- **Dilts:** The level above Identity — perceptions of the **larger systems** to which you belong (“trans-mission”). Relates to a person’s sense of *for whom* or *for what* their actions are directed, “providing a sense of **vision, meaning and purpose** for their actions, capabilities, beliefs and role identity.” Alignment questions: “Who else am I serving? What is my mission? What vision am I pursuing?”
-- **Our teaching name:** **Purpose** (same slot — we don’t lead with “Spirit” in Mastermind).
-- **Our lived meaning:** If this all works — for what? The north star that makes the stack worth organizing.
-- **It is:** “So my family is free.” · “So buyers aren’t left in silence.” · “So the agency outlives my grind.”
-- **It is not:** Revenue number alone. Poster slogan. Copied mission-speak.
-- **Blocked feel:** “I don’t even know why I’m building this.” Hollow effort.
-- **Producer hear:** “I’m just trying to keep up.” · “I forgot what this was for.”
-- **Dilts prompts:** “Who else am I serving? What vision am I pursuing / representing?”
-- **Coach test:** Fuzzy Purpose → Behavior becomes a chore list. Reconnect Purpose → Goals (Step 1) before tactics.
-
-
-### Five lives on the stack (make Dilts breathe)
-**Teaching move:** After Dilts’ labels, walk **five household names** down the stack. Same questions. Different lives. Then ask: *Where’s yours?*
-
-Use public framing (not invented private stories). Paraphrase for the room; don’t fake quotes.
-
-#### 1. Walt Disney
-| Level | Living example |
-|---|---|
-| **Purpose** | A place families can have fun *together* — stories that leap off the screen into a world people can walk into |
-| **Identity** | Storyteller / Imagineer — not “a guy who owns rides” |
-| **Beliefs & Values** | Immersion and detail aren’t extras; they *are* the product. Synergy: film, TV, park = one vision |
-| **Capabilities** | Animation systems, theming, casting the story into every corner |
-| **Behavior** | Build the park, the show, the film — relentless creation |
-| **Environment** | Vacant lot → Disneyland; cast members as characters inside the story |
-| **Wrong-level trap** | Bankers saw cost and rides (Environment/Behavior). Walt was selling Purpose. |
-
-#### 2. Michael Jordan
-| Level | Living example |
-|---|---|
-| **Purpose** | Set the standard — prove what’s possible under pressure |
-| **Identity** | Competitor — not “a scorer,” not “a brand.” Competitor first. |
-| **Beliefs & Values** | Tonight is already decided; excuses are illegal; practice is the real game |
-| **Capabilities** | Skill + basketball IQ + the ability to raise level when hurt |
-| **Behavior** | Daily reps; play through conditions teammates joked about |
-| **Environment** | Practice gym, playoff road trips, hostile arenas |
-| **Wrong-level trap** | Cut from varsity looked like Environment/Capability. Fuel became Identity. |
-
-#### 3. Oprah Winfrey
-| Level | Living example |
-|---|---|
-| **Purpose** | Help people connect to themselves — raise consciousness; service over “I have a show” |
-| **Identity** | Who she is when personality aligns with purpose — not merely a talk-show host |
-| **Beliefs & Values** | Listen to instinct as truth; significance over empty success; you can change the future by changing how you think |
-| **Capabilities** | Conversation that opens people; platform-building; choosing education that actually serves |
-| **Behavior** | Career moves that matched the next right move (including ending the show / building her own) |
-| **Environment** | From poverty and abuse → national stage → OWN |
-| **Wrong-level trap** | Fired from an early role = wrong Environment/role. Alignment of personality + purpose was the real fix. |
-
-#### 4. Steve Jobs
-| Level | Living example |
-|---|---|
-| **Purpose** | Tools that change how humans create — “change the world,” not sell sugared water |
-| **Identity** | Builder for creative misfits — not a commodity computer salesman |
-| **Beliefs & Values** | Do what you love; insanely great; saying no is a strategy; design is how it works |
-| **Capabilities** | Taste, product sense, focus, the “reality distortion” demand for excellence |
-| **Behavior** | Kill projects, ship focused products, obsess over details |
-| **Environment** | Garage → Apple → industry that copied the form without the Purpose |
-| **Wrong-level trap** | Competitors copied Behavior (devices). Couldn’t copy Purpose + Beliefs. |
-
-#### 5. Serena Williams
-| Level | Living example |
-|---|---|
-| **Purpose** | Win — and open the door wider than her own titles (for whom beyond herself) |
-| **Identity** | Champion who belongs at the top — even when the room argues otherwise |
-| **Beliefs & Values** | I belong here; motherhood isn’t the end of greatness; dominance is practiced |
-| **Capabilities** | Elite tennis skill, strength, competitive composure |
-| **Behavior** | Train, compete, return, speak |
-| **Environment** | Courts, scrutiny, sexism, pregnancy/return narratives |
-| **Wrong-level trap** | Commentators preached Environment (“age/mother”). Her Identity refused the script. |
-
-**Room ask after the five:**  
-“Which life felt most like your stuck? Which level was loudest in that story — and in yours?”
-
-**Bridge to producers:** Same stack that runs Disney/Jordan/Oprah/Jobs/Serena is the stack under 5-Layer, Goals, RHI, and leadership.
-
-### Teach sequence for Module 2
-1. Show Dilts’ empty stack + questions — “Just words… until a life runs through them.”  
-2. One breath of Dilts gloss (table) + radiate-down quote.  
-3. **Capability vs Behavior hard land** — *can* vs *did* + acid test (before anything else confuses them).  
-4. **Five lives on the stack** — Disney · Jordan · Oprah · Jobs · Serena (full cascade each, then Purpose/Identity comparison).  
-5. Don’t-mush pairs with people: Beliefs≠Values (Jobs “say no” vs Oprah “significance”); Identity≠Purpose (Jordan competitor vs Oprah for-whom).  
-6. Bring home to producers: 5-Layer — Capability existed; Belief lacked meaning until “seen and heard.”  
-7. Workbook: map one famous life, then map yours with the same questions.
-
-**Outcome:** Audience feels the stack in famous lives — then hears it in their own language.
-
----
-
-
-## Module 3 — Cascade DOWN (10 min)
-
-**Teaching point:** Higher levels organize lower levels. Change Purpose or Identity and Beliefs, Capability, Behavior, and Environment start to realign.
-
-**Demo path (Purpose → Environment)**  
-Pick one thread and walk the whole way down — **sales** and **fitness** side by side.
-
-### Sales thread (producer)
-1. **Purpose:** Provide for family / freedom / build something that matters  
-2. **Identity:** Trusted advisor who initiates hard conversations  
-3. **Beliefs:** Outreach protects buyers from silence; rejection is data  
-4. **Capability:** BSAS, 5-Layer, discovery  
-5. **Behavior:** Call blocks happen  
-6. **Environment:** Calendar protected; phone + list ready; door closed  
-
-### Fitness thread
-1. **Purpose:** Be strong for my family for decades  
-2. **Identity:** “I’m someone who trains”  
-3. **Beliefs:** Consistency beats intensity  
-4. **Capability:** Simple 3-day program  
-5. **Behavior:** Train Mon/Wed/Fri  
-6. **Environment:** Gym bag by door; classes booked  
-
-**Ask:** “If Purpose is fuzzy, what happens to Behavior?”
-
----
-
-## Module 4 — Cascade UP (12 min)
-
-**Teaching point:** Diagnose from the bottom (or from language). Intervene at the snag — often one level above. Never fix a higher-level problem with a lower-level tool.
-
-**Bottom-up ladder**
-1. Is Environment blocking it?  
-2. If Environment is fine — is Behavior missing?  
-3. If they’d do it with a clear playbook — Capability  
-4. If they know how and have time but stall — Beliefs  
-5. If “I am / I’m not” — Identity  
-6. If nothing means anything / no north star — Purpose  
-
-**Demo: same symptom, different levels**  
-Symptom: “I’m not making prospecting calls.”
-
-| Level | What you’d hear / see | Right move |
+| | Has the map | No map |
 |---|---|---|
-| Environment | Open office chaos; no list; phone buried | Change context / setup |
-| Behavior | “Got slammed / forgot” | Structure, triggers, accountability |
-| Capability | “Don’t know what to say” | Train + reps |
-| Beliefs | “Doesn’t work / people hate it” | Evidence + reframe |
-| Identity | “I’m a networker, not a hunter” | Redefine + proof |
-| Purpose | “I don’t even know why I’m building this book” | Reconnect purpose → Goals |
+| **Doing it** | **Performing.** Raise the target and get out of the way | **Ritual.** Activity without results. Sixty dials, no appointments. Leaders praise it because the activity report looks good |
+| **Not doing it** | **Withheld.** They can and they don't. This is never a training problem. Look up (beliefs, identity) or down (environment) | **Untrained.** Teach first, then see which box they move to |
 
-**Non-sales twin:** “I keep skipping workouts” — same six-level table.
+- Randy's 5-Layer producer was in **Withheld**. More training was the wrong fix.
+- The **Ritual** box is the one agencies miss. The producer is doing everything he was told. The answer is teaching, not more dials.
 
----
+**Three tests**
 
-## Module 5 — Self-diagnosis lab (15 min) — WORKBOOK
+1. **Change the situation.** Different buyer, different objection, different line of coverage. Capability holds. Memorized behavior collapses.
+2. **Teach it back.** Can they explain to a new producer *why* it works?
+3. **The speed-limit test.** If they can and they don't, stop teaching. Ask what makes it not worth doing.
 
-0. **Warm-up:** pick one of the five famous lives and write their stack in your words — then write yours beside it.
-0b. **Before scoring:** write lived meaning for Purpose, Identity, Beliefs, Values, Capability, Behavior, Environment in your own words.  
-1. Name one stuck outcome (sales, leadership, or personal).  
-2. Write exact language: why isn’t it happening?  
-3. Score each level: Clear / Fuzzy / Blocking (using *your* meanings).  
-4. Circle the **lowest true snag** (bottom-up).  
-5. Write the **wrong fix** you’ve been using.  
-6. Design a **right-level intervention** + 48-hour proof.  
-7. Cascade **down** from Purpose — one meaningful line per level (not slogans).
+**Coaching vs teaching [Dilts].** A coach "observes a person's behavior and gives him or her tips and guidance about how to improve in specific contexts and situations." Teaching "focuses on the acquisition of general cognitive abilities, rather than on particular performances in specific situations." A ride-along debrief is coaching. Explaining how an incumbent relationship holds together, and where it is thin, is teaching. A Ritual producer needs the second and usually gets the first.
 
 ---
 
-## Module 6 — Leader as coach (10 min)
+## Module 5 — Hear the level (8 min)
 
-**For agency leaders**
+**[Dilts] Each level has its own language.**
 
-- Listen for language before you prescribe.  
-- Don’t give Behavior accountability for Identity language.  
-- Coaching script:  
-  1. What’s the stuck Step / outcome?  
-  2. Tell me why in your words.  
-  3. Confirm bottom-up.  
-  4. Agree on level + one proof.  
-- CRISP / 1:1 hook: diagnose level, then pick tool.
+| Level | Listen for |
+|---|---|
+| Identity | "I am a…" "I'm not a…" |
+| Beliefs & Values | Judgments, rules, cause and effect: "if… then…," "one should…," "we have to…" |
+| Capability | "know," "how," "am able," "think" |
+| Behavior | Specific observable actions: "do," "act," "say" |
+| Environment | Observable details of the setting: places, times, things, people |
 
-**Practice:** Leader diagnoses a producer case from the workbook (partner or live hot seat).
+**"I can't do that here."** NLP trainers use this sentence to teach Dilts' levels: five words, five levels. Whichever word carries the stress tells you where the problem lives.
+
+Set-up: the sales leader says, *"Ask your ten best clients for introductions this month."* The producer says, "I can't do that here." Five different producers mean five different things:
+
+| Stress | Level | What they mean |
+|---|---|---|
+| **I** can't do that here | Identity | "Maybe the hunters can. I'm the relationship guy." |
+| I **can't** do that here | Beliefs & Values | "You don't ask clients for favors. It would cost me the relationship." |
+| I can't **do** that here | Capability | "I wouldn't know how to bring it up, or what to say when they hesitate." |
+| I can't do **that** here | Behavior | "I'll ask for a testimonial. Not names." |
+| I can't do that **here** | Environment | "Not this quarter. It's renewal season and two of them have open claims." |
+
+**[Randy]** His field notes on warm introductions have the same spread: "I don't know who they know" (capability). "I don't want to impose on my clients" (belief). "I'm just not comfortable asking" (identity).
+
+**Masks: the first answer is usually lower than the real one.** People report the safest level. "I got slammed" costs nothing to say. Randy's notes already flag two:
+
+- **[Randy]** "I think I need to do more work on their account before I…" Sounds like process. Underneath: *I haven't earned the right to ask.* A belief.
+- **[Randy]** "I just want to send an email and tell them I'm gonna call before I call so they're ready." Sounds like method. May be: *calling uninvited is an intrusion.* A belief.
+
+**How to unmask:** take away the stated obstacle and ask again. "Suppose the account work were done. Would you ask on Thursday?" Keep removing obstacles until the answer changes register, from logistics to "should," or from "should" to "I'm not."
 
 ---
 
-## Module 7 — Close (5 min)
+## Module 6 — Why the higher levels win (8 min)
 
-- Understand → Diagnose → Prove  
-- Homework: one cascade-down + one 48-hour proof at the diagnosed level  
-- Tease: same model inside Bignition Learning Center next  
+**[Dilts] The rule.** "The function of each level is to synthesize, organize and direct the interactions on the level below it. Changing something on an upper level would necessarily 'radiate' downward, precipitating change on the lower levels. Changing something on a lower level could, but would not necessarily, affect the upper levels."
+
+**[Dilts] The tree.** "A single identity is shaped by, and reflected in, a particular group of beliefs and values. Each belief and value, in turn, is related to a particular group of capabilities. The capabilities relate to specific groupings of behaviors, and the behaviors ultimately relate to particular clusters of environmental conditions."
+
+Draw it: one identity, a handful of beliefs, a dozen capabilities, a hundred behaviors, a thousand situations. Change one behavior and you have changed one behavior. Change one belief and everything hanging from it moves. That is why Randy's one question did what a month of "use the 5-Layer" could not.
+
+**[Dilts] What happens when you push from below.**
+- "Tying someone up, for instance, could stop that person from physically taking revenge, but could not keep him or her from continuing to plan revenge; in fact, it will often encourage it."
+- It is "much more expedient to teach a person to spell by providing an effective strategy for spelling rather than to simply punish them whenever they misspelled a word."
+
+**In an agency:** the mandated call block, the activity dashboard, the contest, the performance plan. Each can put a body in a chair. None reaches the belief. And a producer who is made to sit in a call block he doesn't believe in spends the hour planning how to get out of it.
+
+**The honest other half: "could, but would not necessarily."** Sometimes a behavior does travel up. One booked appointment from a 5-Layer sequence can change what a producer believes. It only counts if the belief is open to it. Dilts' teacher had the evidence in front of her and discounted it.
+
+**So the order is: question first, proof second.**
+1. Open the belief with a question (Randy's "seen and heard" question).
+2. Get a yes.
+3. Then go get the proof, inside 48 hours, while the belief is still open.
+
+**Then build downward.** A shift at the top is not the end. Dilts' alignment process carries the vision down into identity, into beliefs, into capabilities, into behavior, into the environment: "Notice how even the most insignificant seeming behaviors are reflections and manifestations of all of the higher levels within you." A new belief with no call block under it is a nice conversation.
+
+**The rule, restated for this course:** Find the highest level that is really stuck. Shift it there. Then build every level beneath it. Do not try to fix a higher level with a lower-level tool alone.
 
 ---
 
-## Split option (two Masterminds)
-- **Part A:** Modules 1–4 (understand stack + cascades)  
-- **Part B:** Modules 5–7 (diagnose + leader coach + proof)  
+## Module 7 — Ambition and mission: the two halves of a producer (8 min)
+
+**[Dilts] Identity has two sides.** "The ego is oriented toward survival, recognition and ambition. The soul is oriented toward purpose, contribution and mission. Charisma, passion and presence emerge naturally when these two forces are aligned."
+
+| | Ego side | Soul side |
+|---|---|---|
+| Purpose level | Ambition | Vision |
+| Identity | Role | Mission |
+| Beliefs & Values | Permission | Motivation |
+| Capability | Strategy | Energy |
+| Behavior | Reactions | Actions |
+| Environment | Constraints and dangers | Opportunities |
+
+> "Ego without soul creates 'blind ambition.' Soul without ego can lead to impotence and 'burnout.'"
+
+> "The bigger your vision, the more ambition you need in order to reach it. Similarly, the bigger your ambition, the more important it is for your vision to expand."
+
+**[Composite] Three producers every agency has**
+
+- **All ambition.** Knows his number to the dollar. Prospects can feel that they are a commission. He plateaus the year the lifestyle is covered, because nothing else was ever pulling.
+- **All mission.** "I just love taking care of my clients." Never asks for an introduction, never calls a stranger, answers email at 9 p.m. The book is flat and she is tired.
+- **Both.** Wants the seven-figure book, and can name the kind of business owner who is worse off this year because she hasn't called yet.
+
+**Where this sits in the 7 Steps (our mapping).** Step 1, Goals, is where ambition gets specific: wealth-building connected to daily activity. Step 2, Differentiation, is where mission gets specific: what a client gets from you that they are not getting now. Step 1 without Step 2 is all ambition. Step 2 without Step 1 is all mission.
+
+**[Dilts] The agency has both sides too.** The ego of a company is its owners and their concern with survival and profitability. Its soul is "the value it provides for customers." Lean too far to ego and "permission is required before any action can be taken." Lean too far to soul and it is a pleasant place that does not grow.
+
+**Two questions for the room**
+1. "What's your number, and what is it for?"
+2. "Who is worse off this year because you didn't call them?"
 
 ---
 
-## Open ask for Randy (later)
-Personal story where a wrong-level fix failed and a higher-level shift unlocked change — sales, leadership, or life.
+# PART B — DIAGNOSE AND LEAD
+
+## Module 8 — Case files (15 min; pick three or four to run live)
+
+All **[Composite]** unless marked. Run each the same way: read the symptom, let the room vote on the level, then reveal.
+
+### Case 1 — The Renewal Farmer
+- **Who:** Sixteen years in. Book around $850K, flat for four years. Clients love him.
+- **Symptom:** No new business to speak of.
+- **What leadership tried:** A new CRM. A minimum activity standard. A new-business bonus. "You need to get out more."
+- **What he says:** "I've got 140 accounts to take care of." "My clients expect me to pick up the phone." "I wrote plenty of new business to get here."
+- **How it reads:** Environment (too many accounts) and Behavior (no call block).
+- **What it is: Identity, held in place by values.** He is "the guy who takes care of his clients." Everything under that is in order. He believes responsiveness is why clients stay. He is superb at fixing problems. He spends the day doing it. His desk is built for it. The stack is perfectly aligned, around keeping what he has. Prospecting is not merely unscheduled. It takes time from the thing that makes him who he is.
+- **Why the fixes failed:** The activity standard was Dilts' rope. He complied for a month.
+- **The move:** Do not attack "takes care of his clients." Raise it. Taking care of your best 25 means a written service plan (Step 7), not a fast callback. Taking care of 140 means nobody gets your best. Then build down: belief (my best clients stay for what I do before they call), capability (the written plan, the introduction ask), behavior (plans for the top ten, small accounts to the service team), environment (the calendar that results).
+- **48-hour proof:** Two lists, the accounts that are his and the accounts that go to the team, and one written service plan.
+
+### Case 2 — The Script Reader
+- **Who:** Second year, on validation. Works hard.
+- **Symptom:** Sixty dials a week. One appointment a month.
+- **What leadership tried:** "Great activity. Keep going." Then more dials.
+- **What he says:** "I'm doing everything you told me." "They all say they're happy with their agent."
+- **How it reads:** Behavior is fine, so it must be the list or the market (Environment).
+- **What it is: Capability.** Behavior without a map, Dilts' "ritual." He can press the key. The first time a prospect leaves the script he has nowhere to go, and he asks to check back at renewal.
+- **The test:** Role-play with a different title and a different stall. It collapses.
+- **The move:** Teach before you coach. He needs the thinking: why an incumbent relationship holds, and where it is thin. Then BSAS drilled against five different stalls, not one.
+- **What happens if it is missed:** Dilts notes that activity at one level influences the level above it. Six more months of this and it becomes a belief ("cold call doesn't work"), then an identity ("I'm not cut out for this"). Unfixed lower levels climb.
+- **48-hour proof:** Five recorded role-plays, five different stalls.
+
+### Case 3 — The Quoter
+- **Who:** Six years in. The busiest person in the office.
+- **Symptom:** A pipeline full of quotes. Closes about one in six. "We got beat on price." "The incumbent matched us."
+- **What leadership tried:** More markets. Faster turnaround. More quotes.
+- **What she says:** "At the end of the day they buy on price." "I just need a shot at it."
+- **What it is: Belief.** Because she believes buyers buy on price, she runs a price process, gets treated as a price check, and reads every loss as confirmation. This is what Dilts means by beliefs "determine how events are given meaning."
+- **The question that opens it:** "The last three times the incumbent matched your number and kept the account, what did the buyer actually choose?" They paid the same price and chose not to change. Price was not the decision.
+- **Then build down:** Capability is Step 5 (pre-call strategy) and Step 6 (the Wedge Sales Call). Behavior is the next first call run without asking for a shot at the quote. Randy's line for Step 6: stop quoting, start winning.
+- **48-hour proof:** One account pulled out of the quote queue and into pre-call strategy.
+
+### Case 4 — The Networker
+- **[Randy] The line:** "Hey man, this is just not me. I'm more of a networker."
+- **What leadership tried:** A BSAS script and a mandatory Tuesday call block.
+- **What happened:** He sat in the block for three weeks. The calls sounded like a man waiting for the hour to end. The block quietly died.
+- **What it is: Identity.** "I am." A script is a capability fix. A call block is a behavior fix. Neither touches who he says he is.
+- **The move:** Do not argue with "networker." Ask what a networker is for: being known by the people who may need you. Then Randy's own point from the 5-Layer story: 200 prospects in your database who don't know you from Adam. A networker with 200 strangers in his database is not networking yet. The 5-Layer is how they come to know who you are and what you stand for. The tool becomes an expression of the identity instead of a violation of it. *(Suggested bridge. Randy to confirm it rings true.)*
+- **48-hour proof:** A 5-Layer sequence to the twenty names he would most like to know.
+
+### Case 5 — The One Who Won't Ask
+- **[Randy] Four lines, all from his field notes on warm introductions:** "I don't know who they know." "I think I need to do more work on their account before I…" "I don't want to impose on my clients." "I'm just not comfortable asking."
+- **The puzzle:** Four lines, four levels, and one producer can say all of them in the same conversation. Which do you treat?
+- **How to sort it:** Test the lowest first because it is cheap. Build the who-they-know map together in fifteen minutes. If the ask still doesn't happen, capability was a mask. Move up.
+- **What it usually is: Belief and value.** Asking is taking. The value underneath is honorable: never be a burden to people who trust you.
+- **The move:** Dilts says a mentor works by "validating his or her positive intentions." So: "You don't want to impose because you take the relationship seriously. Good. Now, her friend runs a company the same size, and nobody has looked at his program the way you looked at hers. Who is protected by you staying quiet?"
+- **48-hour proof:** One ask, to the client most likely to say yes.
+
+### Case 6 — The Coasting Top Producer
+- **Who:** Fifty-two. A $1.7M book. Hits the number without trying. Has not written a meaningful account in two years.
+- **What leadership tried:** A bigger goal. A new comp tier. A leaderboard.
+- **What he says:** "I've done this for 25 years." "What's another hundred grand going to change?"
+- **What it is: Purpose.** The ambition has been met and there is no "for whom, for what" beyond it. More ego fuel (money, rank) is the wrong level.
+- **The move:** The larger system. The two young producers who could learn from him. The clients' next generation. The agency after him.
+- **48-hour proof:** He takes one young producer on his next two first calls.
+
+### Leader cases
+
+#### Leader case 1 — The Producing Principal
+- **Who:** The owner. Still the top producer. The sales meeting is his war stories. His producers stay small.
+- **What he says:** "It's faster if I do it myself." "I'm a salesman, not a manager."
+- **What he tried:** Hired a sales coach. Bought a CRM. Set producer goals.
+- **What it is: his own Identity.** **[Dilts]** "The position of 'leader' is a role in a particular system. A person in the formal role of a leader may or may not possess leadership skills and be capable of leading."
+- **The move:** His identity before their behavior. From the best producer in the building to the reason there are five of them. Then down: belief (my leverage is other people's first calls), capability (diagnose a level, run a real one-on-one), behavior (weekly one-on-ones, joint calls where he does not take over), environment (hand off his own small accounts, the same move as Case 1).
+
+#### Leader case 2 — The Scoreboard Manager
+- **Who:** Monday pipeline meeting. Numbers on the screen. "You need to get your activity up." Meeting over.
+- **What it is:** He leads at Environment and Behavior only. Dilts calls this micro leadership. **[Dilts]** "Much of the focus of leadership has traditionally been on the level of behavior." "Simply prescribing behaviors does not insure that tasks will be accomplished and goals reached."
+- **What producers get:** The same sentence every Monday. The ones stuck at behavior improve. The others do not move.
+- **The move:** Keep the scoreboard. Add one question per producer per week from a level above behavior. And answer the questions Dilts (quoting Nicholls) says every member of an organization is silently asking: "What is this organization all about? Where do I fit in? How am I valued and judged? What is expected of me? Why should I commit myself?"
+
+#### Leader case 3 — The Kickoff Speech
+- **Who:** At the January kickoff the principal announces, "We are becoming a sales organization." By March nothing has changed.
+- **What it is:** A statement at the top with nothing built underneath. An announced identity is not a changed identity. You know an upper level has really changed when the lower levels start rearranging themselves.
+- **Read the agency as a stack:**
+
+| Level | The agency today | What "sales organization" would require |
+|---|---|---|
+| Purpose | "Take care of our clients" | A reason growth matters to someone besides the owners |
+| Identity | "We're a service agency" | Said and believed by the people who are not producers |
+| Beliefs & Values | What gets praised: retention, responsiveness, no complaints | New business praised in the same breath |
+| Capability | **[Dilts]** "infrastructures available to support communication, innovation, planning and decision making" | Pre-call strategy sessions, a way to hand off service, a prospect database |
+| Behavior | Procedures: renewals worked, certificates issued | Call blocks kept, first calls run, introductions asked for |
+| Environment | Producers sit with their service work | Calendars and desks that make selling possible |
+
+- **The move:** Walk it down one level at a time, and say out loud what the agency will stop doing.
+
+---
+
+## Module 9 — The self-diagnostic (15 min, workbook)
+
+**Not a psychometric test.** It is a structured way to hear yourself. Use it on one stuck outcome at a time.
+
+**Step 1.** Name the thing you are not doing. One of the 7 Steps, or a leadership job. Write, in your own words, why it isn't happening.
+
+**Step 2.** Score each statement about that one thing. 2 = true. 1 = sometimes. 0 = not true.
+
+| Level | Statements |
+|---|---|
+| **Environment** | There is a specific, recurring time for this on my calendar, and it survives a normal week. · Everything I need is ready before I start. I don't spend the time getting ready. · Service work has somewhere else to go during that time. · The people around me make this easier, not harder. |
+| **Behavior** | In the last two weeks I actually did it, and I can show the record. · I know exactly what the first physical action is. · When I miss, I can name what I did instead. · Nobody has to remind me. |
+| **Capability** | I can do this well when the situation changes: a different buyer, an objection I haven't heard. · I know what to do in the first twenty seconds after they push back. · I could teach a new producer why it works. · My results per attempt are getting better. |
+| **Beliefs & Values** | I believe this works, for someone like me, in my market, now. · I believe the person on the other end is better off because I did it. · When it doesn't work, I treat it as information, not as proof. · Doing it does not cost me something I value more. |
+| **Identity** | Doing this feels like me. · I would be comfortable if my best client watched me do it. · I think of myself as someone who is building something, not someone protecting something. · If I succeeded at this I would still be someone I recognize and like. |
+| **Purpose** | I can name who, besides me, is better off if I get this done. · The number I'm chasing is for something specific. · This would still matter to me in a bad month. · My ambition and my contribution point the same way. |
+
+**Step 3.** Total each level (0–8). The lowest level is your first suspect. If two tie, test the lower one first because it is cheap to rule out. If the stall survives that fix, the higher one is the real one.
+
+**Step 4.** Confirm with one question.
+
+| If your low score is | Ask yourself |
+|---|---|
+| Environment | "If that were fixed by Friday, would I do it Monday?" |
+| Behavior | "I know how, I believe in it, it feels like me, and I still don't?" |
+| Capability | "Does it hold up when the situation changes?" |
+| Beliefs & Values | "I can. What makes it not worth it?" Notice your stomach when you answer |
+| Identity | "If I did this every week, who would I be? Do I want to be that person?" |
+| Purpose | "If I hit the number, then what? For whom?" |
+
+**Step 5.** Name the wrong fix you have been using on yourself. Then choose the right kind of help (Module 10) and one 48-hour proof.
+
+---
+
+## Module 10 — Leading at every level (12 min)
+
+**[Dilts]** Leaders are people "committed to 'creating a world to which people want to belong.'" The levels of leadership: behavior is "influencing people's actions," capability is "influencing people's minds," beliefs and values is "influencing people's hearts."
+
+### Six kinds of help, one for each level [Dilts, *From Coach to Awakener*]
+
+| Level | Role | Dilts' description | In an agency |
+|---|---|---|---|
+| Environment | **Guide / caretaker** | "Providing a safe and supportive environment… making sure that what is needed is available, and that there are no unnecessary distractions or interferences from the outside." | Protect the call block. Move small accounts to the service team. Put the list in their hands |
+| Behavior | **Coach** | "Observes a person's behavior and gives him or her tips and guidance about how to improve in specific contexts and situations." | Listen to the call. Ride along. One specific observation, one specific change |
+| Capability | **Teacher** | "Helps a person to develop new strategies for thinking and acting." | Teach how an incumbent relationship works before drilling the script. BSAS, 5-Layer, the Wedge Sales Call |
+| Beliefs & Values | **Mentor** | "Believing in the person and validating his or her positive intentions… frequently through the mentor's own example." | Honor the reason for the resistance. Ask the question that reopens the belief. Tell your own version |
+| Identity | **Sponsor** | "You exist. I see you. You are valuable… You belong here. You have something to contribute." | The second-year producer wondering if he belongs. The veteran becoming something new |
+| Purpose | **Awakener** | "Puts other people in touch with their own missions and visions by being in full contact with his or her own vision and mission." | You cannot wake up a purpose in someone else that you have lost yourself |
+
+**The wrong-role mistakes**
+- Coaching (tips) someone who needs a sponsor.
+- Sponsoring (encouragement) someone who needs a teacher.
+- Guiding (clearing the calendar) for someone whose belief will fill it right back up.
+
+### Six questions for a ten-minute one-on-one
+Ask in this order. Stop climbing when the answer changes register.
+
+1. **Environment.** "Where and when is this supposed to happen? What is in that slot now?"
+2. **Behavior.** "Walk me through the last time you did it. What exactly did you do?"
+3. **Capability.** "When they said that, what were your options? What went through your head?"
+4. **Beliefs & Values.** "What do you believe happens on the other end when you do this? What does it cost you?"
+5. **Identity.** "When you picture doing this every week, is that you?"
+6. **Purpose.** "If this works, who is better off besides you?"
+
+### Where do you spend your leadership? [Dilts, after Nicholls]
+
+| | Levels | Looks like |
+|---|---|---|
+| **Micro** | Environment, Behavior, Capability | The pipeline meeting. Activity standards. Training |
+| **Macro** | Beliefs & Values, Identity | Path-finding and culture-building. What we stand for, where each producer fits |
+| **Meta** | Identity, Purpose | Linking people, through a vision, to something larger than the agency |
+
+Most sales management lives in the top row. Leader cases 1–3 (Module 8) are what that looks like.
+
+---
+
+## Module 11 — Align and prove (6 min)
+
+**[Dilts] The level alignment walk**, adapted to one goal. Fill it in from the bottom up, then read it from the top down.
+
+| Level | Dilts' prompt | A producer's version (example, replace with your own) |
+|---|---|---|
+| Environment | "When and where?" | Tuesday and Thursday, 8:00–9:30, door closed, forty names loaded Monday night |
+| Behavior | "What will I do?" | Run the 5-Layer sequence and make the follow-up calls |
+| Capability | "How will I carry out those behaviors?" | Hear "we're happy" and open a conversation about what isn't getting done |
+| Beliefs & Values | "Why? What values are important? What beliefs guide me?" | Owners deserve to know what they are not getting. Being known is how I earn the call |
+| Identity | "Who am I? What kind of person am I being called to become?" | A producer building a seven-figure book of clients who would fight to keep me |
+| Purpose | "Who else am I serving? What is the vision?" | My family's freedom. Owners and their people, better protected because I showed up |
+
+**Close**
+- See the level. Hear the level. Help at the level.
+- Homework: the self-diagnostic on one stuck outcome, the alignment walk for it, one 48-hour proof.
+- Leaders: run the six questions with one producer this week. Write down the level before you prescribe anything.
+
+---
+
+## Timing
+
+| | Modules | Minutes |
+|---|---|---|
+| **Part A — See the levels** | 1–7 | ≈ 60 |
+| **Part B — Diagnose and lead** | 8–11 | ≈ 55 |
+| **Single-session cut (≈ 70 min)** | 1, 2, 3 (table only), 4, 5, two cases from 8, 9, close | |
+
+---
+
+## Parked: the five famous lives
+
+v1 walked Disney, Jordan, Oprah, Jobs and Serena Williams down the stack. They are out of the course for now, for three reasons:
+
+1. The beliefs and purposes were written by us and attributed to real people. None were sourced.
+2. Some of the facts are shaky as commonly told.
+3. They pulled attention away from the room's own world. Dilts' piano and speed limit do the "make it concrete" job in thirty seconds each, and they are his.
+
+The v1 text is in git history and the v1 deck is still in Drive (links in the [[Logical Levels Mini-Course — Brief]]). If Randy wants well-known people back, the right version is one documented moment per person, quoted and sourced, as an opener only.
+
+---
+
+## Open asks for Randy
+
+1. **Real cases to replace composites.** Any producer or leader (name changed) who fits Cases 1–6 or the three leader cases.
+2. **Case 4 bridge.** Does "a networker with 200 strangers in his database is not networking yet" ring true in your voice?
+3. **StoryCapture, books, Monday Mastermind searches** could not be run from this machine (they live on your Windows PC). Run all three on "logical levels," "beliefs create behavior," and "5-Layer" before recording, and add the story file, book id and Mastermind title here.
+4. **Language bank gaps** still open: Step 1 beliefs and identity lines; Steps 2, 5, 6, 7.

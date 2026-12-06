@@ -1,48 +1,76 @@
-# Logical Levels Mini-Course — Brief (locked)
+# Logical Levels Mini-Course — Brief (v2)
 
-**Working title options**
-- Logical Levels: Stop Fixing the Wrong Problem
-- The Change Stack
-- Where Change Actually Breaks
+**Title:** Logical Levels: Stop Fixing the Wrong Problem  
+**Subtitle:** Why capable producers stall, and how to find the level where it is actually stuck  
+**Audience:** Commercial insurance **producers** and **agency leaders**  
+**Jobs of the piece:** Understand yourself · diagnose where you are stuck · leaders give the right kind of help  
+**Tone:** Randy teaching. Dilts' own demonstrations first, then the same thing inside an agency.  
+**Stack (full model):** Environment → Behavior → Capability → Beliefs & Values → Identity → **Purpose** (no "Spirit"; Purpose = Dilts' Spiritual / Vision & Purpose slot)  
+**Delivery:** Two Monday Masterminds (Part A ≈ 60 min, Part B ≈ 55 min) with slides and a PDF workbook, then the same spine as Bignition Learning Center lessons  
+**Dilts sources:** [[Logical Levels — Dilts Sources]] (seven primary sources, quotes checked against the source text)
 
-**Audience:** Commercial insurance **producers** + **agency leaders**  
-**Domain mix:** General life & business · sales examples · non-sales examples  
-**Primary outcomes of change:** Producer selling · leading/building an agency · (secondary) personal habits  
-**Jobs of the piece:** Understand the model · self-diagnose · leaders coach producers  
-**Tone:** Randy teaching, story-driven + frameworks + workbook  
-**Stack (full model):** Environment → Behavior → Capability → Beliefs & Values → Identity → **Purpose** (no “Spirit”)  
-**Must teach:** Cascade **down** (Purpose → … → Environment) and cascade **up** (diagnose / intervene upward)  
-**Must teach:** Lived **meaning** under every level — especially Purpose, Identity, Beliefs & Values (Beliefs ≠ Values; Identity ≠ Purpose). Labels alone are useless.  
-**Must teach:** Crystal-clear **Capability vs Behavior** (*can* vs *did*) with acid test.
-**Must teach:** Five household lives on the stack (Disney, Jordan, Oprah, Jobs, Serena) so Dilts isn’t sterile.
-**Must teach:** Dilts’ own language first (questions, glosses, radiate-down rule, ABC’s) from NLPU — then producer meaning. Purpose = Dilts’ Vision & Purpose / Spiritual slot.  
-**Dilts sources:** [[Logical Levels — Dilts Sources]] · https://www.nlpu.com/Articles/LevelsSummary.htm · https://www.nlpu.com/Articles/LevelsAlignment.htm  
-**V1 delivery:** Mastermind slides + PDF workbook → later Bignition Learning Center  
-**Anchor story (captured):** 5-Layer Voicemail/Email — Behavior push (“use this”) failed; Belief reframe (“seen and heard / they’ll know who you are”) unlocked yes → behavior followed.  
+## The two ideas the room leaves with
 
-## Example domains (required)
-- Fitness / health  
-- Money  
-- Learning a skill  
-- Career identity  
-- Sales identity / producer selling  
-- Agency leadership  
+1. **"Not doing it" is six different problems.** Each needs a different kind of help.
+2. **A stuck producer is not broken.** Their levels are lined up around something other than the goal, usually protecting what they already have.
 
-## Course modules (v1)
-1. The wrong-fix problem  
-2. The full stack (six levels)  
-3. Cascade down — purpose drives the rest  
-4. Cascade up — diagnose from language & evidence  
-5. Self-diagnosis lab (workbook)  
-6. Leader as coach — diagnosing producers  
-7. Close — one proof at the right level  
+## Must teach (v2)
 
-## Related assets
-- [[Logical Levels Mini-Course — Outline]]
-- `Plans/Mastermind Assets/Logical-Levels-Mini-Course.pptx` (32 slides · can vs did + five lives + 5-Layer)
-- `Plans/Mastermind Assets/Logical-Levels-Workbook.pdf` (8 pages · Cap vs Beh acid test + famous → yours)
-- Five lives: Disney · Jordan · Oprah · Jobs · Serena
-- Capability = can · Behavior = did
-- [Workbook PDF](https://drive.google.com/file/d/17BJS-jHRz8XHMR6kLrH4ed_8o4xbAHNy/view)
-- [PowerPoint](https://docs.google.com/presentation/d/1XzNnAOwfKhWgLOvgR0JbXhzPkbFHvU46/edit)
-- [Google Slides](https://docs.google.com/presentation/d/1BaIOdg02yEediJFLm9OBCqyXKz7KHfNScqfiVSxP4c8/edit)
+- **Dilts' own illustrations, quoted and sourced:** one judgment at five levels ("dangerous"), the spelling test, the piano, the speed limit, the teacher who "couldn't spell," the inverted tree, the rope, ego and soul, six kinds of support, micro / macro / meta leadership, the alignment walk.
+- **Every example is a producer or agency-leader situation.** No fitness, money or golf.
+- **Six levels everywhere.** Beliefs and values are two things on one level.
+- **Behavior vs Capability = the act vs the range.** One act you could film vs the inner map that produces the right act when the situation changes. Four boxes: Performing, Ritual, Withheld, Untrained. (Replaces "can vs did.")
+- **The rule, stated correctly:** find the highest level that is really stuck, shift it there, then build every level beneath it. Question first, proof second, then build down. (Replaces "never drop down.")
+- **Hear the level:** Dilts' verbal cues, "I can't do that here," and unmasking (the first answer is usually lower than the real one).
+- **Ambition and mission:** Dilts' ego and soul as the two halves of a producer.
+- **Leaders:** correct low, recognize high · six kinds of help · six one-on-one questions · the agency itself as a stack.
+
+## Labeling rule
+
+- **[Randy]** — his real 5-Layer story and lines taken verbatim from his field notes. Never altered.
+- **[Dilts]** — quoted, with the source.
+- **[Composite]** — teaching cases. Never presented as Randy's stories. Replace with real producers when available.
+
+**Anchor story (captured, Randy's):** 5-Layer Voicemail & Email. Behavior push ("use the 5-Layer") failed. Belief question ("Would this help you be seen and heard… because they now know who you are and what you stand for?") got a yes. That was the belief change.
+
+## Course modules (v2)
+
+**Part A — See the levels**
+1. Two people who had the tool and didn't use it  
+2. Feel the levels before you learn them  
+3. The six levels inside an agency  
+4. Behavior is not capability  
+5. Hear the level  
+6. Why the higher levels win  
+7. Ambition and mission  
+
+**Part B — Diagnose and lead**
+8. Case files (six producers, three leaders)  
+9. The self-diagnostic (24 statements, workbook)  
+10. Leading at every level  
+11. Align and prove  
+
+## Assets (v2)
+
+- [[Logical Levels Mini-Course — Outline]] — content source of truth
+- `Plans/Mastermind Assets/Logical-Levels-Mini-Course.pptx` — 45 slides with speaker notes
+- `Plans/Mastermind Assets/Logical-Levels-Workbook.pdf` — 13 pages, fill-in
+- `Plans/Mastermind Assets/build/` — generators (`build_deck.py`, `build_workbook.py`, shared content in `ll_common.py`). Edit the content there and re-run to regenerate both files.
+- [PowerPoint v2](https://docs.google.com/presentation/d/1ajbZktpgroTjuVvvXLABgppgmL3JUcvB/edit)
+- [Google Slides v2](https://docs.google.com/presentation/d/14rRSQWMSETziUGSOCVl6iDnvTmMbtQLWuQSFPrxQJjI/edit)
+- [Workbook PDF v2](https://drive.google.com/file/d/1Huf27pb4oHzNK4XcKL3dpxMLL7pjLkrf/view)
+
+## Open for Randy
+
+- Replace composites with real producers and leaders (cases 1, 2, 3, 6 and the three leader cases).
+- Case 4 (The Networker) uses Randy's line; the bridge from "networker" to the 5-Layer is ours. Confirm or reword.
+- Story Capture, books and Monday Mastermind searches have not been run for this version. They live on Randy's Windows machine. Run them and add citations (story file, book id, Mastermind title) before this is taught.
+- Five famous lives (Disney, Jordan, Oprah, Jobs, Serena) are parked. Reasons and how to restore them are at the end of the Outline.
+
+## Previous version (v1, superseded)
+
+32 slides and an 8-page workbook built on "can vs did" and the five famous lives.
+
+- [Workbook PDF v1](https://drive.google.com/file/d/17BJS-jHRz8XHMR6kLrH4ed_8o4xbAHNy/view)
+- [PowerPoint v1](https://docs.google.com/presentation/d/1XzNnAOwfKhWgLOvgR0JbXhzPkbFHvU46/edit)
+- [Google Slides v1](https://docs.google.com/presentation/d/1BaIOdg02yEediJFLm9OBCqyXKz7KHfNScqfiVSxP4c8/edit)
