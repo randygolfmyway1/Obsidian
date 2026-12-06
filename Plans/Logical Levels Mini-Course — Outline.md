@@ -43,30 +43,90 @@ Producer: **Yes.** That was the belief change. Behavior followed.
 
 ---
 
-## Module 2 — The full stack (12 min)
+## Module 2 — The full stack + lived meaning (18–20 min)
 
-**Six levels (main model)**
-
-| Level | Question | Meaning |
-|---|---|---|
-| **Purpose** | For what? | Mission, contribution, the bigger “why I’m here” |
-| **Identity** | Who am I? | Role, self-concept |
-| **Beliefs & Values** | Why? What’s true / important? | Rules, meaning, priorities |
-| **Capability** | How? | Skills, strategies, processes |
-| **Behavior** | What am I doing? | Specific actions |
-| **Environment** | Where / when / with whom? | Context, constraints, triggers |
+**Teaching point:** The labels are useless until people can *feel* each level. Most producers hear “Purpose / Identity / Beliefs” as jargon. Our job is to put **meaning** under every word — so they can hear themselves on the stack.
 
 **Visual:** Vertical stack — Purpose at top, Environment at bottom.
 
-**One line each in producer + life language**
-- Purpose: “Build a 7-figure book so my family is free” / “Be healthy enough to play with my kids at 70”
-- Identity: “I’m a trusted advisor” / “I’m a disciplined person”
-- Beliefs: “Hard conversations help buyers” / “Sleep is non-negotiable”
-- Capability: BSAS / RHI / how to strength-train
-- Behavior: Made the calls / hit the workout
-- Environment: Quiet call block / gym 3 blocks away / no junk food in house
+### Meaning bank (teach one level at a time — not a table dump)
+
+#### Environment — “The water you swim in”
+- **Question:** Where / when / with whom?
+- **Lived meaning:** The room, calendar, tools, people, noise, and constraints that make action easy or impossible. Not motivation — **setup**.
+- **It is:** An open calendar block, a dialable list, a closed door, a gym bag by the door, kids asleep, CRM logged in.
+- **It is not:** “I should want it more.” Environment is logistics, not character.
+- **Healthy:** Context supports the action without a daily fight.
+- **Blocked feel:** “I never get a clean shot at this.”
+- **Producer hear:** “Open office — I can’t call.” · “Phone’s buried.” · “No list ready.”
+- **Life hear:** “Gym is 40 minutes away.” · “Kitchen full of junk.”
+
+#### Behavior — “What actually happened”
+- **Question:** What am I doing / not doing?
+- **Lived meaning:** Observable action. Calendar truth. Did your hands and mouth do the thing — or not?
+- **It is:** Made the 20 dials. Sent the 5-Layer sequence. Asked for the intro. Wrote the service plan.
+- **It is not:** Intention, planning, “I was going to…,” research dressed as progress.
+- **Healthy:** The action shows up on schedule without a debate.
+- **Blocked feel:** “I keep meaning to — and the week ends.”
+- **Producer hear:** “Got slammed.” · “Forgot.” · “I’ll do it when I can.”
+- **Life hear:** “Skipped again.” · “Didn’t open the laptop.”
+
+#### Capability — “Can I run the play under pressure?”
+- **Question:** How?
+- **Lived meaning:** Skill + strategy + process living in your nervous system — not a PDF on a shelf. The playbook you can execute when someone pushes back.
+- **It is:** BSAS when they stall. 5-Layer written and sequenced. RHI ask you can say out loud. A 3-day lift program you actually know.
+- **It is not:** Owning the tool while freezing in the moment. “I watched the video” ≠ Capability.
+- **Healthy:** Clear next move; reps make it smoother.
+- **Blocked feel:** “I don’t know what to say / do next.”
+- **Producer hear:** “I freeze at the gatekeeper.” · “Don’t know who they know.” · “This is complicated.”
+- **Life hear:** “I don’t know how to program a week of training.”
+
+#### Beliefs & Values — “What’s true, and what wins the tradeoff”
+- **Question:** Why? What’s true? What’s important?
+- **Lived meaning (split them):**
+  - **Beliefs** = your map of reality. What you treat as true about how the world works (“cold call doesn’t work,” “they’ll hate being asked,” “this will get me seen and heard”).
+  - **Values** = what wins when two goods collide. Family vs. grind. Being liked vs. being useful. Comfort vs. growth. Values decide the tradeoff Beliefs argue about.
+- **It is:** “Outreach protects buyers from silence.” · “Consistency beats intensity.” · “Being seen and heard matters more than waiting to be discovered.”
+- **It is not:** A pep talk. Affirmations without evidence. Capability you refuse to use.
+- **Healthy:** Beliefs support the action; values make the tradeoff feel clean.
+- **Blocked feel:** “I know how — I just can’t make myself.” (5-Layer story lives here.)
+- **Producer hear:** “Cold call doesn’t work.” · “I don’t want to impose.” · “People hate being interrupted.”
+- **Life hear:** “I’ll always quit.” · “I deserve this” (after stress spending).
+- **Coach test:** They have Environment + Behavior structure + Capability — and still stall. Ask: *What would have to be true for this to be worth doing?*
+
+#### Identity — “Who this would make me”
+- **Question:** Who am I?
+- **Lived meaning:** The self-story that makes some actions feel natural and others feel like **betrayal of self**. Identity isn’t a job title on LinkedIn — it’s who you refuse to become, and who you’re proud to be.
+- **It is:** “I’m a trusted advisor who initiates hard conversations.” · “I’m someone who trains.” · “I’m building a 7-figure book.”
+- **It is not:** Fake bravado. A slogan you don’t believe. A Behavior checklist.
+- **Healthy:** The required action fits who you are — or who you’re becoming — so it doesn’t feel slimy.
+- **Blocked feel:** “That’s just not me.” Action feels like putting on the wrong skin.
+- **Producer hear:** “I’m more of a networker, not a hunter.” · “I’m not a pushy salesperson.” · “I’m just not comfortable asking.” · “I’m not a million-dollar producer.”
+- **Life hear:** “I’m not an athlete.” · “I’m not a disciplined person.”
+- **Coach test:** Listen for **I am / I’m not**. Don’t prescribe call blocks to an Identity snag.
+
+#### Purpose — “For what — if this all works?”
+- **Question:** For what?
+- **Lived meaning:** The north star that makes the whole stack worth organizing. Not a poster slogan — the reason the book, the agency, the health, the marriage *exists*. Purpose answers: *If I got the result, what would that make possible that matters?*
+- **It is:** “So my family is free.” · “So I’m strong enough to play with my kids at 70.” · “So buyers aren’t left alone in silence with the wrong program.” · “So the agency outlives my grind.”
+- **It is not:** A revenue number alone. “Hit goal” without a human reason. Mission-speak you copied from someone else.
+- **Healthy:** Lower levels have a reason to realign. Hard days still point somewhere.
+- **Blocked feel:** “I don’t even know why I’m building this.” Effort feels hollow; Motivation dies after the first no.
+- **Producer hear:** “I don’t know why I’m building this book.” · “I’m just trying to keep up.”
+- **Life hear:** “I forgot what this was for.”
+- **Coach test:** If Purpose is fuzzy, Behavior becomes a random chore list. Reconnect Purpose → Goals (Step 1) before stacking tactics.
+
+### Teach sequence for Module 2
+1. Show the empty stack (six names) — “These are just words right now.”  
+2. Fill **Environment → Purpose** one level at a time with lived meaning (above).  
+3. Pause on **Beliefs vs Values** — most people mush them; keep them distinct.  
+4. Pause on **Identity vs Purpose** — Identity is who; Purpose is for what.  
+5. Bring back 5-Layer: Capability existed; Belief was empty of meaning until “seen and heard.”  
+
+**Outcome:** Audience can point to a level and say what it *means in their life*, not recite Dilts vocabulary.
 
 ---
+
 
 ## Module 3 — Cascade DOWN (10 min)
 
@@ -125,13 +185,14 @@ Symptom: “I’m not making prospecting calls.”
 
 ## Module 5 — Self-diagnosis lab (15 min) — WORKBOOK
 
+0. **Before scoring:** write lived meaning for Purpose, Identity, Beliefs, Values, Capability, Behavior, Environment in your own words (workbook pp. 2–3).  
 1. Name one stuck outcome (sales, leadership, or personal).  
 2. Write exact language: why isn’t it happening?  
-3. Score each level: Clear / Fuzzy / Blocking.  
+3. Score each level: Clear / Fuzzy / Blocking (using *your* meanings).  
 4. Circle the **lowest true snag** (bottom-up).  
 5. Write the **wrong fix** you’ve been using.  
 6. Design a **right-level intervention** + 48-hour proof.  
-7. Optional: write the cascade **down** from Purpose for this same outcome (one line per level).
+7. Cascade **down** from Purpose — one meaningful line per level (not slogans).
 
 ---
 
