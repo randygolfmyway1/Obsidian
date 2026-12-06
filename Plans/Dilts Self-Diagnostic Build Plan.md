@@ -186,27 +186,37 @@ Swap “pushy hunter” / “I’m not a million-dollar producer” for “trust
 
 ---
 
-## Build phases
+## Dual MVP (locked)
+
+Randy chose two surfaces:
+
+1. **Monday Mastermind** — live diagnostic teaching + exercise (ship first).
+2. **Bignition online self-diagnostic** — producer goes in alone, runs the model, gets Step + level + next action (ship second; same engine).
+
+Same brain, two doors. Mastermind proves the language and fixes in public; Bignition productizes the loop.
+
+### Build phases (revised)
 
 | Phase | Name | Outcome | Ship |
 |---|---|---|---|
-| 0 | Language bank | Real phrases per **Step × Dilts level** (7×4 = 28 cells) | Lexicon + wrong-fix examples |
-| 1 | Static decision tree | Worksheet: Step → level → fix | Obsidian / Notion one-pager |
-| 2 | Guided self-diagnostic | Self-serve inside 7 Steps curriculum | Interactive flow (chat or form) |
-| 3 | Intervention library | Every Step asset tagged by Dilts level | Playbooks + evidence + identity scripts |
-| 4 | Coach + system loop | KPI miss → diagnose Step + level; leaders coach the level | Bignition coach mode |
+| 0 | Language bank | Phrases per Step × level (1·3·4 seeded) | Lexicon in this plan |
+| 1a | **Mastermind MVP** | Live session: teach Dilts on 7 Steps + run one Step live | Facilitator run-of-show + producer worksheet |
+| 1b | Field refine | Capture more quotes from Mastermind chat/Q&A | Bank v2 |
+| 2 | **Bignition self-diagnostic** | Online flow: pick Step → paste why → diagnose → action | In-app tool (Learning Center or Goals/Dashboard entry) |
+| 3 | Intervention library | Each result routes to tagged Bignition asset | Deep links to BSAS, RHI, My Goals, etc. |
+| 4 | Coach loop | Leader sees producer’s diagnosis; coaches the level | Leader view / CRISP hook |
 
-### MVP shape (Phases 1–2)
+### Shared engine (both MVPs)
 
-- **Input:** Which of the 7 Steps is stuck, 2–4 sentences in their words, optional “what I already tried on that Step.”
+- **Input:** Which of the 7 Steps is stuck, 2–4 sentences in their words, optional “what I already tried.”
 - **Process:** Cue-scan Dilts level → 1–2 confirm questions bottom-up → lock Step + level.
-- **Output:** Step + stuck level + evidence quote + right-fix pack from that Step (≤3 actions) + 48-hour Bignition proof.
+- **Output:** Step + stuck level + evidence quote + ≤3 right actions + 48-hour proof.
 
 ### Success metrics
 
-- Time to diagnosis: under 7 minutes
-- Coach agreement with diagnosed level: ≥80% on sample cases
-- Proof action completed within 48 hours
+- Mastermind: producers can name their Step + level before leaving the call
+- Self-diagnostic: under 7 minutes to a result
+- Proof action completed within 48 hours (visible in Bignition)
 
 ---
 
@@ -214,19 +224,20 @@ Swap “pushy hunter” / “I’m not a million-dollar producer” for “trust
 
 - **Sales Fusion:** 7 Steps (producer) + 5 Steps to Extraordinary Growth (leader) + Bignition. Dilts is the producer stuck-layer inside 7 Steps; Accountability Coaching can reuse the same language for leaders.
 - **Chain series:** Chain links (Goals, BSAS, RHI, Pipeline, Service Plan) are Step content; Dilts explains a broken link without replacing the chain.
-- **2026 Mastermind:** “Show Me the Deal,” Discipline Gap, Beliefs Create Behavior, Prospecting Without Romance — Dilts is the diagnostic that decides which Mastermind tool to pull.
+- **2026 Mastermind:** “Show Me the Deal,” Discipline Gap, Beliefs Create Behavior — this diagnostic episode decides which tool to pull when producers stall.
 
 ---
 
 ## Recommended next step
 
-**Phase 0–1 first:** build the **7×4 language bank** starting with Steps **1, 3, and 4** (Goals, Prospecting/BSAS, RHI) — highest stuck volume — then ship a Step-first decision-tree worksheet before any app UI.
+Ship **Monday Mastermind run-of-show** next (see `Plans/Monday Mastermind — Dilts Stuck Diagnostic.md`), then spec the Bignition screen flow from the same decision tree.
 
 ---
 
 ## Related
 
 - Canvas: [Dilts Self-Diagnostic Build Plan](https://cursor.com/canvas/store-ee42626e-df94-4720-ae8c-609bb0d20ce8/5913976b-4957-4400-8099-e4dd37a549b1)
-- Producer Playbook 7 Parts (Bignition cold-email / curriculum source)
+- [[Monday Mastermind — Dilts Stuck Diagnostic]]
+- [[Bignition — Dilts Self-Diagnostic Spec]]
+- Producer Playbook 7 Parts (curriculum source)
 - Notion Mastermind theme notes (2026 “Show Me the Deal”)
-- Existing stub task: Producer Logic Tree (empty — candidate home for Phase 1 tree)
