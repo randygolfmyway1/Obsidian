@@ -13,7 +13,7 @@
 **Stack (full model):** Environment → Behavior → Capability → Beliefs & Values → Identity → **Purpose** (no “Spirit”)  
 **Must teach:** Cascade **down** (Purpose → … → Environment) and cascade **up** (diagnose / intervene upward)  
 **V1 delivery:** Mastermind slides + PDF workbook → later Bignition Learning Center  
-**Story:** Personal Randy story TBD — ask later; use domain examples for now  
+**Anchor story (captured):** 5-Layer Voicemail/Email — Behavior push (“use this”) failed; Belief reframe (“seen and heard / they’ll know who you are”) unlocked yes → behavior followed.  
 
 ## Example domains (required)
 - Fitness / health  
@@ -34,8 +34,8 @@
 
 ## Related assets
 - [[Logical Levels Mini-Course — Outline]]
-- `Plans/Mastermind Assets/Logical-Levels-Mini-Course.pptx` (22 slides)
-- `Plans/Mastermind Assets/Logical-Levels-Workbook.pdf` (4 pages)
-- [Workbook PDF](https://drive.google.com/file/d/14kF_GqVc33fkWNKIvD72yzvFj4869lB3/view)
-- [PowerPoint](https://docs.google.com/presentation/d/1cLK8hAidRJSw_37A90dGCDMJHiACOncV/edit)
-- [Google Slides](https://docs.google.com/presentation/d/1eW9CfIhU8NKUPjG7VQNJPCGwgslwsgnP-uXCUX7WqaI/edit)
+- `Plans/Mastermind Assets/Logical-Levels-Mini-Course.pptx` (23 slides · 5-Layer story sequence)
+- `Plans/Mastermind Assets/Logical-Levels-Workbook.pdf` (4 pages · anchor story on p.2)
+- [Workbook PDF](https://drive.google.com/file/d/1_qoqn2Yq_XmaFZ8tHCHjIVfmdLkK577n/view)
+- [PowerPoint](https://docs.google.com/presentation/d/17PWTSCJ53N7Ix596AZRElBK22HdHMthG/edit)
+- [Google Slides](https://docs.google.com/presentation/d/1LLFav7RIIhny4lrfAtSgveUwqQh7m_JgjSzDUWWVCLA/edit)

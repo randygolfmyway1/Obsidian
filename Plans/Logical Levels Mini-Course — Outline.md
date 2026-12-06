@@ -10,14 +10,29 @@
 
 **Teaching point:** Change fails when the tool doesn’t match the level of the stuck.
 
-**Story beat (generic for now):**  
-Someone tries harder at the gym, buys another budget app, takes another sales course — and nothing sticks. Not because they’re lazy. Because they treated a Belief or Identity problem like a Behavior problem.
+**Anchor story (Randy — 5-Layer):**  
+Bignition’s **5-Layer Voicemail & Email** stacks problems so the producer is positioned as a problem-solver — when the prospect has a problem, they think of you. Without it (or something like it), you can have **200 cold prospects** who don’t know you from Adam. Even if you’re a great problem-solver, **they don’t know you exist**.
 
-**Framework:** Wrong medicine metaphor.
+Coaching was stuck at **Behavior**: “Just use the 5-Layer.”  
+Shift to **Beliefs**: “Would this help you be **seen and heard**, and increase the likelihood someone emails you back or takes your call — because they now know who you are and what you stand for?”  
+Producer: **Yes.** That was the belief change. Behavior followed.
+
+**Teaching map of the story**
+| Level | What was happening |
+|---|---|
+| Environment | 200 cold names in the database |
+| Behavior | Not running 5-Layer (coach pushing “use this”) |
+| Capability | Tool exists in Bignition (5-Layer) |
+| **Beliefs** | **Snag:** didn’t believe it would get them seen/heard/returned |
+| Identity | (not the primary snag here) |
+| Purpose | Being known as the problem-solver when they need help |
+
+**Framework:** Wrong medicine metaphor — Behavior prescription for a Belief block.
 
 **Examples (quick hits)**
 | Domain | Wrong fix | Real level |
 |---|---|---|
+| **5-Layer / prospecting** | “Just use the 5-Layer” (Behavior) | Belief: “This gets me seen & heard” |
 | Fitness | Another workout plan | Belief: “I’ll always quit” / Identity: “I’m not an athlete” |
 | Money | New budgeting app | Belief: “I deserve this” after stress |
 | Skill (golf) | Buy a new club | Capability: no deliberate practice system |
