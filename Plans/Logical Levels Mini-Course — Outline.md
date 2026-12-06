@@ -43,7 +43,7 @@ Producer: **Yes.** That was the belief change. Behavior followed.
 
 ---
 
-## Module 2 — The full stack + lived meaning (18–20 min)
+## Module 2 — The full stack + lived meaning (22–25 min)
 
 **Teaching point:** The labels are useless until people can *feel* each level. Most producers hear “Purpose / Identity / Beliefs” as jargon. Our job is to put **meaning** under every word — so they can hear themselves on the stack.
 
@@ -140,14 +140,81 @@ Primary source: Robert B. Dilts, [A Brief History of Logical Levels](https://www
 - **Dilts prompts:** “Who else am I serving? What vision am I pursuing / representing?”
 - **Coach test:** Fuzzy Purpose → Behavior becomes a chore list. Reconnect Purpose → Goals (Step 1) before tactics.
 
-### Teach sequence for Module 2
-1. Show Dilts’ empty stack (six names + his questions) — “These are just words until they mean something.”  
-2. Give **Dilts’ gloss** first (table above), then fill **Environment → Purpose** with lived meaning.  
-3. Pause on **Beliefs vs Values** — Dilts pairs them; we still separate map-of-truth vs tradeoff-winner in the room.  
-4. Pause on **Identity vs Purpose** — Dilts: Who? vs For Whom?/For What?  
-5. Quote Dilts’ radiate-down rule, then bring back 5-Layer: Capability existed; Belief lacked meaning until “seen and heard.”  
 
-**Outcome:** Audience can use Dilts’ questions *and* say what each level means in their life — not empty NLP vocabulary.
+### Five lives on the stack (make Dilts breathe)
+**Teaching move:** After Dilts’ labels, walk **five household names** down the stack. Same questions. Different lives. Then ask: *Where’s yours?*
+
+Use public framing (not invented private stories). Paraphrase for the room; don’t fake quotes.
+
+#### 1. Walt Disney
+| Level | Living example |
+|---|---|
+| **Purpose** | A place families can have fun *together* — stories that leap off the screen into a world people can walk into |
+| **Identity** | Storyteller / Imagineer — not “a guy who owns rides” |
+| **Beliefs & Values** | Immersion and detail aren’t extras; they *are* the product. Synergy: film, TV, park = one vision |
+| **Capabilities** | Animation systems, theming, casting the story into every corner |
+| **Behavior** | Build the park, the show, the film — relentless creation |
+| **Environment** | Vacant lot → Disneyland; cast members as characters inside the story |
+| **Wrong-level trap** | Bankers saw cost and rides (Environment/Behavior). Walt was selling Purpose. |
+
+#### 2. Michael Jordan
+| Level | Living example |
+|---|---|
+| **Purpose** | Set the standard — prove what’s possible under pressure |
+| **Identity** | Competitor — not “a scorer,” not “a brand.” Competitor first. |
+| **Beliefs & Values** | Tonight is already decided; excuses are illegal; practice is the real game |
+| **Capabilities** | Skill + basketball IQ + the ability to raise level when hurt |
+| **Behavior** | Daily reps; play through conditions teammates joked about |
+| **Environment** | Practice gym, playoff road trips, hostile arenas |
+| **Wrong-level trap** | Cut from varsity looked like Environment/Capability. Fuel became Identity. |
+
+#### 3. Oprah Winfrey
+| Level | Living example |
+|---|---|
+| **Purpose** | Help people connect to themselves — raise consciousness; service over “I have a show” |
+| **Identity** | Who she is when personality aligns with purpose — not merely a talk-show host |
+| **Beliefs & Values** | Listen to instinct as truth; significance over empty success; you can change the future by changing how you think |
+| **Capabilities** | Conversation that opens people; platform-building; choosing education that actually serves |
+| **Behavior** | Career moves that matched the next right move (including ending the show / building her own) |
+| **Environment** | From poverty and abuse → national stage → OWN |
+| **Wrong-level trap** | Fired from an early role = wrong Environment/role. Alignment of personality + purpose was the real fix. |
+
+#### 4. Steve Jobs
+| Level | Living example |
+|---|---|
+| **Purpose** | Tools that change how humans create — “change the world,” not sell sugared water |
+| **Identity** | Builder for creative misfits — not a commodity computer salesman |
+| **Beliefs & Values** | Do what you love; insanely great; saying no is a strategy; design is how it works |
+| **Capabilities** | Taste, product sense, focus, the “reality distortion” demand for excellence |
+| **Behavior** | Kill projects, ship focused products, obsess over details |
+| **Environment** | Garage → Apple → industry that copied the form without the Purpose |
+| **Wrong-level trap** | Competitors copied Behavior (devices). Couldn’t copy Purpose + Beliefs. |
+
+#### 5. Serena Williams
+| Level | Living example |
+|---|---|
+| **Purpose** | Win — and open the door wider than her own titles (for whom beyond herself) |
+| **Identity** | Champion who belongs at the top — even when the room argues otherwise |
+| **Beliefs & Values** | I belong here; motherhood isn’t the end of greatness; dominance is practiced |
+| **Capabilities** | Elite tennis skill, strength, competitive composure |
+| **Behavior** | Train, compete, return, speak |
+| **Environment** | Courts, scrutiny, sexism, pregnancy/return narratives |
+| **Wrong-level trap** | Commentators preached Environment (“age/mother”). Her Identity refused the script. |
+
+**Room ask after the five:**  
+“Which life felt most like your stuck? Which level was loudest in that story — and in yours?”
+
+**Bridge to producers:** Same stack that runs Disney/Jordan/Oprah/Jobs/Serena is the stack under 5-Layer, Goals, RHI, and leadership.
+
+### Teach sequence for Module 2
+1. Show Dilts’ empty stack + questions — “Just words… until a life runs through them.”  
+2. One breath of Dilts gloss (table) + radiate-down quote.  
+3. **Five lives on the stack** — Disney · Jordan · Oprah · Jobs · Serena (full cascade each, then Purpose/Identity comparison).  
+4. Don’t-mush pairs with people: Beliefs≠Values (Jobs “say no” vs Oprah “significance”); Identity≠Purpose (Jordan competitor vs Oprah for-whom).  
+5. Bring home to producers: 5-Layer — Capability existed; Belief lacked meaning until “seen and heard.”  
+6. Workbook: map one famous life, then map yours with the same questions.
+
+**Outcome:** Audience feels the stack in famous lives — then hears it in their own language.
 
 ---
 
@@ -209,7 +276,8 @@ Symptom: “I’m not making prospecting calls.”
 
 ## Module 5 — Self-diagnosis lab (15 min) — WORKBOOK
 
-0. **Before scoring:** write lived meaning for Purpose, Identity, Beliefs, Values, Capability, Behavior, Environment in your own words (workbook pp. 2–3).  
+0. **Warm-up:** pick one of the five famous lives and write their stack in your words — then write yours beside it.
+0b. **Before scoring:** write lived meaning for Purpose, Identity, Beliefs, Values, Capability, Behavior, Environment in your own words.  
 1. Name one stuck outcome (sales, leadership, or personal).  
 2. Write exact language: why isn’t it happening?  
 3. Score each level: Clear / Fuzzy / Blocking (using *your* meanings).  

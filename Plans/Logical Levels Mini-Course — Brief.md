@@ -13,6 +13,7 @@
 **Stack (full model):** Environment → Behavior → Capability → Beliefs & Values → Identity → **Purpose** (no “Spirit”)  
 **Must teach:** Cascade **down** (Purpose → … → Environment) and cascade **up** (diagnose / intervene upward)  
 **Must teach:** Lived **meaning** under every level — especially Purpose, Identity, Beliefs & Values (Beliefs ≠ Values; Identity ≠ Purpose). Labels alone are useless.  
+**Must teach:** Five household lives on the stack (Disney, Jordan, Oprah, Jobs, Serena) so Dilts isn’t sterile.
 **Must teach:** Dilts’ own language first (questions, glosses, radiate-down rule, ABC’s) from NLPU — then producer meaning. Purpose = Dilts’ Vision & Purpose / Spiritual slot.  
 **Dilts sources:** [[Logical Levels — Dilts Sources]] · https://www.nlpu.com/Articles/LevelsSummary.htm · https://www.nlpu.com/Articles/LevelsAlignment.htm  
 **V1 delivery:** Mastermind slides + PDF workbook → later Bignition Learning Center  
@@ -37,8 +38,9 @@
 
 ## Related assets
 - [[Logical Levels Mini-Course — Outline]]
-- `Plans/Mastermind Assets/Logical-Levels-Mini-Course.pptx` (34 slides · Dilts language + meaning bank + 5-Layer)
-- `Plans/Mastermind Assets/Logical-Levels-Workbook.pdf` (6 pages · Dilts prompts + write-your-own meaning)
-- [Workbook PDF](https://drive.google.com/file/d/1LUMi0MXlpE--hk8iLS22DlSOwM3ZthS1/view)
-- [PowerPoint](https://docs.google.com/presentation/d/1EdDUMNbBmz5PYEtHvS6d9CqFXIjroxN7/edit)
-- [Google Slides](https://docs.google.com/presentation/d/1Y_CpKTaN5f4527QGN_uClv_g41Z5l5nfxBpzozzV4Uk/edit)
+- `Plans/Mastermind Assets/Logical-Levels-Mini-Course.pptx` (28 slides · five lives on Dilts stack + 5-Layer)
+- `Plans/Mastermind Assets/Logical-Levels-Workbook.pdf` (7 pages · map a famous life → map yours)
+- Five lives: Disney · Jordan · Oprah · Jobs · Serena
+- [Workbook PDF](https://drive.google.com/file/d/1SYN68a3wU7SSW662kmBIueUjclXboGg1/view)
+- [PowerPoint](https://docs.google.com/presentation/d/12r8-2O52521BpS7Ks9Ezpt8OmdpXpXFO/edit)
+- [Google Slides](https://docs.google.com/presentation/d/1QyfEZcC412ac-8EC2kyFpEITHdKHTT8bdjJJ7-MqKPY/edit)
