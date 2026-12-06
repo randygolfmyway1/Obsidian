@@ -76,6 +76,47 @@ Primary source: Robert B. Dilts, [A Brief History of Logical Levels](https://www
 - Identity: “Who am I when I act this way? What kind of person am I being called to become? What is my mission?”
 - Purpose / larger system: “Who else am I serving? What vision am I pursuing?”
 
+
+### Capability vs Behavior — don’t confuse these (MUST LAND)
+This is the #1 Dilts mix-up in the room. Nail it before the five lives.
+
+| | **BEHAVIOR** (Dilts: *What I Do*) | **CAPABILITIES** (Dilts: *What I am Capable of*) |
+|---|---|---|
+| **Question** | What? | How? |
+| **Dilts gloss** | Specific Behaviors — Actions & Reactions | Strategies and States — Maps & Plans |
+| **Plain English** | Did it happen on the calendar? | Do you have the playbook in your nervous system? |
+| **You can see it?** | Yes — observable | Mostly no — inside (until it shows up as skillful action) |
+| **Evidence** | Dials made · email sent · ask spoken · workout done | Can run BSAS under pushback · can sequence 5-Layer · know the RHI ask cold |
+| **Missing sounds like** | “Got slammed.” “Forgot.” “I’ll do it when I can.” | “I don’t know what to say.” “I freeze.” “This is complicated.” |
+| **Wrong fix** | More pep talks / mindset when they simply didn’t do it | More accountability / “just do it” when they don’t know how |
+| **Right fix** | Structure, triggers, remove choice, accountability | Training, scripts, drills, deliberate reps |
+
+**The acid test (use this every time):**
+1. Ask: *“If I sat with you and we drilled the exact playbook until you could run it — would you do it this week?”*
+2. **Yes, I’d do it** → Capability was the snag (or Environment). Train + reps.  
+3. **I already know how — I still don’t** → Not Capability. It’s Behavior (habit/structure) or Beliefs (permission) or Identity.  
+4. **I don’t know how / I’d still freeze** → Capability.
+
+**One-line memory:**  
+**Capability = can.** · **Behavior = did.**
+
+**Producer picture:**
+- Capability: “I can deliver the Bold Statement and handle the stall.”  
+- Behavior: “I made the 20 dials Tuesday 8–9am.”  
+- 5-Layer story: Capability was already in Bignition (*can*). Behavior was missing (*didn’t*). Real snag was Beliefs (*won’t — until seen & heard*).
+
+**Famous-life picture:**
+- Jordan Capability = the skill to take over a game. Jordan Behavior = the practice reps that day.  
+- Jobs Capability = product taste / knowing what to kill. Jobs Behavior = killing *this* project *this* week.  
+- Serena Capability = elite tennis. Serena Behavior = today’s training block.
+
+**Kitchen metaphor (optional in room):**  
+Capability = knowing the recipe and how to cook.  
+Behavior = whether dinner actually got made tonight.  
+Beliefs = whether cooking feels worth it.  
+Identity = “I’m not a cook.”  
+Purpose = feeding the people I love.
+
 **Visual:** Vertical stack — Purpose at top, Environment at bottom.
 
 ### Meaning bank (teach one level at a time — not a table dump)
@@ -90,6 +131,7 @@ Primary source: Robert B. Dilts, [A Brief History of Logical Levels](https://www
 - **Dilts prompt:** “When and where do I want to act…? What is the external context?”
 
 #### Behavior — Dilts: *Specific Behaviors* · What? · Actions & Reactions
+- **vs Capability:** Behavior = **did**. Capability = **can**. Don’t mix them — see section above.
 - **Dilts:** What the person or organization **does** within the environment — patterns of work, interaction, communication; on the individual level: routines, habits, job-related activities. (“What I Do or have Done.”)
 - **Our lived meaning:** Calendar truth. Did your hands and mouth do the thing — or not?
 - **It is:** 20 dials · 5-Layer sent · intro asked · service plan written.
@@ -99,6 +141,7 @@ Primary source: Robert B. Dilts, [A Brief History of Logical Levels](https://www
 - **Dilts prompt:** “What specifically will I do in that context?”
 
 #### Capabilities — Dilts: *Strategies and States* · How? · Maps & Plans
+- **vs Behavior:** Capability = **can** (maps & skill). Behavior = **did** (calendar). Having Capability does not mean Behavior happened (5-Layer).
 - **Dilts:** Strategies, skills and capabilities by which you **select and direct** actions — *how* you generate and guide behaviors. Includes cognitive strategies (learning, memory, decision-making, creativity) that facilitate a behavior or task. (“What I am Capable of.”)
 - **Our lived meaning:** Can I run the play under pressure? Playbook in the nervous system — not a PDF on a shelf.
 - **It is:** BSAS when they stall · 5-Layer sequenced · RHI you can say out loud.
@@ -209,10 +252,11 @@ Use public framing (not invented private stories). Paraphrase for the room; don�
 ### Teach sequence for Module 2
 1. Show Dilts’ empty stack + questions — “Just words… until a life runs through them.”  
 2. One breath of Dilts gloss (table) + radiate-down quote.  
-3. **Five lives on the stack** — Disney · Jordan · Oprah · Jobs · Serena (full cascade each, then Purpose/Identity comparison).  
-4. Don’t-mush pairs with people: Beliefs≠Values (Jobs “say no” vs Oprah “significance”); Identity≠Purpose (Jordan competitor vs Oprah for-whom).  
-5. Bring home to producers: 5-Layer — Capability existed; Belief lacked meaning until “seen and heard.”  
-6. Workbook: map one famous life, then map yours with the same questions.
+3. **Capability vs Behavior hard land** — *can* vs *did* + acid test (before anything else confuses them).  
+4. **Five lives on the stack** — Disney · Jordan · Oprah · Jobs · Serena (full cascade each, then Purpose/Identity comparison).  
+5. Don’t-mush pairs with people: Beliefs≠Values (Jobs “say no” vs Oprah “significance”); Identity≠Purpose (Jordan competitor vs Oprah for-whom).  
+6. Bring home to producers: 5-Layer — Capability existed; Belief lacked meaning until “seen and heard.”  
+7. Workbook: map one famous life, then map yours with the same questions.
 
 **Outcome:** Audience feels the stack in famous lives — then hears it in their own language.
 
