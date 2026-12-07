@@ -18,8 +18,9 @@ from pptx.oxml.ns import qn
 from pptx.util import Inches, Pt
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ll_common import (BOTTOM_UP, CONFIRM, DIAGNOSTIC, GOLD, INK, LEVELS, MUTE, NAVY, ONE_ON_ONE,
-                       PAPER, RULE, SOFT, SUPPORT, SUPPORT_SHORT, TOP_DOWN, WHITE, mix)
+from ll_common import (BOTTOM_UP, CASE_SIZES, CONFIRM, DIAGNOSTIC, EXPLAIN, GOLD, INK, LEVELS, MUTE, NAVY,
+                       ONE_ON_ONE, PAPER, RULE, SIZE_ORDER, SIZES, SOFT, SPELL_CHECKER, SUPPORT, SUPPORT_SHORT,
+                       TOP_DOWN, WHITE, WHY_LEVELS, mix)
 
 HEAD = "Georgia"
 BODY = "Arial"
@@ -311,19 +312,14 @@ def mini_stack(s, x, y, w, active, bar_h=0.16, gap=0.05, dim=None):
 # ---------------------------------------------------------------- slide builders
 
 def level_slide(d, key, n, dilts, agency, sounds_label, sounds, trap, test, notes):
-    name, question, color = LEVELS[key]
+    color = LEVELS[key][2]
     s = d.slide(notes=notes)
-    box(s, 0, 0, 4.25, H, fill=color)
-    text(s, LM, 0.55, 3.3, 0.3, f"LEVEL {n} OF 6", size=11, bold=True, color=mix(color, WHITE, 0.75), fit=False)
-    text(s, LM, 0.9, 3.4, 1.5, name, size=40, font=HEAD, color=WHITE, anchor="t", ls=1.0)
-    qy = 2.45 if len(name) > 12 else 1.75
-    text(s, LM, qy, 3.4, 0.5, question, size=22, color=mix(color, WHITE, 0.85), fit=False)
-    mini_stack(s, LM, 3.35, 0.9, key)
+    _band_head(s, key, n, "Spot it")
     text(s, LM, 4.7, 3.4, 1.95, [{"t": dilts, "italic": True, "size": 15, "color": WHITE, "gap": 6},
                                   {"t": "Robert Dilts", "size": 10.5, "bold": True, "color": mix(color, WHITE, 0.75)}],
          anchor="b", ls=1.15)
     rx, rw = 4.75, W - 4.75 - LM
-    label(s, rx, 0.55, rw, "In your agency")
+    label(s, rx, 0.55, rw, "Where you see it")
     text(s, rx, 0.86, rw, 1.75, agency, size=18, ls=1.18)
     label(s, rx, 2.78, rw, sounds_label)
     card(s, rx, 3.1, rw, 1.55, fill=SOFT, edge=SOFT)
@@ -336,15 +332,127 @@ def level_slide(d, key, n, dilts, agency, sounds_label, sounds, trap, test, note
     label(s, rx + hw + 0.25, 4.9, hw, "The test", color=color)
     card(s, rx + hw + 0.25, 5.22, hw, 1.5, fill=WHITE, edge=color)
     text(s, rx + hw + 0.4, 5.26, hw - 0.3, 1.42, test, size=15, anchor="m", ls=1.15)
-    d.footer(s)
-    # footer left sits on the colored band; repaint it light
-    text(s, LM, 7.03, 3.4, 0.3, "Logical Levels  ·  The Wedge Group", size=9, color=mix(color, WHITE, 0.7), fit=False)
+    _band_foot(d, s, color)
     return s
+
+
+def _band_head(s, key, n, tag):
+    """Left color band shared by the two slides each level gets."""
+    name, question, color = LEVELS[key]
+    box(s, 0, 0, 4.25, H, fill=color)
+    text(s, LM, 0.55, 3.4, 0.3, f"LEVEL {n} OF 6  ·  {tag.upper()}", size=11, bold=True,
+         color=mix(color, WHITE, 0.75), fit=False)
+    text(s, LM, 0.9, 3.4, 1.5, name, size=40, font=HEAD, color=WHITE, anchor="t", ls=1.0)
+    qy = 2.45 if len(name) > 12 else 1.75
+    text(s, LM, qy, 3.4, 0.5, question, size=22, color=mix(color, WHITE, 0.85), fit=False)
+    mini_stack(s, LM, 3.35, 0.9, key)
+
+
+def _band_foot(d, s, color, source=None):
+    d.footer(s, source=source)
+    # footer left sits on the colored band; repaint it light
+    text(s, LM, 7.03, 3.4, 0.3, d.footer_text, size=9, color=mix(color, WHITE, 0.7), fit=False)
+
+
+def level_explain(d, key, n, notes):
+    """Dilts' own explanation of one level, then the same thing for a producer and for an agency."""
+    e = EXPLAIN[key]
+    color = LEVELS[key][2]
+    light = mix(color, WHITE, 0.75)
+    s = d.slide(notes=notes)
+    _band_head(s, key, n, "What it is")
+    text(s, LM, 4.82, 3.4, 0.28, "DILTS CALLS IT", size=10, bold=True, color=light, fit=False)
+    first = (e["letter"] + ".  " if e["letter"] else "") + e["first"]
+    text(s, LM, 5.08, 3.45, 0.75, [{"t": first, "size": 19, "font": HEAD, "color": WHITE, "gap": 1},
+                                   {"t": e["first_sub"], "size": 12.5, "color": light}], fit=False, ls=1.0)
+    text(s, LM, 5.92, 3.4, 0.28, "IT SUPPLIES", size=10, bold=True, color=light, fit=False)
+    text(s, LM, 6.18, 3.45, 0.5, e["supplies"], size=17, bold=True, color=WHITE, fit=False)
+
+    rx, rw = 4.75, W - 4.75 - LM
+    label(s, rx, 0.45, rw, "Dilts explains it")
+    text(s, rx, 0.72, rw, 1.42, e["quote"], size=17.5, font=HEAD, italic=True, ls=1.2, anchor="m")
+    box(s, rx, 2.24, rw, 0.74, fill=SOFT, radius=0.06)
+    box(s, rx, 2.24, 0.07, 0.74, fill=color)
+    text(s, rx + 0.25, 2.24, rw - 0.4, 0.74, e["short"], size=16, bold=True, color=NAVY, anchor="m", ls=1.1)
+    hw = (rw - 0.25) / 2
+    rows = [(3.1, 1.5, (("For a producer", e["person"]), ("For an agency", e["org"]))),
+            (5.0, 1.5, (("How much of you it takes", e["depth"]), ("What changing it looks like", e["change"])))]
+    for y, h, pair in rows:
+        for i, (lab, (his, ours)) in enumerate(pair):
+            x = rx + i * (hw + 0.25)
+            label(s, x, y, hw, lab, color=color if y < 5 else MUTE)
+            card(s, x, y + 0.28, hw, h)
+            text(s, x + 0.16, y + 0.33, hw - 0.32, h - 0.1,
+                 [{"t": his, "font": HEAD, "italic": True, "size": 12, "color": MUTE, "gap": 5},
+                  {"t": ours, "size": 14.5}], anchor="m", ls=1.12)
+    _band_foot(d, s, color, source="Robert Dilts, A Brief History of Logical Levels")
+    return s
+
+
+def summary_table(s):
+    """Dilts' one-table summary: his first-person name for each level and what it supplies."""
+    says = {"pur": "“This is for…”", "idn": "“I am…”   “I’m not…”", "bel": "“I believe…”   “What matters is…”",
+            "cap": "“I know how to…”", "beh": "“I did…”   “I didn’t…”", "env": "“Here, on Tuesday, with this list…”"}
+    rows = {}
+    for k in TOP_DOWN:
+        e = EXPLAIN[k]
+        name = [((e["letter"] + ".  ") if e["letter"] else "", {"bold": True, "color": GOLD}),
+                (e["first"], {"bold": True, "color": NAVY}),
+                ("   " + e["first_sub"], {"color": MUTE, "size": 11.5})]
+        rows[k] = [{"t": name, "font": HEAD, "size": 15},
+                   {"t": e["supplies"], "bold": True, "color": NAVY, "size": 15},
+                   {"t": says[k], "font": HEAD, "italic": True, "size": 15}]
+    level_table(s, LM, TOP - 0.08, CW, 4.12, TOP_DOWN,
+                [("Dilts’ name for it", 0.4), ("It supplies", 0.27), ("A producer says it", 0.33)], rows)
+    y = TOP + 4.18
+    box(s, LM, y, CW, BOT - y, fill=SOFT, radius=0.07)
+    text(s, LM + 0.3, y, CW - 0.6, BOT - y,
+         [{"t": [("WHY THEY ARE LEVELS, NOT A LIST  ·  DILTS:   ", {"bold": True, "color": GOLD, "size": 10.5}),
+                 (WHY_LEVELS, {"font": HEAD, "italic": True})], "gap": 3},
+          {"t": "A book of business is at a different level than the dials that built it. Each level is made from "
+                "the one below it, and organizes it.", "bold": True, "color": NAVY}], size=14.5, anchor="m", ls=1.12)
+
+
+def sizes_table(s, y=TOP - 0.08, h=4.2, strip=True):
+    """Five sizes of change: Dilts' summary of Bateson's levels of learning."""
+    chip_w, gap, head_h = 2.75, 0.08, 0.34
+    avail = CW - chip_w - gap * 2
+    cols, cx = [], LM + chip_w + gap
+    for hd, fr in (("Dilts’ description", 0.54), ("In an agency", 0.46)):
+        cols.append((hd, cx, avail * fr))
+        cx += avail * fr + gap
+    for hd, px, w in cols:
+        text(s, px + 0.08, y, w, head_h, hd.upper(), size=10.5, bold=True, color=MUTE, anchor="m", fit=False)
+    rh = (h - head_h - gap * 4) / 5
+    for i, key in enumerate(SIZE_ORDER):
+        ours, bateson, his, agency = SIZES[key]
+        col = LEVELS[key][2]
+        ry = y + head_h + i * (rh + gap)
+        box(s, LM, ry, chip_w, rh, fill=col, radius=0.08)
+        text(s, LM + 0.1, ry, chip_w - 0.2, rh,
+             [{"t": ours, "size": 16, "bold": True, "color": WHITE, "gap": 1},
+              {"t": bateson, "size": 11, "color": mix(col, WHITE, 0.82)}], anchor="m", align="c", ls=1.0)
+        cells = ((his, {"font": HEAD, "italic": True, "size": 13}), (agency, {"size": 14}))
+        for (_, px, w), (cell, kw) in zip(cols, cells):
+            card(s, px, ry, w, rh)
+            text(s, px + 0.14, ry + 0.06, w - 0.28, rh - 0.12, {"t": cell, **kw}, anchor="m", ls=1.1)
+    if strip:
+        sy = y + h + 0.12
+        box(s, LM, sy, CW, BOT - sy, fill=NAVY, radius=0.08)
+        text(s, LM + 0.3, sy, CW - 0.6, BOT - sy,
+             [("Training delivers “better in the same box.”  ", {"bold": True, "color": WHITE}),
+              ("If the producer needs a different box, more training is the spell checker.",
+               {"bold": True, "color": mix(GOLD, WHITE, 0.45)})], size=18, font=HEAD, anchor="m", align="c")
+
+
+def _size_note(kind, n):
+    size = CASE_SIZES.get((kind, n))
+    return "\n\nSize of change: " + size if size else ""
 
 
 def case_slide(d, n, title, who, symptom, tried, says, says_label, looks, is_key, is_text, move, proof, notes,
                tag="Composite case", kind="Case file", is_label=None):
-    s = d.content(f"{kind} {n}", title, notes=notes, tag=tag)
+    s = d.content(f"{kind} {n}", title, notes=notes + _size_note(kind, n), tag=tag)
     lx, lw = LM, 4.75
     y = TOP
     for lab, body, hgt in (("Who", who, 0.72), ("Symptom", symptom, 0.46), ("What leadership tried", tried, 0.72)):
@@ -473,7 +581,11 @@ def build(paths):
     d.section("Part A", "See the levels",
               "Seven short lessons. Each one starts with one of Robert Dilts’ own demonstrations, "
               "then puts it inside an agency.",
-              notes="Part A is about 60 minutes. Modules 1–7 in the outline.")
+              notes=("Part A is about 75 minutes. Modules 1–7 in the outline. Each level gets two slides: Dilts' "
+                     "explanation, then how to spot it. To hold Part A to 60 minutes: show both slides for the "
+                     "level the room argues about and only the first slide for the rest, skip the five-sizes "
+                     "table and keep the spell checker, and leave the three producers in Module 7 for the "
+                     "workbook."))
 
     # 3 — two people
     s = d.content("Module 1", "Two people who had the tool and didn’t use it",
@@ -556,7 +668,12 @@ def build(paths):
                   notes=("This is how Dilts found the labels. Read the five lines aloud from the BOTTOM up, slowly. "
                          "Same judgment each time. Ask the room where it started to sting. His words: 'people would "
                          "feel progressively more offended or complimented, depending on the positive or negative "
-                         "nature of the judgment.'"))
+                         "nature of the judgment.'\n\nWhy it climbs, in his words: 'the space or territory implied by "
+                         "each statement becomes progressively larger,' and 'higher levels of process mobilize a "
+                         "deeper commitment of the nervous system.' He also runs it as a compliment. Try it: your "
+                         "surroundings are exceptional; the way you behaved in that particular situation was exceptional; you "
+                         "really have the capability to be exceptional; what you believe and value is exceptional; "
+                         "you are exceptional. That direction is the case for recognizing high."))
     keys5 = ["idn", "bel", "cap", "beh", "env"]
     danger = {"env": "That object in your environment is dangerous.",
               "beh": "Your actions in that particular context were dangerous.",
@@ -661,7 +778,59 @@ def build(paths):
                    "if they are not kept.' Then the line on the slide. 'Being a good driver is a function of aligning "
                    "all of these levels.'"))
 
-    # 12–17 — the six levels, bottom-up
+    # Dilts' own summary table
+    s = d.content("Module 3  ·  Dilts’ own summary", "The six levels, in the first person",
+                  source="Robert Dilts, A Brief History of Logical Levels",
+                  notes=("This is Dilts' summary of the model. In 1987 he labeled the levels as the ABCs: what I Am, "
+                         "what I Believe, what I am Capable of, what I Do, my Environment. Read it down the page as "
+                         "A, B, C, D, E. He ties them to the W questions we use to organize our lives: where, when, "
+                         "what, how (he calls it 'the backward W question'), why and who.\n\nWhat makes them levels "
+                         "and not a list: his opening example is the speed of a car. Speed is not the car, the road "
+                         "or the clock. It 'is the relationship between distance and time.' Each level is made from "
+                         "the one below and organizes it.\n\nThe 'It supplies' column follows Dilts' figures and "
+                         "text. The article's printed table shows Mission beside beliefs and Permission & Motivation "
+                         "beside identity; his figures and his sentences put them the other way round, as here. "
+                         "The right-hand column is ours. Workbook page 3 has his explanation of each level with room to write "
+                         "where it shows up for them."))
+    summary_table(s)
+
+    # the six levels, bottom-up: Dilts' explanation, then how to spot it
+    explain_notes = {
+        "env": ("E in Dilts' ABCs: 'My Environment, external context.' His fuller sentence: the environment is 'when "
+                "and where the operations and relationships within a system or organization take place.' Two "
+                "points. It is the most basic influence, and people also shape it. By year ten most of a producer's "
+                "environment is self-built: the book, the calendar, who they sit near. That is why it is real, and "
+                "why it is also the most respectable cover story on the stack."),
+        "beh": ("D: 'What I Do or have Done.' Note 'have done': behavior includes the record. Dilts' label for what "
+                "this level supplies is Actions & Reactions. The reading of those two words is ours: an action is "
+                "chosen; a reaction is pulled out of you by the environment. On reactions he is explicit: 'a "
+                "particular behavioral reaction to a particular environmental stimulus is essentially a reflex or "
+                "habit,' which is Bateson's Learning 0, no change. 'I got slammed' describes a day of reactions."),
+        "cap": ("C: 'My Capabilities, strategies and states.' It supplies maps and plans. Dilts: 'Many of our "
+                "behaviors come from mental maps and other internal processes whose source is within our minds... "
+                "You can remember conversations and events that took place years ago. You can imagine events that "
+                "may happen years from now.' That is why Step 5, pre-call strategy, is capability work: the call is "
+                "run in the head before it is run in the room. 'States' (our reading): part of capability is being "
+                "able to get calm and curious before the block, and back there after a rough call. Changing "
+                "capability is Bateson's Learning I: gradual, incremental, inside the box."),
+        "bel": ("B: 'My Belief system, values and meanings.' It supplies permission and motivation. How Dilts found "
+                "this level: beliefs 'were not simply another type of strategy. Instead, they often tended to "
+                "operate upon particular strategies... a certain belief could either function as motivation or "
+                "interference.' So a belief is not one more skill. It is what switches skills on and off. "
+                "'Meanings': the sentence 'we're happy with our agent' is a closed door to one producer and an "
+                "opening to another. Changing a belief is Bateson's Learning II: a switch, not a gradual climb."),
+        "idn": ("A: 'Who I Am.' Dilts: 'Identity level processes involve people's sense of role and mission with "
+                "respect to their vision and the larger systems of which they are members.' Role is the ego side, "
+                "mission the soul side (Module 7). His cascade: 'A particular identity or role is expressed in terms "
+                "of several key values and beliefs, which determine the priorities to be followed by individuals "
+                "within the role.' Changing it is Bateson's Learning III: out of the box and out of the building."),
+        "pur": ("Dilts calls this level spiritual, and says 'we could call this level one of trans-mission.' We "
+                "teach it as Purpose. His figure draws it as rings widening above identity: family, profession, "
+                "community, planet, with the questions 'Who else? For whom?' For a group it is what he calls a "
+                "relational field, 'sometimes referred to as a group mind, a group spirit.' Keep it concrete. Name "
+                "the people."),
+    }
+    level_explain(d, "env", 1, explain_notes["env"])
     level_slide(d, "env", 1,
                 "“Environmental factors determine the external opportunities or constraints a person has to react to.”",
                 "The calendar. The book itself: how many accounts, what size, who services them. The list. The market "
@@ -671,6 +840,7 @@ def build(paths):
                 "“If that were fixed by Friday, would you do it Monday?”",
                 "Sounds-like lines here are typical, not from Randy's notes. To the producer the comp plan is "
                 "environment; to the agency it is a statement of values.")
+    level_explain(d, "beh", 2, explain_notes["beh"])
     level_slide(d, "beh", 2,
                 "“Behavior is made up of the specific actions or reactions taken within the environment.”",
                 "One act you could film. The dial. The 5-Layer sent. The introduction asked for. The service plan "
@@ -682,6 +852,7 @@ def build(paths):
                 "“You know how, you believe it works, it feels like you, and it still isn’t on the calendar?” "
                 "Four yeses: it’s structure. Any no: look higher.",
                 "All three lines are verbatim from Randy's language bank (Steps 1 and 3).")
+    level_explain(d, "cap", 3, explain_notes["cap"])
     level_slide(d, "cap", 3,
                 "“Capabilities guide and give direction to behavioral actions through a mental map, plan or strategy.”",
                 "The map in the producer’s head. How they think about an incumbent. What they listen for. What they "
@@ -694,6 +865,7 @@ def build(paths):
                 "collapses.",
                 "Lines verbatim from Randy's bank (Steps 1 and 4). Dilts' listening cues for this level: know, how, "
                 "am able, think.")
+    level_explain(d, "bel", 4, explain_notes["bel"])
     level_slide(d, "bel", 4,
                 "“Beliefs and values provide the reinforcement (motivation and permission) that supports or denies "
                 "capabilities.”",
@@ -709,6 +881,7 @@ def build(paths):
                 "'Values and beliefs determine how events are given meaning.' Body tell is from his Level Alignment "
                 "article: beliefs call into play 'structures as deep as the autonomic nervous system (such as the "
                 "heart and guts).'")
+    level_explain(d, "idn", 5, explain_notes["idn"])
     level_slide(d, "idn", 5,
                 "Identity “consolidates whole systems of beliefs and values into a sense of self.”",
                 "“The relationship guy.” “A networker.” “A service agency.” “A salesman, not a manager.” Not job "
@@ -721,6 +894,7 @@ def build(paths):
                 "'you're helping them to change a habit.' Another says 'If I can quit smoking, I can do anything. I "
                 "can really be the person I've always wanted to be.' With him 'you'll be dealing with who the person "
                 "is and who they'll become.' Same behavior, different level.")
+    level_explain(d, "pur", 6, explain_notes["pur"])
     level_slide(d, "pur", 6,
                 "“We are a part of a larger system that reaches beyond ourselves as individuals to our family, "
                 "community and global systems.”",
@@ -741,7 +915,9 @@ def build(paths):
                          "whole class of acts. One line to remember: behavior is the act, capability is the range. "
                          "Full quote: 'Behaviors without any inner map, plan or strategy to guide them… are like knee "
                          "jerk reactions, habits or rituals. At the level of capability we are able to select, alter "
-                         "and adapt a class of behaviors to a wider set of external situations.'"))
+                         "and adapt a class of behaviors to a wider set of external situations.' And from A Brief "
+                         "History of Logical Levels: capability 'involves mastery over an entire class of behavior, "
+                         "i.e., knowing how to do something within a variety of conditions.'"))
     for i, key in enumerate(("beh", "cap")):
         name, q, col = LEVELS[key]
         x = LM + i * (hw + 0.4)
@@ -955,7 +1131,36 @@ def build(paths):
           {"t": "None of them reaches the belief. And he spends the hour planning how to get out of it."}],
          size=16.5, anchor="m", ls=1.18)
 
-    # 26 — question first, proof second
+    # the spell checker
+    d.quote("Module 6  ·  Dilts’ spell checker", SPELL_CHECKER,
+            "Robert Dilts, A Brief History of Logical Levels",
+            kicker="A script fixes scripts. If the problem is a belief, you are running the spell checker on a "
+                   "spreadsheet.",
+            notes=("Dilts' computer analogy for the sizes of change. Data sitting in a computer is no change. "
+                   "'Running a spell checking program on that data would be like Learning I. A spell check program "
+                   "makes corrective changes in a particular set of data.' If the data is numbers, 'the user would "
+                   "have to switch to a spread sheet or some type of accounting software. Getting out of the box of "
+                   "one program and switching to another is like Learning II.' Sometimes you have to 'switch "
+                   "computers altogether, or change operating systems. This would be like Learning III.'\n\nThe "
+                   "agency version: another script for the producer who says cold call doesn't work. Nothing is "
+                   "wrong with the spell checker. It is the wrong program for that data."), qsize=30)
+
+    # five sizes of change
+    s = d.content("Module 6  ·  Five sizes of change", "How big a change does this producer need?",
+                  source="Dilts’ summary of Gregory Bateson’s levels of learning",
+                  notes=("Dilts built his levels on Gregory Bateson's levels of learning, and summarizes them as "
+                         "five sizes of change. The quotes are his. His figure places each one between two levels: "
+                         "Learning I is 'adjustment or enrichment of behaviors due to refinement of internal "
+                         "representation' (behavior and capability). Learning II is 'shifts in the overall "
+                         "behavioral approach due to a reinterpretation of the context' (capability and beliefs). "
+                         "Learning III is 'changes in an entire system of beliefs and values or a shift to another "
+                         "system' (beliefs and identity). Learning IV is 'getting outside the system into the larger "
+                         "system of systems.'\n\nRandy's 5-Layer question is a textbook Learning II: a "
+                         "reinterpretation of the context. Nothing about the tool changed. What it meant changed. "
+                         "The agency examples in the right-hand column are ours. Workbook page 4."))
+    sizes_table(s)
+
+    # question first, proof second
     s = d.content("Module 6  ·  The order that works", "Question first. Proof second. Then build down.",
                   source="Alignment: Robert Dilts, Logical Level Alignment",
                   notes=("The honest half of Dilts' rule: a lower-level change 'could, but would not necessarily' "
@@ -1110,7 +1315,7 @@ def build(paths):
                          "producer can say all four in the same conversation. Sort by testing the lowest first because "
                          "it is cheap: build the who-they-know map together in fifteen minutes. If the ask still "
                          "doesn't happen, capability was a mask. The mentor move uses Dilts' phrase 'validating his "
-                         "or her positive intentions.'"))
+                         "or her positive intentions.'" + _size_note("Case file", 5)))
     four_lines(s)
 
     case_slide(d, 6, "The Coasting Top Producer",
@@ -1130,7 +1335,7 @@ def build(paths):
     # 36 — self-diagnostic
     s = d.content("Module 9  ·  Workbook", "The five-minute self-diagnostic",
                   source="Our tool. A conversation starter, not a validated test",
-                  notes=("Workbook pages 6–8. One stuck outcome at a time. Score 24 statements 0, 1 or 2. Total each "
+                  notes=("Workbook pages 8–10. One stuck outcome at a time. Score 24 statements 0, 1 or 2. Total each "
                          "level. Lowest level is the first suspect. If two tie, test the lower one first because it "
                          "is cheap to rule out; if the stall survives that fix, the higher one is real. Say plainly: "
                          "this is a structured way to hear yourself, not a psychometric instrument."))
@@ -1252,7 +1457,8 @@ def build(paths):
                          "changed when the lower levels start rearranging themselves. Dilts applies the levels to "
                          "organizations: behaviors are procedures; capabilities are 'the infrastructures available to "
                          "support communication, innovation, planning and decision making.' The move: walk it down "
-                         "one level at a time, and say out loud what the agency will stop doing."))
+                         "one level at a time, and say out loud what the agency will stop doing."
+                         + _size_note("Leader case", 3)))
     agency = {
         "pur": ["“Take care of our clients.”", "A reason growth matters to someone besides the owners."],
         "idn": ["“We’re a service agency.”", "Said and believed by the people who are not producers."],
@@ -1317,12 +1523,12 @@ def build(paths):
 
     # 45 — sources
     s = d.content("Sources", "Where the Dilts material comes from",
-                  notes=("Every Dilts quote in this deck was checked against these pages on Dec 6, 2026. Ours, not "
+                  notes=("Every Dilts quote in this deck was checked against these pages on Dec 6 and 7, 2026. Ours, not "
                          "Dilts': 'Correct low, recognize high'; the four boxes; the 24-statement self-diagnostic; "
                          "all agency examples. 'I can't do that here' is a trainer's device, not a Dilts quote. Cases "
                          "marked Composite are teaching composites and should be replaced with real ones."))
     srcs = [("A Brief History of Logical Levels", "nlpu.com/Articles/LevelsSummary.htm",
-             "How he found the levels, the tree, the rope, ego and soul"),
+             "His explanation of each level, sizes of change, the tree, the rope"),
             ("Levels of Learning and Change (NLPU 100 booklet)", "nlpu.com",
              "The rule, the piano, the speed limit, the spelling test, listening cues"),
             ("Logical Level Alignment", "nlpu.com/Articles/LevelsAlignment.htm", "The alignment walk"),
