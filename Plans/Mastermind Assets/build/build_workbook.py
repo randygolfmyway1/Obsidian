@@ -17,8 +17,8 @@ from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ll_common import (BOTTOM_UP, CONFIRM, DIAGNOSTIC, GOLD, INK, LEVELS, MUTE, NAVY, ONE_ON_ONE, RULE, SOFT,
-                       SUPPORT, TOP_DOWN, WHITE, mix)
+from ll_common import (BOTTOM_UP, CONFIRM, DIAGNOSTIC, EXPLAIN, GOLD, INK, LEVELS, MUTE, NAVY, ONE_ON_ONE, RULE,
+                       SIZE_ORDER, SIZES, SOFT, SPELL_CHECKER, SUPPORT, TOP_DOWN, WHITE, mix)
 
 PW, PH = letter
 M = 46
@@ -295,9 +295,9 @@ def _build_one(path):
     k.h2("How to use this workbook")
     for num, txt in (("1", "Pick <b>one thing you are not doing</b>. One of the 7 Steps, or a leadership job. Keep the "
                            "same thing all the way through."),
-                     ("2", "Work the pages in order. Pages 2–5 teach you to see and hear the levels. Pages 6–8 are "
-                           "the self-diagnostic. Pages 9–10 line the levels up. Pages 11–12 are for leaders."),
-                     ("3", "Finish on page 13 with <b>one proof inside 48 hours</b>.")):
+                     ("2", "Work the pages in order. Pages 2–7 teach you to see and hear the levels. Pages 8–10 are "
+                           "the self-diagnostic. Pages 11–12 line the levels up. Pages 13–14 are for leaders."),
+                     ("3", "Finish on page 15 with <b>one proof inside 48 hours</b>.")):
         k.s(M + 2, k.y + 15, num, font=SERIF, size=17, color=GOLD)
         k.y += k.para(M + 24, k.y, CW - 24, txt.replace("<b>", f'<font name="{BOLD}">').replace("</b>", "</font>"), LEAD) + 9
     k.y += 4
@@ -335,7 +335,44 @@ def _build_one(path):
     k.write("The tool, skill or habit I already own and am not using", n=2)
     k.write("What I usually tell myself about why", n=2)
 
-    # ------------------------------------------------------------ 3 feel the levels
+    # ------------------------------------------------------------ 3 the levels in Dilts' words
+    k.page("See the levels", "The six levels, in Dilts’ words",
+           "Robert Dilts’ own explanation of each level, and what each level supplies. In the right-hand column, "
+           "write where it shows up for you. One line, your words.")
+    words = {}
+    for key in TOP_DOWN:
+        e = EXPLAIN[key]
+        words[key] = [f'<font name="{BOLD}" size="8" color="#{LEVELS[key][2]}">SUPPLIES  {esc(e["supplies"]).upper()}'
+                      f'</font><br/>{it(esc(e["quote"]))}', ""]
+    k.level_rows(TOP_DOWN, [("Dilts explains it", 0.64), ("In my world, this is", 0.36)], words, chip_w=92,
+                 chip_sub=True, styles=[st("dq", size=8.8, lead=11.8), CELL], pad=6)
+    k.text(f'<font color="#{MUTE}">From Robert Dilts, <font name="{ITAL}">A Brief History of Logical Levels</font>. '
+           'An ellipsis marks a cut. Dilts calls the top level “spiritual”; we teach it as Purpose.</font>', SMALL, after=4)
+    k.y += 2
+    k.write("The level I recognized myself in while reading these", n=1)
+    k.write("The level I understand least, and want an example of", n=1)
+
+    # ------------------------------------------------------------ 4 how big a change
+    k.page("See the levels", "How big a change is it?",
+           "Dilts built his levels on Gregory Bateson’s levels of learning, and sums them up as five sizes of "
+           "change. Each size reaches one level higher.")
+    sizes = {key: [f'<font name="{BOLD}" size="7.6" color="#{MUTE}">{SIZES[key][1].upper()}</font>  '
+                   + it(esc(SIZES[key][2])), esc(SIZES[key][3])] for key in SIZE_ORDER}
+    k.level_rows(SIZE_ORDER, [("Dilts’ description", 0.56), ("In an agency", 0.44)], sizes, chip_w=118,
+                 chip_text={key: SIZES[key][0] for key in SIZE_ORDER},
+                 styles=[st("sq", size=9.2, lead=12), CELL], pad=6, row_h=40)
+    k.y += 6
+    k.h2("Dilts’ spell checker", gap_before=0)
+    k.callout("“" + esc(SPELL_CHECKER) + "”" + f'<br/><font name="{BOLD}" size="7.8" color="#{MUTE}">ROBERT DILTS</font>')
+    k.text("A spell checker is a good program. It is the wrong program for numbers. Training delivers “better in "
+           "the same box.” If the stall is a belief, more training is the spell checker.", after=8)
+    k.h2("My stall", gap_before=0)
+    k.write("The fix I have tried most often on the thing I am not doing", n=1)
+    k.circle_choices("That fix is this size:", ["No change", "Same box", "Different box", "Out of the building"])
+    k.circle_choices("It probably needs:", ["Same box", "Different box", "Out of the building", "A new world"])
+    k.write("If it needs a different box: the policy, value or priority that would have to change", n=2)
+
+    # ------------------------------------------------------------ 5 feel the levels
     k.page("See the levels", "Feel the levels",
            "A producer loses his third-largest account on a broker-of-record letter. On Monday his sales leader can "
            "say five things. Same event. Five levels.")
@@ -362,7 +399,7 @@ def _build_one(path):
     k.write("Producers: after my last loss, I explained it to myself as", n=2)
     k.circle_choices("That explanation sits at:", ["Environment", "Behavior", "Capability", "Belief", "Identity"])
 
-    # ------------------------------------------------------------ 4 behavior vs capability
+    # ------------------------------------------------------------ 6 behavior vs capability
     k.page("See the levels", "Behavior is not capability")
     hw = (CW - 12) / 2
     top = k.y
@@ -410,7 +447,7 @@ def _build_one(path):
         k.y += k.para(M, k.y, CW, lab, st("q", font=BOLD, size=9.2, lead=12)) - 2
         k.y += k.lines(M, k.y, CW, 2) + 7
 
-    # ------------------------------------------------------------ 5 hear the level
+    # ------------------------------------------------------------ 7 hear the level
     k.page("Hear the level", "Hear the level", "Each level has its own language. Dilts’ listening cues:")
     hear = {
         "idn": [b("“I am a…”   “I’m not a…”"), it("“Hey man, this is just not me. I’m more of a networker.”")],
@@ -442,7 +479,7 @@ def _build_one(path):
     k.write("Suppose that were handled too. Now why not", n=1)
     k.write("The level where my answer changed", n=2)
 
-    # ------------------------------------------------------------ 6–7 self-diagnostic
+    # ------------------------------------------------------------ 8–9 self-diagnostic
     def diag_block(key):
         name, q, color = LEVELS[key]
         k.rect(M, k.y, CW, 22, fill=color, r=4)
@@ -482,7 +519,7 @@ def _build_one(path):
     k.callout("This is a structured way to hear yourself, not a psychometric test. Use it to start the right "
               "conversation, with yourself or with your leader.", style=st("note", size=9.6, lead=13.4, color=INK), after=0)
 
-    # ------------------------------------------------------------ 8 read your result
+    # ------------------------------------------------------------ 10 read your result
     k.page("Diagnose", "Read your result",
            "Copy your six totals. Shade each bar to its score. The lowest level is your first suspect.")
     bx, bw = M + 108, CW - 108 - 44
@@ -508,9 +545,9 @@ def _build_one(path):
                  head=False, row_h=24, chip_w=104)
     k.y += 6
     k.write("The wrong fix I have been using on myself", n=2)
-    k.write("The kind of help this level needs (see page 12), and who can give it", n=2)
+    k.write("The kind of help this level needs (see page 14), and who can give it", n=2)
 
-    # ------------------------------------------------------------ 9 ambition and mission
+    # ------------------------------------------------------------ 11 ambition and mission
     k.page("Align", "Ambition and mission",
            "Dilts: identity has two sides. The ego is oriented toward survival, recognition and ambition. The soul "
            "is oriented toward purpose, contribution and mission.")
@@ -534,7 +571,7 @@ def _build_one(path):
     k.write("What’s my number, and what is it for?", n=3)
     k.write("Who is worse off this year because I didn’t call them?", n=3)
 
-    # ------------------------------------------------------------ 10 alignment walk
+    # ------------------------------------------------------------ 12 alignment walk
     k.page("Align", "The alignment walk",
            "Adapted from Robert Dilts’ Level Alignment worksheet. Take the thing you diagnosed. "
            "<b>Fill it in from the bottom up (1 to 6). Then read it aloud from the top down.</b>"
@@ -560,7 +597,7 @@ def _build_one(path):
     k.y += 4
     k.write("Reading it from the top, what changed about how line 2 feels?", n=2)
 
-    # ------------------------------------------------------------ 11 leaders: the one-on-one
+    # ------------------------------------------------------------ 13 leaders: the one-on-one
     k.page("For leaders", "The ten-minute one-on-one",
            "Six questions, asked from the bottom up. Write what you hear, in their words. Stop climbing when the "
            "answer changes register. Write down the level before you prescribe anything.")
@@ -584,7 +621,7 @@ def _build_one(path):
     k.field(M, y0, half, "The fix I will NOT use this time", n=1)
     k.y += k.field(M + half + 14, y0, half, "Their 48-hour proof", n=1)
 
-    # ------------------------------------------------------------ 12 leaders: six kinds of help
+    # ------------------------------------------------------------ 14 leaders: six kinds of help
     k.page("For leaders", "Six kinds of help, one for each level",
            "From Robert Dilts’ <i>From Coach to Awakener</i>. The mistake is giving the right help at the wrong "
            "level: tips for someone who needs a sponsor, encouragement for someone who needs a teacher."
@@ -612,7 +649,7 @@ def _build_one(path):
     k.level_rows(TOP_DOWN, [("Today", 0.5), ("What it would take", 0.5)], {key: ["", ""] for key in TOP_DOWN},
                  chip_w=104, row_h=27)
 
-    # ------------------------------------------------------------ 13 proof + sources
+    # ------------------------------------------------------------ 15 proof + sources
     k.page("Prove it", "One proof inside 48 hours",
            "Question first. Proof second. Then build every level underneath it. A new belief with no call block "
            "under it is a nice conversation.")
