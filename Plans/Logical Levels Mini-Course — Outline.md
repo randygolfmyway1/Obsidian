@@ -660,7 +660,7 @@ v1 walked Disney, Jordan, Oprah, Jobs and Serena Williams down the stack. They a
 2. Some of the facts are shaky as commonly told.
 3. They pulled attention away from the room's own world. Dilts' piano and speed limit do the "make it concrete" job in thirty seconds each, and they are his.
 
-The v1 text is in git history and the v1 deck is still in Drive (links in the [[Logical Levels Mini-Course — Brief]]). If Randy wants well-known people back, the right version is one documented moment per person, quoted and sourced, as an opener only.
+The v1 text, deck and workbook are in git history (commit `4c7f943`; see "Earlier versions" in the [[Logical Levels Mini-Course — Brief]]). The Drive copies were removed. If Randy wants well-known people back, the right version is one documented moment per person, quoted and sourced, as an opener only.
 
 ---
 

@@ -58,9 +58,9 @@
 - `Plans/Mastermind Assets/Logical-Levels-Mini-Course.pptx` — 54 slides with speaker notes
 - `Plans/Mastermind Assets/Logical-Levels-Workbook.pdf` — 15 pages, fill-in (page 3: the six levels in Dilts' words; page 4: how big a change is it)
 - `Plans/Mastermind Assets/build/` — generators (`build_deck.py`, `build_workbook.py`, shared content in `ll_common.py`). Edit the content there and re-run to regenerate both files. `check_quotes.py <article.docx>` tests every Dilts passage in `ll_common.py` against *A Brief History of Logical Levels*.
-- [PowerPoint v2.1](https://docs.google.com/presentation/d/158pS1Tw7tQ0x2EjEeyQQNkh8SaF7Cpk3/edit)
-- [Google Slides v2.1](https://docs.google.com/presentation/d/1UfXBhGVYAo3rIgpY9U23duLlz5fzlnnfO8Fro8QSjjo/edit)
-- [Workbook PDF v2.1](https://drive.google.com/file/d/1J600bi95AepW2ga6IEvVacRzNyGpBVs9/view)
+- [PowerPoint](https://docs.google.com/presentation/d/158pS1Tw7tQ0x2EjEeyQQNkh8SaF7Cpk3/edit)
+- [Google Slides](https://docs.google.com/presentation/d/1UfXBhGVYAo3rIgpY9U23duLlz5fzlnnfO8Fro8QSjjo/edit)
+- [Workbook PDF](https://drive.google.com/file/d/1J600bi95AepW2ga6IEvVacRzNyGpBVs9/view)
 
 ## Applied session: 7 Steps · Stop Fixing the Wrong Problem
 
@@ -68,8 +68,8 @@ The same six levels, rule, 24 statements and six kinds of help, run on one stuck
 
 - `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem.pptx` — 20 slides with speaker notes (`build_7steps_deck.py`)
 - `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem-Worksheet.pdf` — two pages, one sheet (`build_7steps_worksheet.py`)
-- [PowerPoint v2.1](https://docs.google.com/presentation/d/1ER08pQQ_jP_Rgexy2lzUOIYHe8Omba6Q/edit)
-- [Google Slides v2.1](https://docs.google.com/presentation/d/1xrwfzP3QlcVS-yiyM1xUVRroytzjB_oYMJJwe9b3GXk/edit)
+- [PowerPoint](https://docs.google.com/presentation/d/1ER08pQQ_jP_Rgexy2lzUOIYHe8Omba6Q/edit)
+- [Google Slides](https://docs.google.com/presentation/d/1xrwfzP3QlcVS-yiyM1xUVRroytzjB_oYMJJwe9b3GXk/edit)
 - [Worksheet PDF](https://drive.google.com/file/d/15CbqyJNEy940Oim47DFPs_Hv-gkfiafu/view)
 
 The self-serve version of the same diagnostic is specified in [[Bignition — Dilts Self-Diagnostic Spec]].
@@ -81,17 +81,13 @@ The self-serve version of the same diagnostic is specified in [[Bignition — Di
 - Story Capture, books and Monday Mastermind searches have not been run for this version. They live on Randy's Windows machine. Run them and add citations (story file, book id, Mastermind title) before this is taught.
 - Five famous lives (Disney, Jordan, Oprah, Jobs, Serena) are parked. Reasons and how to restore them are at the end of the Outline.
 
-## Previous version (v2.0, superseded by v2.1)
+## Earlier versions
 
-45 slides and a 13-page workbook; 19-slide 7 Steps deck. Same model, before Dilts' explanation of each level was added.
+Only the current files are kept in Drive. Every earlier build is in git history for `Plans/Mastermind Assets/` (check out the commit to get the deck and workbook back):
 
-- [PowerPoint v2.0](https://docs.google.com/presentation/d/1ajbZktpgroTjuVvvXLABgppgmL3JUcvB/edit) · [Google Slides v2.0](https://docs.google.com/presentation/d/14rRSQWMSETziUGSOCVl6iDnvTmMbtQLWuQSFPrxQJjI/edit) · [Workbook PDF v2.0](https://drive.google.com/file/d/1Huf27pb4oHzNK4XcKL3dpxMLL7pjLkrf/view)
-- 7 Steps: [PowerPoint v2.0](https://docs.google.com/presentation/d/1QemSgiNNqxeHJNv7i7xP-oCV_FJDwjlg/edit) · [Google Slides v2.0](https://docs.google.com/presentation/d/1VWhxCjIlgYfSzwQPPU4UJD8H_8c9FZBsBA8xrmcm17g/edit)
-
-## Previous version (v1, superseded)
-
-32 slides and an 8-page workbook built on "can vs did" and the five famous lives.
-
-- [Workbook PDF v1](https://drive.google.com/file/d/17BJS-jHRz8XHMR6kLrH4ed_8o4xbAHNy/view)
-- [PowerPoint v1](https://docs.google.com/presentation/d/1XzNnAOwfKhWgLOvgR0JbXhzPkbFHvU46/edit)
-- [Google Slides v1](https://docs.google.com/presentation/d/1BaIOdg02yEediJFLm9OBCqyXKz7KHfNScqfiVSxP4c8/edit)
+| Version | What it was | Commit |
+|---|---|---|
+| Course v2.0 | 45 slides, 13-page workbook. Same model, before Dilts' explanation of each level was added | `8bbea84` |
+| Course v1 | 32 slides, 8-page workbook. "Can vs did" and the five famous lives | `4c7f943` |
+| 7 Steps v2.0 | 19 slides, before "what each level supplies" and the spell checker | `1e006ee` |
+| 7 Steps, four levels | 22 slides and a one-page worksheet. Behavior → Identity, "never drop down" | `dc80cbb` |

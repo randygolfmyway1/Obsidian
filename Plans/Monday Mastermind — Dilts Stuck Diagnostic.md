@@ -14,8 +14,8 @@
 | Deck (20 slides, speaker notes) | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem.pptx` |
 | Producer worksheet (two pages, one sheet) | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem-Worksheet.pdf` |
 | Generators | `Plans/Mastermind Assets/build/build_7steps_deck.py`, `build_7steps_worksheet.py` (shared content in `ll_common.py`) |
-| Google Slides (v2.1) | https://docs.google.com/presentation/d/1xrwfzP3QlcVS-yiyM1xUVRroytzjB_oYMJJwe9b3GXk/edit |
-| PowerPoint (Drive, v2.1) | https://docs.google.com/presentation/d/1ER08pQQ_jP_Rgexy2lzUOIYHe8Omba6Q/edit |
+| Google Slides | https://docs.google.com/presentation/d/1xrwfzP3QlcVS-yiyM1xUVRroytzjB_oYMJJwe9b3GXk/edit |
+| PowerPoint (Drive) | https://docs.google.com/presentation/d/1ER08pQQ_jP_Rgexy2lzUOIYHe8Omba6Q/edit |
 | Worksheet PDF (Drive) | https://drive.google.com/file/d/15CbqyJNEy940Oim47DFPs_Hv-gkfiafu/view |
 
 **Spine:** 7 Steps to 7 Figures + Robert Dilts' six levels: Environment → Behavior → Capability → Beliefs & Values → Identity → Purpose  
@@ -161,17 +161,9 @@ Then diagnose two or three producers live, using their own words.
 
 ---
 
-## Previous versions (superseded)
+## Earlier versions
 
-**v2.0 (19 slides, before "what each level supplies" and the spell checker):** [Google Slides](https://docs.google.com/presentation/d/1VWhxCjIlgYfSzwQPPU4UJD8H_8c9FZBsBA8xrmcm17g/edit) · [PowerPoint](https://docs.google.com/presentation/d/1QemSgiNNqxeHJNv7i7xP-oCV_FJDwjlg/edit)
-
-**Four-level version:**
-
-22 slides and a one-page worksheet built on Behavior → Identity and "never solve a higher-level problem with a lower-level tool."
-
-- PDF: https://drive.google.com/file/d/1zl7Yfz8dQt35ivT9METinCnmgKEvh-fd/view
-- PPTX: https://docs.google.com/presentation/d/1kA8yFSr4kkN35vmBPfHJwMLgCKzFFgR4/edit
-- Google Slides: https://docs.google.com/presentation/d/1iseJWfeao5Wmeo2JBwTwp5P5xG6ufwbb3zzfYZcm8qg/edit
+Only the current deck and worksheet are kept in Drive. Earlier builds are in git history for `Plans/Mastermind Assets/`: the 19-slide six-level deck at commit `1e006ee`, and the four-level version (22 slides and a one-page worksheet, "never solve a higher-level problem with a lower-level tool") at commit `dc80cbb`.
 
 ---
 
