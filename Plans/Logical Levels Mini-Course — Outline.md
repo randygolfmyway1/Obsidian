@@ -506,6 +506,7 @@ Most sales management lives in the top row. Leader cases 1–3 (Module 8) are wh
 | **Part A — See the levels** | 1–7 | ≈ 60 |
 | **Part B — Diagnose and lead** | 8–11 | ≈ 55 |
 | **Single-session cut (≈ 70 min)** | 1, 2, 3 (table only), 4, 5, two cases from 8, 9, close | |
+| **Applied session — 7 Steps · Stop Fixing the Wrong Problem** | Same levels, rule and 24 statements, run on one stuck Step. Stands alone, or follows Part B. See [[Monday Mastermind — Dilts Stuck Diagnostic]] | ≈ 50 |
 
 ---
 
@@ -523,7 +524,7 @@ The v1 text is in git history and the v1 deck is still in Drive (links in the [[
 
 ## Open asks for Randy
 
-1. **Real cases to replace composites.** Any producer or leader (name changed) who fits Cases 1–6 or the three leader cases.
+1. **Real cases to replace composites.** Any producer or leader (name changed) who fits Cases 1–6 or the three leader cases. Which ones, the eight questions each case needs, and how to hand them over: [[Logical Levels — Real Case Capture]].
 2. **Case 4 bridge.** Does "a networker with 200 strangers in his database is not networking yet" ring true in your voice?
 3. **StoryCapture, books, Monday Mastermind searches** could not be run from this machine (they live on your Windows PC). Run all three on "logical levels," "beliefs create behavior," and "5-Layer" before recording, and add the story file, book id and Mastermind title here.
 4. **Language bank gaps** still open: Step 1 beliefs and identity lines; Steps 2, 5, 6, 7.

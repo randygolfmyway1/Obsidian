@@ -60,9 +60,21 @@
 - [Google Slides v2](https://docs.google.com/presentation/d/14rRSQWMSETziUGSOCVl6iDnvTmMbtQLWuQSFPrxQJjI/edit)
 - [Workbook PDF v2](https://drive.google.com/file/d/1Huf27pb4oHzNK4XcKL3dpxMLL7pjLkrf/view)
 
+## Applied session: 7 Steps · Stop Fixing the Wrong Problem
+
+The same six levels, rule, 24 statements and six kinds of help, run on one stuck Step. About 50 minutes. Stands alone or follows Part B. Run-of-show: [[Monday Mastermind — Dilts Stuck Diagnostic]].
+
+- `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem.pptx` — 19 slides with speaker notes (`build_7steps_deck.py`)
+- `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem-Worksheet.pdf` — two pages, one sheet (`build_7steps_worksheet.py`)
+- [PowerPoint](https://docs.google.com/presentation/d/1QemSgiNNqxeHJNv7i7xP-oCV_FJDwjlg/edit)
+- [Google Slides](https://docs.google.com/presentation/d/1VWhxCjIlgYfSzwQPPU4UJD8H_8c9FZBsBA8xrmcm17g/edit)
+- [Worksheet PDF](https://drive.google.com/file/d/15CbqyJNEy940Oim47DFPs_Hv-gkfiafu/view)
+
+The self-serve version of the same diagnostic is specified in [[Bignition — Dilts Self-Diagnostic Spec]].
+
 ## Open for Randy
 
-- Replace composites with real producers and leaders (cases 1, 2, 3, 6 and the three leader cases).
+- Replace composites with real producers and leaders (cases 1, 2, 3, 6 and the three leader cases). What is wanted and how to hand it over: [[Logical Levels — Real Case Capture]].
 - Case 4 (The Networker) uses Randy's line; the bridge from "networker" to the 5-Layer is ours. Confirm or reword.
 - Story Capture, books and Monday Mastermind searches have not been run for this version. They live on Randy's Windows machine. Run them and add citations (story file, book id, Mastermind title) before this is taught.
 - Five famous lives (Disney, Jordan, Oprah, Jobs, Serena) are parked. Reasons and how to restore them are at the end of the Outline.
