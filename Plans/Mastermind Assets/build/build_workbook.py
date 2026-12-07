@@ -87,9 +87,11 @@ def it(s):
 
 
 class Book:
-    def __init__(self, path):
+    def __init__(self, path, title="Logical Levels: Stop Fixing the Wrong Problem — Workbook",
+                 footer="Logical Levels  ·  Workbook  ·  The Wedge Group"):
+        self.footer = footer
         self.c = canvas.Canvas(path, pagesize=letter)
-        self.c.setTitle("Logical Levels: Stop Fixing the Wrong Problem — Workbook")
+        self.c.setTitle(title)
         self.c.setAuthor("Randy Schwantz · The Wedge Group")
         self.n = 0
         self.y = 0
@@ -185,7 +187,7 @@ class Book:
         self.y += 12
         if intro:
             self.y += self.para(M, self.y, CW, intro, LEAD) + 10
-        self.s(M, PH - 26, "Logical Levels  ·  Workbook  ·  The Wedge Group", size=7.6, color=MUTE)
+        self.s(M, PH - 26, self.footer, size=7.6, color=MUTE)
         self.s(PW - M, PH - 26, str(self.n), size=7.6, color=MUTE, align="r")
 
     def h2(self, text, gap_before=6):
@@ -301,7 +303,7 @@ def _build_one(path):
     k.y += 4
     k.callout("A producer who isn’t doing it has one of six problems, not one. Each of the six needs a different "
               "kind of help.", after=0)
-    k.s(M, PH - 26, "Logical Levels  ·  Workbook  ·  The Wedge Group", size=7.6, color=MUTE)
+    k.s(M, PH - 26, k.footer, size=7.6, color=MUTE)
 
     # ------------------------------------------------------------ 2 the six levels
     k.page("See the levels", "The six levels at a glance",

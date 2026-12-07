@@ -219,7 +219,8 @@ def label(slide, x, y, w, txt, color=GOLD, size=10.5):
 # ---------------------------------------------------------------- deck scaffolding
 
 class Deck:
-    def __init__(self):
+    def __init__(self, footer_text="Logical Levels  ·  The Wedge Group"):
+        self.footer_text = footer_text
         self.prs = Presentation()
         self.prs.slide_width = Inches(W)
         self.prs.slide_height = Inches(H)
@@ -244,7 +245,7 @@ class Deck:
 
     def footer(self, s, source=None, tag=None, dark=False):
         col = mix(NAVY, WHITE, 0.55) if dark else MUTE
-        text(s, LM, 7.03, 4.2, 0.3, "Logical Levels  ·  The Wedge Group", size=9, color=col, fit=False)
+        text(s, LM, 7.03, 4.2, 0.3, self.footer_text, size=9, color=col, fit=False)
         mid = "   ·   ".join(x for x in [tag, source] if x)
         if mid:
             text(s, 4.0, 7.03, 8.0, 0.3, mid, size=9, color=col, align="r", fit=False)
@@ -383,6 +384,63 @@ def case_slide(d, n, title, who, symptom, tried, says, says_label, looks, is_key
     text(s, rx + 0.15, py, 1.5, 0.66, "48-HOUR PROOF", size=10.5, bold=True, color=GOLD, anchor="m", fit=False)
     text(s, rx + 1.65, py + 0.02, rw - 1.8, 0.62, proof, size=14, anchor="m", ls=1.08)
     return s
+
+
+def four_boxes(s):
+    """The doing-it / has-the-map grid (ours, built on Dilts' behavior / capability distinction)."""
+    gx, gy = LM + 1.55, TOP + 0.42
+    gw, gh = (CW - 1.55 - 0.15) / 2, (BOT - gy - 0.15) / 2
+    text(s, gx, TOP, gw, 0.38, "HAS THE MAP", size=11.5, bold=True, color=LEVELS["cap"][2], anchor="m", align="c", fit=False)
+    text(s, gx + gw + 0.15, TOP, gw, 0.38, "NO MAP", size=11.5, bold=True, color=MUTE, anchor="m", align="c", fit=False)
+    text(s, LM, gy, 1.45, gh, "DOING IT", size=11.5, bold=True, color=LEVELS["beh"][2], anchor="m", align="r", fit=False)
+    text(s, LM, gy + gh + 0.15, 1.45, gh, "NOT DOING IT", size=11.5, bold=True, color=MUTE, anchor="m", align="r", fit=False)
+    cells = [
+        (0, 0, "Performing", LEVELS["bel"][2], "Raise the target and get out of the way.", None),
+        (1, 0, "Ritual", GOLD, "Activity without results. Sixty dials, no appointments. Leaders praise it because "
+                               "the activity report looks good.", "Fix: teach. Not more dials."),
+        (0, 1, "Withheld", LEVELS["idn"][2], "They can, and they don’t. This is never a training problem. Randy’s "
+                                             "5-Layer producer.", "Fix: look up (beliefs, identity) or down (environment)."),
+        (1, 1, "Untrained", LEVELS["env"][2], "Teach first. Then see which box they move to.", None),
+    ]
+    for cx_, cy_, ttl, col, body, fix in cells:
+        x, y = gx + cx_ * (gw + 0.15), gy + cy_ * (gh + 0.15)
+        card(s, x, y, gw, gh, fill=mix(col, WHITE, 0.9), edge=mix(col, WHITE, 0.55))
+        box(s, x, y, 0.09, gh, fill=col)
+        paras = [{"t": ttl, "font": HEAD, "size": 24, "color": col, "bold": True, "gap": 6}, {"t": body, "gap": 6}]
+        if fix:
+            paras.append({"t": fix, "bold": True, "color": NAVY})
+        text(s, x + 0.3, y + 0.08, gw - 0.5, gh - 0.16, paras, size=15, anchor="m", ls=1.14)
+
+
+def four_lines(s):
+    """Randy's four warm-introduction lines sorted by level, with the sort and the move."""
+    four = [("cap", "“I don’t know who they know.”"), ("beh", "“I think I need to do more work on their account before I…”"),
+            ("bel", "“I don’t want to impose on my clients.”"), ("idn", "“I’m just not comfortable asking.”")]
+    lw = 5.6
+    label(s, LM, TOP - 0.04, lw, "Four lines, four levels, one producer", color=MUTE)
+    rh = (BOT - TOP - 0.3 - 0.1 * 3) / 4
+    for i, (key, q) in enumerate(four):
+        yy = TOP + 0.3 + i * (rh + 0.1)
+        chip(s, LM, yy, 1.55, rh, key, size=11.5)
+        card(s, LM + 1.63, yy, lw - 1.63, rh, fill=SOFT, edge=SOFT)
+        text(s, LM + 1.8, yy + 0.02, lw - 1.95, rh - 0.04, q, size=16, font=HEAD, italic=True, anchor="m")
+    rx = LM + lw + 0.4
+    rw = W - LM - rx
+    label(s, rx, TOP - 0.04, rw, "How to sort it")
+    text(s, rx, TOP + 0.26, rw, 1.5,
+         [{"t": "**Test the lowest first.** It’s cheap. Build the who-they-know map together.", "gap": 6},
+          {"t": "**If the ask still doesn’t happen,** that was a mask. Move up."}], size=15.5, ls=1.15)
+    col = LEVELS["bel"][2]
+    box(s, rx, TOP + 1.85, rw, 1.25, fill=col, radius=0.08)
+    text(s, rx + 0.25, TOP + 1.9, rw - 0.5, 1.15,
+         [{"t": "WHAT IT USUALLY IS:  BELIEF AND VALUE", "size": 11.5, "bold": True, "color": mix(col, WHITE, 0.8), "gap": 4},
+          {"t": "Asking is taking. Underneath is something honorable: never be a burden to people who trust you.",
+           "size": 16, "color": WHITE}], anchor="m", ls=1.14)
+    label(s, rx, TOP + 3.25, rw, "The move: honor it, then widen it")
+    text(s, rx, TOP + 3.52, rw, BOT - TOP - 3.52,
+         "“You don’t want to impose because you take the relationship seriously. Good. Now, her friend runs a company "
+         "the same size, and nobody has looked at his program the way you looked at hers. Who is protected by you "
+         "staying quiet?”", size=15, font=HEAD, italic=True, ls=1.18, anchor="m")
 
 
 # ---------------------------------------------------------------- the deck
@@ -712,28 +770,7 @@ def build(paths):
                   notes=("The four boxes are ours. Randy's 5-Layer producer was in WITHHELD: could, didn't. More "
                          "training was the wrong fix. RITUAL is the box agencies miss, because the activity report "
                          "looks good. The word ritual is Dilts'."))
-    gx, gy = LM + 1.55, TOP + 0.42
-    gw, gh = (CW - 1.55 - 0.15) / 2, (BOT - gy - 0.15) / 2
-    text(s, gx, TOP, gw, 0.38, "HAS THE MAP", size=11.5, bold=True, color=LEVELS["cap"][2], anchor="m", align="c", fit=False)
-    text(s, gx + gw + 0.15, TOP, gw, 0.38, "NO MAP", size=11.5, bold=True, color=MUTE, anchor="m", align="c", fit=False)
-    text(s, LM, gy, 1.45, gh, "DOING IT", size=11.5, bold=True, color=LEVELS["beh"][2], anchor="m", align="r", fit=False)
-    text(s, LM, gy + gh + 0.15, 1.45, gh, "NOT DOING IT", size=11.5, bold=True, color=MUTE, anchor="m", align="r", fit=False)
-    cells = [
-        (0, 0, "Performing", LEVELS["bel"][2], "Raise the target and get out of the way.", None),
-        (1, 0, "Ritual", GOLD, "Activity without results. Sixty dials, no appointments. Leaders praise it because "
-                               "the activity report looks good.", "Fix: teach. Not more dials."),
-        (0, 1, "Withheld", LEVELS["idn"][2], "They can, and they don’t. This is never a training problem. Randy’s "
-                                             "5-Layer producer.", "Fix: look up (beliefs, identity) or down (environment)."),
-        (1, 1, "Untrained", LEVELS["env"][2], "Teach first. Then see which box they move to.", None),
-    ]
-    for cx_, cy_, ttl, col, body, fix in cells:
-        x, y = gx + cx_ * (gw + 0.15), gy + cy_ * (gh + 0.15)
-        card(s, x, y, gw, gh, fill=mix(col, WHITE, 0.9), edge=mix(col, WHITE, 0.55))
-        box(s, x, y, 0.09, gh, fill=col)
-        paras = [{"t": ttl, "font": HEAD, "size": 24, "color": col, "bold": True, "gap": 6}, {"t": body, "gap": 6}]
-        if fix:
-            paras.append({"t": fix, "bold": True, "color": NAVY})
-        text(s, x + 0.3, y + 0.08, gw - 0.5, gh - 0.16, paras, size=15, anchor="m", ls=1.14)
+    four_boxes(s)
 
     # 20 — three tests
     s = d.content("Module 4  ·  How to tell", "Three tests for capability",
@@ -1074,33 +1111,7 @@ def build(paths):
                          "it is cheap: build the who-they-know map together in fifteen minutes. If the ask still "
                          "doesn't happen, capability was a mask. The mentor move uses Dilts' phrase 'validating his "
                          "or her positive intentions.'"))
-    four = [("cap", "“I don’t know who they know.”"), ("beh", "“I think I need to do more work on their account before I…”"),
-            ("bel", "“I don’t want to impose on my clients.”"), ("idn", "“I’m just not comfortable asking.”")]
-    lw = 5.6
-    label(s, LM, TOP - 0.04, lw, "Four lines, four levels, one producer", color=MUTE)
-    rh = (BOT - TOP - 0.3 - 0.1 * 3) / 4
-    for i, (key, q) in enumerate(four):
-        yy = TOP + 0.3 + i * (rh + 0.1)
-        chip(s, LM, yy, 1.55, rh, key, size=11.5)
-        card(s, LM + 1.63, yy, lw - 1.63, rh, fill=SOFT, edge=SOFT)
-        text(s, LM + 1.8, yy + 0.02, lw - 1.95, rh - 0.04, q, size=16, font=HEAD, italic=True, anchor="m")
-    rx = LM + lw + 0.4
-    rw = W - LM - rx
-    label(s, rx, TOP - 0.04, rw, "How to sort it")
-    text(s, rx, TOP + 0.26, rw, 1.5,
-         [{"t": "**Test the lowest first.** It’s cheap. Build the who-they-know map together.", "gap": 6},
-          {"t": "**If the ask still doesn’t happen,** that was a mask. Move up."}], size=15.5, ls=1.15)
-    col = LEVELS["bel"][2]
-    box(s, rx, TOP + 1.85, rw, 1.25, fill=col, radius=0.08)
-    text(s, rx + 0.25, TOP + 1.9, rw - 0.5, 1.15,
-         [{"t": "WHAT IT USUALLY IS:  BELIEF AND VALUE", "size": 11.5, "bold": True, "color": mix(col, WHITE, 0.8), "gap": 4},
-          {"t": "Asking is taking. Underneath is something honorable: never be a burden to people who trust you.",
-           "size": 16, "color": WHITE}], anchor="m", ls=1.14)
-    label(s, rx, TOP + 3.25, rw, "The move: honor it, then widen it")
-    text(s, rx, TOP + 3.52, rw, BOT - TOP - 3.52,
-         "“You don’t want to impose because you take the relationship seriously. Good. Now, her friend runs a company "
-         "the same size, and nobody has looked at his program the way you looked at hers. Who is protected by you "
-         "staying quiet?”", size=15, font=HEAD, italic=True, ls=1.18, anchor="m")
+    four_lines(s)
 
     case_slide(d, 6, "The Coasting Top Producer",
                "Fifty-two. A $1.7M book. Hits the number without trying.",

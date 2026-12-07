@@ -124,3 +124,55 @@ ONE_ON_ONE = {
     "idn": "When you picture doing this every week, is that you?",
     "pur": "If this works, who is better off besides you?",
 }
+
+# ---------------------------------------------------------------- 7 Steps session
+
+# Randy's 7 Steps to 7 Figures: (number, name, short name, what it is for).
+STEPS = [
+    (1, "Goals", "Goals", "Wealth-building connected to daily activity. My Goals, Perfect Day."),
+    (2, "Differentiation", "Differentiation", "Wedge services, so you beat the incumbent."),
+    (3, "Prospecting & Appointments", "Prospecting", "Coveted middle-market appointments. BSAS, 5-Layer."),
+    (4, "Warm Introductions", "RHI", "Red Hot Introductions from existing clients."),
+    (5, "Pre-call Strategy", "Pre-call", "Prepare to beat the incumbent before the first call."),
+    (6, "Selling with The Wedge", "Wedge sale", "Stop quoting, start winning."),
+    (7, "Retention", "Service plan", "Written service plans that insulate your best clients."),
+]
+
+# Per level: (Dilts' listening cue, an example line, True if the line is Randy's own,
+#             the fix that fails, the help that fits).
+QUICK_REF = {
+    "env": ("Places, times, things, people",
+            "“It’s 1/1 renewals.”", False,
+            "A pep talk. A lecture on priorities.",
+            "**Guide.** Protect the call block. Move the small accounts. Load the list."),
+    "beh": ("Specific actions: “do,” “act,” “say”",
+            "“I was planning to make calls, but I got slammed.”", True,
+            "More training. Mindset work.",
+            "**Coach.** One specific observation, one specific change. Only when every level above checks out."),
+    "cap": ("“know,” “how,” “am able,” “think”",
+            "“I don’t know who they know.”", True,
+            "More dials. “Great activity, keep going.”",
+            "**Teacher.** Teach the map first. Then drill it against different situations."),
+    "bel": ("“if… then…,” “one should…,” “we have to…”",
+            "“Cold call doesn’t work.”", True,
+            "Another script. More accountability.",
+            "**Mentor.** Honor the reason. Ask the question that reopens it. Then proof inside 48 hours."),
+    "idn": ("“I am a…”  “I’m not a…”",
+            "“Hey man, this is just not me. I’m more of a networker.”", True,
+            "Call blocks and quotas. You get the body, not the person.",
+            "**Sponsor.** Don’t attack the identity. Raise it, so the Step becomes part of it."),
+    "pur": ("A flatness, not an objection",
+            "“What’s another hundred grand going to change?”", False,
+            "A bigger number. A new comp tier. A leaderboard.",
+            "**Awakener.** For whom, for what. Widen the system they are part of."),
+}
+
+# One example of a 48-hour proof at each level.
+PROOFS = {
+    "env": "The block is on the calendar, the list is loaded the night before, and service work has somewhere to go.",
+    "beh": "One block kept this week, with the record to show for it.",
+    "cap": "Five recorded role-plays against five different stalls.",
+    "bel": "One 5-Layer sequence sent. One call returned.",
+    "idn": "A 5-Layer sequence to the twenty names you would most like to know.",
+    "pur": "Name three owners who are worse off because you haven’t called. Call one.",
+}
