@@ -1,21 +1,44 @@
-# Dilts Self-Diagnostic — Build Plan
+# Logical Levels Self-Diagnostic — Build Plan (v2)
 
-**Audience:** Commercial insurance producers (self-serve) and coaches / agency owners (1:1s)  
-**Job:** Diagnose where someone is *actually* stuck on Dilts’ logical levels, then intervene at the snag — escalate **one level up** when same-level tools fail. Never solve a higher-level block with a lower-level tool.
+**Audience:** Commercial insurance producers (self-serve) and coaches / agency owners (one-on-ones)  
+**Job:** Find the level where a producer is *actually* stuck on a 7 Steps action, shift it there, then build every level beneath it.  
+**Model:** Robert Dilts' six levels: Environment → Behavior → Capability → Beliefs & Values → Identity → Purpose. Purpose is our teaching name for the level Dilts calls Spiritual / Vision & Purpose.
 
-**Spine content:** [7 Steps to 7 Figures](https://app.notion.com/p/27728dbc4ef580a0860ada854b0dfd62) (Randy Schwantz / The Wedge Group) is the operating system. Dilts is the stuck-layer diagnostic on top of it — not a second curriculum.
+**Spine content:** [7 Steps to 7 Figures](https://app.notion.com/p/27728dbc4ef580a0860ada854b0dfd62) (Randy Schwantz / The Wedge Group) is the operating system. The levels are the stuck-layer diagnostic on top of it, not a second curriculum.
+
+**One system, three doors**
+
+| Door | What it is | Where |
+|---|---|---|
+| Mini-course | Teaches the model: two Masterminds, 45 slides, 13-page workbook | [[Logical Levels Mini-Course — Outline]] |
+| 7 Steps session | Applies it: which Step is stuck, and at which level. One Mastermind, 19 slides, two-page worksheet | [[Monday Mastermind — Dilts Stuck Diagnostic]] |
+| Bignition tool | The same diagnostic, self-serve | [[Bignition — Dilts Self-Diagnostic Spec]] |
+
+All three use the same six levels, the same rule, the same 24 statements and the same six kinds of help.
+
+**What changed from v1 of this plan**
+
+| v1 | v2 |
+|---|---|
+| Four levels (Behavior → Identity) | Six levels. Environment and Purpose added |
+| "You never solve a higher-level problem with a lower-level tool. Never drop down" | Find the highest level that is really stuck. Shift it there. Then build every level beneath it |
+| "Escalate one level up" map | Test low first because it is cheap, then climb until the answer changes register |
+| Capability = "can't / don't know how" | Capability is the map that produces the right act when the situation changes. Behavior is one act. Adds the Ritual producer: activity without results |
+| Level read from language cues only | Level scored from 24 statements, confirmed with one question. Language is evidence and a mask check |
+| "Right fix" per level | One of Dilts' six kinds of help per level: guide, coach, teacher, mentor, sponsor, awakener |
+| Example lines mixed Randy's and ours | Randy's lines are marked and verbatim. Everything else is marked typical |
 
 ---
 
-## How 7 Steps relates to Dilts
+## How 7 Steps relates to the levels
 
 | Layer | Role |
 |---|---|
 | **7 Steps to 7 Figures** | *What* to do to build a million-dollar book |
-| **Dilts levels** | *Why* a producer is stuck executing a given Step |
-| **Bignition** | *Proof* — KPIs, call blocks, service plans make the shift visible |
+| **Logical Levels** | *Why* a producer is stuck executing a given Step |
+| **Bignition** | *Where* the proof shows up: KPIs, call blocks, service plans |
 
-**Rule:** Situation picker = which of the 7 Steps is broken → language = Dilts level → intervention = that Step’s Wedge asset at the right level. Wrong coaching = throwing BSAS (Step 3 Capability) at a Step 3 Identity block.
+**Rule of use:** Pick the Step → hear the level → confirm it → give that Step's asset at the right level. Wrong coaching is throwing BSAS (a Step 3 capability tool) at a Step 3 identity block.
 
 ### The 7 Steps (Producer Playbook)
 
@@ -27,162 +50,174 @@
 6. **Selling with The Wedge** — Stop quoting; start winning (BOR).
 7. **Retention** — Written service plans that insulate best clients.
 
-### Step × Dilts map (likely snag + primary assets)
+### Step × level map (working hypotheses)
 
-| Step | Likely Dilts snag | Primary assets |
+Where we expect each Step to stick most often. These are our guesses from the language bank and the case files, not data. Revise them as real diagnoses come in.
+
+| Step | Likely level | Primary assets |
 |---|---|---|
-| 1. Goals | Identity / Beliefs | My Goals portal, 30/4/1 timeline, Perfect Day |
-| 2. Differentiation | Capability / Beliefs | Wedge Library, Money-Maker Wedges, LOA |
-| 3. Prospecting & appointments | Behavior → Identity | BSAS, 5-Layer VM/EM, call blocks, prospect DB |
-| 4. Warm introductions | Beliefs / Identity | RHI map + ask |
+| 1. Goals | Beliefs & Values / Identity. Purpose too: the number has to be for something | My Goals portal, 30/4/1 timeline, Perfect Day |
+| 2. Differentiation | Capability / Beliefs & Values | Wedge Library, Money-Maker Wedges, LOA |
+| 3. Prospecting & appointments | Any of the six. Shows up as Behavior | BSAS, 5-Layer VM/EM, call blocks, prospect DB |
+| 4. Warm introductions | Beliefs & Values / Identity | RHI map + ask |
 | 5. Pre-call strategy | Behavior / Capability | Opportunity prep, pains, CRISP plan |
-| 6. Selling with The Wedge | Capability → Identity | Wedge Sales Call, Vision Box, BOR |
-| 7. Retention | Behavior / Beliefs | 5-Minute Service Plan, stewardship |
+| 6. Selling with The Wedge | Capability / Beliefs & Values | Wedge Sales Call, Vision Box, BOR |
+| 7. Retention | Behavior / Beliefs & Values | 5-Minute Service Plan, stewardship |
 
 ---
 
 ## Product thesis
 
-Most producer coaching fails because the coach throws a **Behavior** fix (more accountability) or a **Capability** fix (another script) at a **Belief** or **Identity** block — often while still “on” the right 7 Step.
+Most producer coaching fails because the help is aimed at the wrong level: a Behavior fix (more accountability) or a Capability fix (another script) thrown at a Belief or Identity block, usually while still on the right Step.
 
-The model:
-1. Starts from **which of the 7 Steps** is stuck (not a vague feeling).
-2. Listens to the **exact language** the producer uses to explain why.
-3. Confirms the Dilts level with diagnostic questions **bottom-up**.
-4. Names **Step + stuck level** + the **wrong fix** they’ve been using.
-5. Routes a **right-fix pack from that Step** (max 3 actions) + a **48-hour proof** assignment.
+Two ideas carry the whole product:
+
+1. **"Not doing it" is six different problems.** Each needs a different kind of help.
+2. **A stuck producer is not broken.** Their levels are lined up around something other than the goal, usually protecting what they already have.
+
+**Anchor story (Randy's).** The 5-Layer Voicemail & Email was already in Bignition. Coaching at the behavior level ("use the 5-Layer") did not move the producer. One question at the belief level did: "Would this help you be seen and heard, and increase the likelihood someone will email you back or take your call, because they now know who you are and what you stand for?" They said yes. That was the belief change.
+
+---
+
+## The six levels (producer edition)
+
+| Level | Dilts' question | In a producer's week | Listen for (Dilts) | The fix that fails | The help that fits (Dilts' role) |
+|---|---|---|---|---|---|
+| Purpose | For whom? For what? | The larger system: family, the owner and his people, the agency after you | A flatness, not an objection | A bigger number, a new comp tier | **Awakener.** For whom, for what |
+| Identity | Who? | "The relationship guy." "A networker." "A service agency" | "I am a…" "I'm not a…" | Call blocks and quotas | **Sponsor.** Raise the identity; do not attack it |
+| Beliefs & Values | Why? | What I hold true, and what matters most. Gives or withholds permission | "if… then…," "one should…," "we have to…" | Another script, more accountability | **Mentor.** Honor the reason, ask the question that reopens it |
+| Capability | How? | The map that produces the right act when the buyer leaves the script | "know," "how," "am able," "think" | More dials | **Teacher.** Teach the map, then drill it |
+| Behavior | What? | One act you could film: the dial, the 5-Layer sent, the ask | Specific actions: "do," "act," "say" | More training, mindset work | **Coach.** One specific observation, one specific change |
+| Environment | Where? When? | The calendar, the book, the list, the market, who can hear you | Places, times, things, people | A pep talk | **Guide / caretaker.** Protect the block, move the accounts, load the list |
+
+### The rule (hard product constraint)
+
+- **Find the highest level that is really stuck. Shift it there. Then build every level beneath it.**
+- Dilts: "Changing something on an upper level would necessarily 'radiate' downward, precipitating change on the lower levels. Changing something on a lower level could, but would not necessarily, affect the upper levels."
+- Do not try to fix a higher level with a lower-level tool alone. A kept call block does not change "this is not me."
+- **Test low first.** Environment and capability are cheap to rule out. If the stall survives the cheap fix, the higher level is the real one.
+- **The first answer is usually lower than the real one.** People report the safest level. Take away the obstacle they named and ask again. Stop when the answer changes register: from logistics, to "should," to "I'm not."
+- **Question first, proof second.** Open the belief with a question, get the yes, then get the proof inside 48 hours while the belief is open.
+- **Going down is part of the job.** After the stuck level moves, carry it down: the skill, the action, the time and place. A new belief with no call block under it is a nice conversation.
+
+### Behavior vs Capability (the one people confuse)
+
+Behavior is the act. Capability is the range.
+
+| | Has the map | No map |
+|---|---|---|
+| **Doing it** | **Performing.** Raise the target | **Ritual.** Activity without results. Teach; do not add dials |
+| **Not doing it** | **Withheld.** Can and doesn't. Never a training problem. Look up or down | **Untrained.** Teach first |
+
+Randy's 5-Layer producer was in Withheld.
 
 ---
 
 ## Language bank (Randy field dump — Dec 6, 2026)
 
-Canonical 7 Steps wording confirmed. Phrases below are sorted from Randy’s voice notes. Borderline lines noted.
+Canonical 7 Steps wording confirmed. Phrases below are sorted from Randy's voice notes and are **verbatim**. Do not edit them. Borderline lines are noted. Randy's notes covered four levels; Environment and Purpose rows are open.
 
 ### Step 1 — Goals
 
 | Level | Exact language |
 |---|---|
-| **Behavior** | “I’m too busy.” · “Don’t have time to get around to it yet.” · “I’ll do it when I can.” |
-| **Capability** | “This is complicated.” · “I’m not sure exactly what you want.” · “How am I supposed to know what it’s gonna cost to pay for my kids’ cars and universities and weddings and how much money I need for retirement?” · “This is just too complicated.” · “I don’t know what my average size account is.” |
-| **Beliefs** | *(thin so far — “too complicated” can hide “this won’t be worth the effort”)* |
-| **Identity** | *(gap — listen for “I’m not a million-dollar producer / that’s not who I am”)* |
+| **Environment** | *(open)* |
+| **Behavior** | "I'm too busy." · "Don't have time to get around to it yet." · "I'll do it when I can." |
+| **Capability** | "This is complicated." · "I'm not sure exactly what you want." · "How am I supposed to know what it's gonna cost to pay for my kids' cars and universities and weddings and how much money I need for retirement?" · "This is just too complicated." · "I don't know what my average size account is." |
+| **Beliefs & Values** | *(thin so far. "Too complicated" can hide "this won't be worth the effort")* |
+| **Identity** | *(open. Listen for "I'm not a million-dollar producer / that's not who I am")* |
+| **Purpose** | *(open. Listen for a number with nothing behind it)* |
 
-**Wrong fix watch:** Mindset pep talk when they say “I’ll do it when I can” (Behavior). Or dumping a longer goals workbook when they say “I don’t know my average account size” (Capability — they need a simple method, not more pressure).
+**Wrong fix watch:** A mindset talk when they say "I'll do it when I can." A longer goals workbook when they say "I don't know my average account size." They need a simple method, not more pressure.
 
 ### Step 3 — Prospecting / appointments
 
 | Level | Exact language |
 |---|---|
-| **Behavior** | “I was planning to make calls, but I got slammed.” · “I had a client problem I had to fix.” |
-| **Capability** | “I just want to send an email and tell them I’m gonna call before I call so they’re ready.” *(method / sequence gap — may also mask Belief)* |
-| **Beliefs** | “Cold call doesn’t work.” |
-| **Identity** | “Hey man, this is just not me. I’m more of a networker.” |
+| **Environment** | *(open)* |
+| **Behavior** | "I was planning to make calls, but I got slammed." · "I had a client problem I had to fix." |
+| **Capability** | "I just want to send an email and tell them I'm gonna call before I call so they're ready." *(method / sequence gap; may also mask a belief: calling uninvited is an intrusion)* |
+| **Beliefs & Values** | "Cold call doesn't work." |
+| **Identity** | "Hey man, this is just not me. I'm more of a networker." |
+| **Purpose** | *(open)* |
 
-**Wrong fix watch:** Another BSAS script when they say “I’m more of a networker” (Identity). More accountability when they say “cold call doesn’t work” (Beliefs).
+**Wrong fix watch:** Another BSAS script when they say "I'm more of a networker." More accountability when they say "cold call doesn't work."
 
 ### Step 4 — RHI (warm introductions)
 
 | Level | Exact language |
 |---|---|
-| **Behavior** | “I think I need to do more work on their account before I…” *(delay pattern — often Belief dressed as process)* |
-| **Capability** | “I don’t know who they know.” |
-| **Beliefs** | “I don’t want to impose on my clients.” · “I need to do more work on their account before I [have the right to ask].” |
-| **Identity** | “I’m just not comfortable asking.” |
+| **Environment** | *(open)* |
+| **Behavior** | "I think I need to do more work on their account before I…" *(delay pattern; often a belief dressed as process: I haven't earned the right to ask)* |
+| **Capability** | "I don't know who they know." |
+| **Beliefs & Values** | "I don't want to impose on my clients." |
+| **Identity** | "I'm just not comfortable asking." |
+| **Purpose** | *(open)* |
 
-**Wrong fix watch:** RHI script drills when the real line is “I don’t want to impose” (Beliefs) or “not comfortable asking” (Identity). Research homework when they already know the clients but won’t ask (Beliefs).
+**Wrong fix watch:** RHI script drills when the real line is "I don't want to impose" or "not comfortable asking." Research homework when they already know the clients but won't ask.
 
-### Bank gaps to fill later
-- Step 1 Beliefs + Identity quotes
-- Step 3 clearer Capability freeze/gatekeeper lines
+### Bank gaps to fill
+- Environment and Purpose lines for every Step
+- Step 1 belief and identity lines
+- Step 3 clearer capability lines (what they say when the buyer leaves the script)
 - Steps 2, 5, 6, 7 still empty
+- Leader language: what principals and sales managers say when *they* are stuck
 
 ---
 
-## The four levels (producer edition)
+## Diagnostic engine
 
-| Level | Language cue | Diagnostic question | Wrong fix | Right fix |
-|---|---|---|---|---|
-| Behavior | “I didn’t…” / “I got busy…” | What got in the way of doing it? | Deep mindset coaching | Schedule, habit, accountability |
-| Capability | “I can’t…” / “I don’t know how…” | If you knew exactly how, would you do it? | Pushing harder / pep talks | Training, scripts, reps |
-| Beliefs | “It doesn’t…” / “They won’t…” | What would have to be true for this to be worth it? | More skill drills | Evidence, reframing, value alignment |
-| Identity | “I am…” / “I’m not…” | Who would you have to become to do this naturally? | Any lower-level tool alone | Identity redefinition + new proof |
+1. **Which Step.** Pick the stuck Step from the 7 Steps.
+2. **Own words.** Two or three sentences on why it isn't happening. Exact words.
+3. **Score.** 24 statements, four per level, 0 / 1 / 2. Total each level (0–8).
+4. **First suspect.** The lowest total. If two tie, take the lower level first.
+5. **Confirm.** One question for that level. If it rules the level out, move to the next-lowest.
+6. **Mask check.** If their own words point higher than their lowest score, take away the obstacle they named and ask again.
+7. **Result.** Step + level + their own words + the wrong fix to stop + the kind of help + no more than three actions.
+8. **Proof.** One action at that level inside 48 hours, visible in Bignition. Then build every level beneath it.
 
-### Golden rule (hard product constraint)
+The 24 statements, the scoring rules and the confirm questions are written out in [[Bignition — Dilts Self-Diagnostic Spec]]. The locked wording lives in `Plans/Mastermind Assets/build/ll_common.py`, which generates the workbook and the worksheet.
 
-- You can rarely solve a problem *only* at the level where it shows up.
-- You can **never** solve a higher-level problem with a lower-level tool.
-- Default: apply the **right fix for the diagnosed level**.
-- If that already failed or resistance remains → escalate **one level up**.
-- Never drop down.
-
-### Escalate +1 map
-
-| Stuck at | Escalate to |
-|---|---|
-| Behavior | Capability — teach the habit / structure system |
-| Capability | Beliefs — prove the method is worth doing |
-| Beliefs | Identity — redefine who initiates hard conversations |
-| Identity | Purpose / mission frame (Spirit) + identity proof stack |
+**Not a psychometric test.** It is a structured way to hear yourself. Check it against the coach's own call before trusting it.
 
 ---
 
-## Diagnostic engine (7 steps)
+## Worked example — Step 3 (Prospecting) through the six levels
 
-1. **Which Step** — Pick the stuck Step from 7 Steps to 7 Figures.
-2. **Raw language** — Free-text: why that Step isn’t happening (exact words).
-3. **Cue scan** — Match phrases to Behavior / Capability / Beliefs / Identity.
-4. **Confirm ladder** — Ask diagnostic questions bottom-up; stop at first true snag.
-5. **Diagnose** — Name Step + Dilts level + evidence quote + wrong-fix risk.
-6. **Intervene** — Right fix for that Step at that level; escalate +1 Dilts level if needed.
-7. **Proof loop** — One measurable action in 48 hours inside that Step (visible in Bignition).
+Lines marked **R** are Randy's, verbatim. Lines marked *typical* are illustrations, not quotes.
 
----
-
-## Worked example — Step 3 (Prospecting / BSAS) through Dilts
-
-### 1. Behavior (Action)
-- **Say:** “I got busy,” “I forgot,” “I just didn’t get around to it.”
-- **Test:** Do they know how, and believe it works? → Yes = execution / habit issue.
-- **Fix:** Perfect Day call blocks, environmental triggers, accountability cheatsheet — not more BSAS content.
-
-### 2. Capability (Skill)
-- **Say:** “I don’t know what to say when they push back,” “I freeze up,” “I can’t get past the gatekeeper.”
-- **Test:** Hand them BSAS + 5-Layer and drill it — would they do it? → Yes = skill gap.
-- **Fix:** Bold Statement Appointment Setting, role-play, deliberate reps.
-
-### 3. Beliefs & Values (Why)
-- **Say:** “Cold outreach doesn’t work anymore,” “People hate being interrupted,” “It’s not worth the rejection.”
-- **Test:** They know how and have time, yet stall.
-- **Fix:** Not another script. Pipeline receipts, reframe interrupt → protect buyer from silence, tie to Goal (Step 1) values.
-
-### 4. Identity (Who)
-- **Say:** “I’m just not a hunter,” “I’m not a pushy salesperson,” “That’s just not who I am.”
-- **Test:** Notice “I am” / “I’m not.” Action feels like betrayal of self.
-- **Fix:** Redefine as “trusted advisor who initiates hard conversations,” stack small booked-appointment wins.
-
-### Other high-yield crosswalks
-| 7 Steps focus | Dilts level | Language | Right fix |
+| Level | What you hear | The fix that fails | What helps |
 |---|---|---|---|
-| Step 4 · RHI | Beliefs | “Clients hate being asked” | Proof stories + value alignment |
-| Step 1 · Goals | Identity | “I’m not a million-dollar producer” | Goals as identity + 48h proof |
-| Step 6 · Wedge sell | Capability | “I don’t know how to run the call” | Wedge Sales Call drills |
-| Step 7 · Service plan | Behavior | “I didn’t write it up” | 5-Minute Service Plan habit |
+| Environment | "Nobody gave me a list." *typical* | "You need to want it more" | Perfect Day call block. List loaded the night before. Somewhere for service work to go |
+| Behavior | "I was planning to make calls, but I got slammed." **R** | Mindset coaching | If they know how, believe in it and it feels like them: structure and accountability. If any of those is a no, look higher |
+| Capability | "They all say they're happy with their agent." *typical* | "Great activity. Keep going" | Teach why an incumbent relationship holds and where it is thin. Then BSAS against five different stalls |
+| Beliefs & Values | "Cold call doesn't work." **R** | Another script | Randy's "seen and heard" question. Wait for the yes. Then one 5-Layer sequence inside 48 hours |
+| Identity | "Hey man, this is just not me. I'm more of a networker." **R** | A BSAS script and a mandatory call block | Do not argue with "networker." Ask what a networker is for: being known. 200 prospects who "don't know you from Adam" is the gap *(bridge pending Randy's confirmation)* |
+| Purpose | "What's another hundred grand going to change?" *typical* | A leaderboard, a bigger goal | "Who is worse off this year because you didn't call them?" |
+
+Six fuller case files (Renewal Farmer, Script Reader, Quoter, Networker, the One Who Won't Ask, Coasting Top Producer) and three leader cases are in Module 8 of the [[Logical Levels Mini-Course — Outline]]. Most are composites waiting for real cases: see [[Logical Levels — Real Case Capture]].
 
 ---
 
-## Intervention packs (by Dilts level, drawn from 7 Steps assets)
+## Help packs (by level, drawn from 7 Steps assets)
 
-### Behavior
-Perfect Day / call-block templates in Bignition, environmental triggers, accountability cheatsheet, “remove choice” day design, write the service plan today.
+### Environment — guide
+Perfect Day and call-block templates in Bignition. The list loaded before the block. Small accounts moved to the service team. A door that closes.
 
-### Capability
-BSAS, 5-Layer, RHI ask, Wedge Sales Call, Vision Box, pre-call LOA/pains, Yes–No–Maybe, CRISP next-step language, recorded role-play reps.
+### Behavior — coach
+Listen to the call or ride along. One specific observation, one specific change. Accountability check. Write the service plan today.
 
-### Beliefs & Values
-Evidence-first pipeline receipts, reframe interrupt → protect the buyer from silence, RHI proof stories, tie action back to Step 1 goals/values.
+### Capability — teacher
+Teach the thinking before the script: how an incumbent relationship holds, where it is thin. Then BSAS, 5-Layer, RHI ask, Wedge Sales Call, Vision Box, pre-call LOA/pains, Yes–No–Maybe, CRISP next-step language, drilled against different situations.
 
-### Identity
-Swap “pushy hunter” / “I’m not a million-dollar producer” for “trusted advisor who initiates hard conversations and builds a 7-figure book”; stack small undeniable wins per Step.
+### Beliefs & Values — mentor
+Honor the reason for the resistance. Ask the question that reopens the belief (Randy's "seen and heard" question is the model). Then proof inside 48 hours. Tie the action back to Step 1 goals and values.
+
+### Identity — sponsor
+Do not attack who they say they are. Raise it so the Step becomes part of it: "takes care of his clients" becomes written service plans for the best 25. Then stack small, undeniable wins.
+
+### Purpose — awakener
+"What's your number, and what is it for?" "Who is worse off this year because you didn't call them?" Widen the system: the young producers, the clients' next generation, the agency after them.
 
 ---
 
@@ -190,47 +225,44 @@ Swap “pushy hunter” / “I’m not a million-dollar producer” for “trust
 
 Randy chose two surfaces:
 
-1. **Monday Mastermind** — live diagnostic teaching + exercise (ship first).
-2. **Bignition online self-diagnostic** — producer goes in alone, runs the model, gets Step + level + next action (ship second; same engine).
+1. **Monday Mastermind** — live teaching and exercise (ships first).
+2. **Bignition online self-diagnostic** — the producer goes in alone and gets Step + level + next action (ships second; same engine).
 
-Same brain, two doors. Mastermind proves the language and fixes in public; Bignition productizes the loop.
+Same brain, two doors. The Mastermind proves the language and the fixes in public; Bignition productizes the loop.
 
-### Build phases (revised)
+### Build phases
 
-| Phase | Name | Outcome | Ship |
+| Phase | Name | Outcome | Status |
 |---|---|---|---|
-| 0 | Language bank | Phrases per Step × level (1·3·4 seeded) | Lexicon in this plan |
-| 1a | **Mastermind MVP** | Live session: teach Dilts on 7 Steps + run one Step live | Facilitator run-of-show + producer worksheet |
-| 1b | Field refine | Capture more quotes from Mastermind chat/Q&A | Bank v2 |
-| 2 | **Bignition self-diagnostic** | Online flow: pick Step → paste why → diagnose → action | In-app tool (Learning Center or Goals/Dashboard entry) |
-| 3 | Intervention library | Each result routes to tagged Bignition asset | Deep links to BSAS, RHI, My Goals, etc. |
-| 4 | Coach loop | Leader sees producer’s diagnosis; coaches the level | Leader view / CRISP hook |
-
-### Shared engine (both MVPs)
-
-- **Input:** Which of the 7 Steps is stuck, 2–4 sentences in their words, optional “what I already tried.”
-- **Process:** Cue-scan Dilts level → 1–2 confirm questions bottom-up → lock Step + level.
-- **Output:** Step + stuck level + evidence quote + ≤3 right actions + 48-hour proof.
+| 0 | Language bank | Phrases per Step × level (1 · 3 · 4 seeded, four levels) | Seeded. Gaps listed above |
+| 1a | Mini-course | Outline, 45-slide deck, 13-page workbook | Built (v2) |
+| 1b | 7 Steps Mastermind session | Run-of-show, 19-slide deck, two-page worksheet | Built (v2) |
+| 1c | Real cases | Replace composites with Randy's cases | Waiting on Randy: [[Logical Levels — Real Case Capture]] |
+| 2 | Field refine | Run the sessions; collect quotes and paper results; compare with the coach's call | Next |
+| 3 | Bignition self-diagnostic | Pick Step → own words → 24 statements → confirm → result | Spec written (v2) |
+| 4 | Right-fix library | Each result routes to a tagged Bignition asset | Steps 1 · 3 · 4 drafted |
+| 5 | Leader loop | Leader sees the producer's diagnosis and the kind of help to give | Specified |
 
 ### Success metrics
 
-- Mastermind: producers can name their Step + level before leaving the call
-- Self-diagnostic: under 7 minutes to a result
+- Mastermind: every producer can name their Step and level before leaving the call
+- Self-diagnostic: under seven minutes to a result
 - Proof action completed within 48 hours (visible in Bignition)
+- The tool's level matches the coach's own call for the same producer most of the time (measure it before claiming it)
 
 ---
 
 ## Fit with the rest of the stack
 
-- **Sales Fusion:** 7 Steps (producer) + 5 Steps to Extraordinary Growth (leader) + Bignition. Dilts is the producer stuck-layer inside 7 Steps; Accountability Coaching can reuse the same language for leaders.
-- **Chain series:** Chain links (Goals, BSAS, RHI, Pipeline, Service Plan) are Step content; Dilts explains a broken link without replacing the chain.
-- **2026 Mastermind:** “Show Me the Deal,” Discipline Gap, Beliefs Create Behavior — this diagnostic episode decides which tool to pull when producers stall.
+- **Sales Fusion:** 7 Steps (producer) + 5 Steps to Extraordinary Growth (leader) + Bignition. The levels are the producer stuck-layer inside 7 Steps; the leader material (six kinds of help, six one-on-one questions) lets Accountability Coaching use the same language.
+- **Chain series:** Chain links (Goals, BSAS, RHI, Pipeline, Service Plan) are Step content; the levels explain a broken link without replacing the chain.
+- **2026 Mastermind:** "Show Me the Deal," Discipline Gap, Beliefs Create Behavior. This diagnostic decides which tool to pull when producers stall.
 
 ---
 
 ## Recommended next step
 
-Ship **Monday Mastermind run-of-show** next (see `Plans/Monday Mastermind — Dilts Stuck Diagnostic.md`), then spec the Bignition screen flow from the same decision tree.
+Randy supplies real cases ([[Logical Levels — Real Case Capture]]) and runs his Story Capture, books and Monday Mastermind searches. Then run the 7 Steps session live with the paper worksheet and collect results before building the Bignition screens.
 
 ---
 
@@ -239,5 +271,6 @@ Ship **Monday Mastermind run-of-show** next (see `Plans/Monday Mastermind — Di
 - Canvas: [Dilts Self-Diagnostic Build Plan](https://cursor.com/canvas/store-ee42626e-df94-4720-ae8c-609bb0d20ce8/5913976b-4957-4400-8099-e4dd37a549b1)
 - [[Monday Mastermind — Dilts Stuck Diagnostic]]
 - [[Bignition — Dilts Self-Diagnostic Spec]]
+- [[Logical Levels Mini-Course — Brief]] · [[Logical Levels Mini-Course — Outline]] · [[Logical Levels — Dilts Sources]]
 - Producer Playbook 7 Parts (curriculum source)
-- Notion Mastermind theme notes (2026 “Show Me the Deal”)
+- Notion Mastermind theme notes (2026 "Show Me the Deal")

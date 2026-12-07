@@ -1,122 +1,162 @@
-# Monday Mastermind — Dilts Stuck Diagnostic
+# Monday Mastermind — 7 Steps · Stop Fixing the Wrong Problem
 
-**Title (locked):** **7 Steps · Stop Fixing the Wrong Problem**
+**Title (locked):** **7 Steps · Stop Fixing the Wrong Problem**  
+**Subtitle:** Which Step is stuck, and at which level
 
-**Job of the episode:** Teach producers to diagnose *which Dilts level* is blocking a 7 Steps action — then assign a 48-hour proof that matches that level (not another script or pep talk).
+**Job of the session:** Every producer names the Step they are stuck on, finds the level it is stuck at, and leaves with one 48-hour proof at that level, instead of another script or pep talk.
+
+**Where it sits.** This is the applied session of the Logical Levels work. It uses the same six levels, the same rule, the same 24 statements and the same six kinds of help as the mini-course ([[Logical Levels Mini-Course — Outline]]). It runs on its own in about 50 minutes, or as the third session after Parts A and B of the course. If the room has had the course, move quickly through sections 3 and 4.
 
 ## Teaching assets
 
 | Asset | Location |
 |---|---|
-| Producer PDF worksheet | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem-Worksheet.pdf` |
-| PowerPoint deck (22 slides) | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem.pptx` |
-| Google Drive PDF | https://drive.google.com/file/d/1zl7Yfz8dQt35ivT9METinCnmgKEvh-fd/view |
-| Google Drive PPTX (v2) | https://docs.google.com/presentation/d/1kA8yFSr4kkN35vmBPfHJwMLgCKzFFgR4/edit |
-| Google Slides v2 (expanded logical levels) | https://docs.google.com/presentation/d/1iseJWfeao5Wmeo2JBwTwp5P5xG6ufwbb3zzfYZcm8qg/edit |
+| Deck (19 slides, speaker notes) | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem.pptx` |
+| Producer worksheet (two pages, one sheet) | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem-Worksheet.pdf` |
+| Generators | `Plans/Mastermind Assets/build/build_7steps_deck.py`, `build_7steps_worksheet.py` (shared content in `ll_common.py`) |
+| Google Slides | https://docs.google.com/presentation/d/1VWhxCjIlgYfSzwQPPU4UJD8H_8c9FZBsBA8xrmcm17g/edit |
+| PowerPoint (Drive) | https://docs.google.com/presentation/d/1QemSgiNNqxeHJNv7i7xP-oCV_FJDwjlg/edit |
+| Worksheet PDF (Drive) | https://drive.google.com/file/d/15CbqyJNEy940Oim47DFPs_Hv-gkfiafu/view |
 
-**Spine:** 7 Steps to 7 Figures + Dilts Behavior → Capability → Beliefs → Identity  
-**Seed Steps for live examples:** 1 Goals · 3 Prospecting · 4 RHI
+**Spine:** 7 Steps to 7 Figures + Robert Dilts' six levels: Environment → Behavior → Capability → Beliefs & Values → Identity → Purpose  
+**Seed Steps for live examples:** 1 Goals · 3 Prospecting · 4 RHI (where Randy's language bank is deepest)
 
 ---
 
-## Outcome (by end of call)
+## Outcome (by the end of the call)
 
 Every producer can say out loud:
 
-1. Which **Step** I’m stuck on  
-2. Which **level** (Behavior / Capability / Beliefs / Identity)  
-3. The **wrong fix** I’ve been using  
-4. My **one proof action** in the next 48 hours  
+1. Which **Step** I'm stuck on
+2. Which **level** it is stuck at
+3. The **wrong fix** I've been using
+4. The **kind of help** that level needs
+5. My **one proof action** in the next 48 hours
 
 ---
 
-## Run-of-show (~45–50 min)
+## Run-of-show (≈ 50 min)
 
-### 1. Hook (3 min)
-Most coaching fails because we throw a Behavior fix (more accountability) or a Capability fix (another script) at a Belief or Identity block.
+### 1. Hook — a Step 3 tool, a belief problem (4 min) · slides 1–2
+**[Randy]** The 5-Layer story, in your words. The 5-Layer Voicemail & Email stacks problems one on top of the other to position you as a problem solver, so when they have a problem, they think of you. Without it you have 200 cold prospects in your database who don't know you from Adam.
 
-Golden rule: you rarely solve it at the level it shows up — and you never solve a higher-level problem with a lower-level tool.
+We were stuck with this producer at the behavior level: *use the 5-Layer.* When we went to the belief level, the question was: *"Would this help you be seen and heard, and increase the likelihood someone will email you back or take your call, because they now know who you are and what you stand for?"* They said yes. That was the belief change.
 
-### 2. Frame (5 min)
-- **7 Steps** = what to do  
-- **Dilts** = why you’re stuck on that Step  
-- **Bignition** = where the proof shows up  
+**Land it:** The Step was right. The tool was right. The level was wrong.
 
-### 2b. Logical levels setup (expand — do not rush) (~6–7 min)
-Don’t open with the cue table. Earn it:
+### 2. Frame (4 min) · slides 3–4
+- **7 Steps** = what to do
+- **Logical Levels** = why a Step you already know isn't happening
+- **Bignition** = where the proof shows up
 
-1. **What it is** — A map of stuckness: from what you do → how you do it → what you believe → who you think you are.  
-2. **Why it matters** — Wrong medicine / wasted weeks / faster breakthrough once the level is named.  
-3. **The stack** — Identity drives Beliefs drives Capability drives Behavior. Fix too low → snag returns.  
-4. **What each level means** (producer language) — Action / Skill / Why / Who.  
-5. **How you use it** — Pick Step → listen to language → confirm bottom-up → fix the right level.  
-6. **Then** the quick-reference cue table.
+Ask everyone to pick the one Step they know they should be doing and are not. It is their thread for the session.
 
-| Level | Language cue | Wrong fix | Right fix |
+### 3. The six levels and the rule (8 min) · slides 5–7
+- **A stuck Step is one of six problems.** Walk the stack from the bottom, each level with Dilts' question and one line.
+- **The rule:** Find the highest level that is really stuck. Shift it there. Then build every level beneath it.
+- **[Dilts]** "Changing something on an upper level would necessarily 'radiate' downward, precipitating change on the lower levels. Changing something on a lower level could, but would not necessarily, affect the upper levels."
+- **Four moves:** Pick the Step → hear the level → test low, then climb → shift it, then build down.
+- **The first answer is usually lower than the real one.** "I got slammed" costs nothing to say. Stop climbing when the answer changes register: from logistics, to "should," to "I'm not."
+
+### 4. Quick reference and the four boxes (5 min) · slides 8–9
+
+| Level | Listen for (Dilts) | The fix that fails | The help that fits |
 |---|---|---|---|
-| Behavior | “I didn’t / got busy” | Mindset coaching | Schedule, habit, accountability |
-| Capability | “I can’t / don’t know how” | Pep talks | Training, scripts, reps |
-| Beliefs | “It doesn’t / they won’t” | More drills | Evidence, reframe, value align |
-| Identity | “I am / I’m not” | Any lower tool | Redefine identity + proof |
+| Purpose | A flatness, not an objection | A bigger number. A new comp tier. A leaderboard | **Awakener.** For whom, for what |
+| Identity | "I am a…" "I'm not a…" | Call blocks and quotas. You get the body, not the person | **Sponsor.** Don't attack the identity. Raise it |
+| Beliefs & Values | "if… then…," "one should…," "we have to…" | Another script. More accountability | **Mentor.** Honor the reason. Ask the question that reopens it. Proof inside 48 hours |
+| Capability | "know," "how," "am able," "think" | More dials. "Great activity, keep going" | **Teacher.** Teach the map first, then drill it |
+| Behavior | Specific actions: "do," "act," "say" | More training. Mindset work | **Coach.** One specific observation, one specific change |
+| Environment | Places, times, things, people | A pep talk | **Guide.** Protect the block. Move the accounts. Load the list |
 
-### 3. Worked example — Step 3 Prospecting (8 min)
-Run one problem through all four levels with Randy’s real lines:
+**Behavior is not capability.** Behavior is the act; capability is the range. Four boxes: Performing, Ritual (activity without results), Withheld (can and doesn't; Randy's 5-Layer producer), Untrained.
 
-- Behavior: “Got slammed / client problem I had to fix”  
-- Capability: “I want to email first so they’re ready”  
-- Beliefs: “Cold call doesn’t work”  
-- Identity: “This is just not me — I’m more of a networker”  
+### 5. Worked example — Step 3 Prospecting (8 min) · slides 10–13
+One Step, six ways to be stuck. **R** = Randy's line, verbatim. *Typical* = an illustration, not a quote.
 
-Ask: *If you give that last guy another Bold Statement script, what happens?*
+| Level | What you hear | The fix that fails | What helps |
+|---|---|---|---|
+| Environment | "Nobody gave me a list." *typical* | "You need to want it more" | Perfect Day call block. List loaded the night before. Somewhere for service work to go |
+| Behavior | "I was planning to make calls, but I got slammed." "I had a client problem I had to fix." **R** | Mindset coaching | Structure and accountability, but only if they know how, believe in it and it feels like them |
+| Capability | "They all say they're happy with their agent." *typical* | "Great activity. Keep going" | Teach why an incumbent relationship holds. Then BSAS against five different stalls |
+| Beliefs & Values | "Cold call doesn't work." "I just want to send an email and tell them I'm gonna call before I call so they're ready." **R** | Another script | Randy's "seen and heard" question. Then one 5-Layer sequence inside 48 hours |
+| Identity | "Hey man, this is just not me. I'm more of a networker." **R** | A BSAS script and a mandatory call block | Ask what a networker is for: being known. 200 prospects who "don't know you from Adam" is the gap *(bridge pending Randy's confirmation)* |
+| Purpose | "What's another hundred grand going to change?" *typical* | A leaderboard, a bigger goal | "Who is worse off this year because you didn't call them?" |
 
-### 4. Lightning examples (6 min)
-**Step 1 Goals**  
-- Behavior: “I’ll do it when I can”  
-- Capability: “This is complicated / I don’t know my average account size”  
+**Ask the room:** *If you give "I'm more of a networker" another Bold Statement script, what happens?*
 
-**Step 4 RHI**  
-- Beliefs: “I don’t want to impose”  
-- Identity: “I’m just not comfortable asking”  
-- Capability: “I don’t know who they know”  
+### 6. Lightning examples (5 min) · slides 14–15
 
-### 5. Live diagnostic exercise (15 min)
-Producer worksheet (chat or PDF):
+**Step 1 · Goals [Randy]**
+- Behavior: "I'm too busy." "I'll do it when I can."
+- Capability: "This is complicated." "I don't know what my average size account is."
+- Listen higher: "too complicated" can cover "this won't be worth the effort." Ask: "What's your number, and what is it for?"
 
-1. Circle the Step you’re stuck on (1–7). Prefer 1, 3, or 4 today.  
-2. Write 2–3 sentences: *why isn’t this happening?* Use your real words.  
-3. Underline cues: didn’t/busy · can’t/don’t know · doesn’t/won’t · I am/I’m not.  
-4. Confirm with one question bottom-up:  
-   - Behavior: Do you know how, and believe it works?  
-   - Capability: If you had the exact playbook drilled, would you do it?  
-   - Beliefs: What would have to be true for this to be worth it?  
-   - Identity: Who would you have to become for this to feel natural?  
-5. Write: Stuck level · Wrong fix I’ve been using · One 48-hour proof action  
+**Step 4 · RHI [Randy]** Four lines, four levels, one producer:
+- Capability: "I don't know who they know."
+- Behavior: "I think I need to do more work on their account before I…"
+- Beliefs & Values: "I don't want to impose on my clients."
+- Identity: "I'm just not comfortable asking."
 
-Breakout or cold-call 2–3 producers; diagnose live.
+Test the lowest first (build the who-they-know map together). If the ask still doesn't happen, that was a mask. It is usually a belief: asking is taking.
 
-### 6. Close + homework (5 min)
-- Put the proof action on the calendar / in Bignition today  
-- Reply in Mastermind thread: Step · Level · Proof  
-- Tease: same diagnostic is coming as a self-serve tool inside Bignition  
+### 7. Live diagnostic exercise (15 min) · slides 16–18
+Two-page worksheet (PDF or chat):
+
+1. Circle the Step you're stuck on. Prefer 1, 3 or 4 today.
+2. Write two or three sentences on why it isn't happening. Your real words.
+3. Underline anything that sounds like a level (cue table on the worksheet).
+4. Unmask: suppose the obstacle you named were handled. Would you do it Thursday?
+5. Score the 24 statements: 2 true, 1 sometimes, 0 not true. Total each level.
+6. Lock it: lowest level (on a tie, the lower one first) · its confirm question · the wrong fix · the kind of help · one 48-hour proof.
+
+**Confirm questions**
+
+| Level | Ask |
+|---|---|
+| Environment | "If that were fixed by Friday, would I do it Monday?" |
+| Behavior | "I know how, I believe in it, it feels like me, and I still don't?" |
+| Capability | "Does it hold up when the situation changes?" |
+| Beliefs & Values | "I can. What makes it not worth it?" (Notice your stomach.) |
+| Identity | "If I did this every week, who would I be? Do I want to be that person?" |
+| Purpose | "If I hit the number, then what? For whom?" |
+
+Then diagnose two or three producers live, using their own words.
+
+### 8. Close and homework (3 min) · slide 19
+- Put the proof on the calendar or in Bignition today
+- Reply in the Mastermind thread: Step · Level · Proof
+- Leaders: write down the level before you prescribe anything
+- Tease: the same diagnostic is coming as a self-serve tool inside Bignition
 
 ---
 
 ## Facilitator notes
 
-- Listen for exact language before you coach.  
-- If they jump to Identity language, do not prescribe call blocks.  
-- If they say “got slammed,” don’t start with belief work — structure first, then escalate if it persists.  
-- Collect new quotes from the call into the language bank after.
+- Write down their exact words before you interpret them.
+- If they use identity language ("I'm not…"), do not prescribe call blocks.
+- If they say "got slammed," test structure first because it is cheap. If the stall survives a protected call block, climb.
+- On the behavior confirm question, whichever part gets a "no" names the real level: *know how* is capability, *believe in it* is belief, *feels like me* is identity.
+- The worksheet is a structured way to hear yourself, not a psychometric test. Say so.
+- After the call, add new lines to the language bank in [[Dilts Self-Diagnostic Build Plan]]. Most wanted: Environment and Purpose lines, Step 1 belief and identity lines, anything on Steps 2, 5, 6, 7.
 
 ---
 
-## Slide / visual needs (minimal)
+## Open for Randy
 
-1. Golden rule slide  
-2. Four-level quick-reference table  
-3. Step 3 through all four levels  
-4. Exercise instructions  
-5. CTA: 48-hour proof + Bignition tease  
+- Story Capture, books and Monday Mastermind searches have not been run for this session (the scripts are on Randy's Windows machine). Run them before teaching and add the citations here: story file, book id, Mastermind title.
+- The "networker" bridge in the Step 3 example is ours. Confirm or reword.
+- Real cases to replace typical lines and composites: [[Logical Levels — Real Case Capture]].
+
+---
+
+## Previous version (four levels, superseded)
+
+22 slides and a one-page worksheet built on Behavior → Identity and "never solve a higher-level problem with a lower-level tool."
+
+- PDF: https://drive.google.com/file/d/1zl7Yfz8dQt35ivT9METinCnmgKEvh-fd/view
+- PPTX: https://docs.google.com/presentation/d/1kA8yFSr4kkN35vmBPfHJwMLgCKzFFgR4/edit
+- Google Slides: https://docs.google.com/presentation/d/1iseJWfeao5Wmeo2JBwTwp5P5xG6ufwbb3zzfYZcm8qg/edit
 
 ---
 
@@ -124,3 +164,4 @@ Breakout or cold-call 2–3 producers; diagnose live.
 
 - [[Dilts Self-Diagnostic Build Plan]]
 - [[Bignition — Dilts Self-Diagnostic Spec]]
+- [[Logical Levels Mini-Course — Brief]] · [[Logical Levels Mini-Course — Outline]] · [[Logical Levels — Dilts Sources]]
