@@ -3,7 +3,7 @@
 **Title:** Logical Levels: Stop Fixing the Wrong Problem  
 **Subtitle:** Why capable producers stall, and how to find the level where it is actually stuck  
 **Audience:** Commercial insurance producers and agency leaders  
-**Delivery:** Two Monday Masterminds (Part A ≈ 60 min, Part B ≈ 55 min), then the same spine as Bignition Learning Center lessons  
+**Delivery:** Two Monday Masterminds (Part A ≈ 75 min, Part B ≈ 55 min), then the same spine as Bignition Learning Center lessons  
 **Model:** Robert Dilts' Neuro-Logical Levels. Six levels, in his order: Environment → Behavior → Capability → Beliefs & Values → Identity → Purpose (Dilts' "Spiritual / Vision & Purpose" slot)
 
 ---
@@ -28,6 +28,7 @@ Three kinds of material, always labeled:
 | Leader module was six bullets | Dilts' six kinds of support, his micro / macro / meta leadership, and the agency itself as a stack |
 | "Never drop down" | Corrected: find the highest real snag, shift it, then build every level under it |
 | Purpose was a poster | Dilts' ego and soul: ambition and mission as the two halves of a producer |
+| Each level had one line of Dilts and then our examples (v2.0) | v2.1: each level is taught from Dilts' own explanation in *A Brief History of Logical Levels*: his name for it, what it supplies, what it is for a person and for an organization, how much of you it takes, and what changing it looks like. Then the agency |
 
 ---
 
@@ -78,6 +79,13 @@ We were stuck with this producer at the behavior level: *use the 5-Layer.* When 
 
 Same word, five times. In his words, people "feel progressively more offended or complimented" as the statement climbs. That climb is the model.
 
+**[Dilts] Why it climbs.** Two reasons, both his:
+
+- **Each statement covers more of you.** "The space or territory implied by each statement becomes progressively larger." A remark about your desk covers your desk. A remark about who you are covers everything.
+- **Each level takes more of you to do.** "Higher levels of process mobilize a deeper commitment of the nervous system." You take in the environment with your senses. Acting takes your hands and voice. A capability takes your head. A belief reaches the heart and gut. Identity takes all of it. Module 3 gives his sentence for each rung.
+
+**[Dilts] It works as a compliment too.** His exercise offers both directions. Read these the same way: *Your surroundings are exceptional. The way you behaved in that particular situation was exceptional. You really have the capability to be exceptional. What you believe and value is exceptional. You are exceptional.* The last one is the one people keep. That is the case for recognizing high.
+
 **[Dilts] The spelling test.** Five things a teacher can say to a student who did poorly:
 
 | Level | The teacher says |
@@ -107,7 +115,22 @@ Same word, five times. In his words, people "feel progressively more offended or
 
 ---
 
-## Module 3 — The six levels inside an agency (15 min)
+## Module 3 — The six levels inside an agency (22 min)
+
+**[Dilts] What makes something a "level."** His opening example: the speed of a car "is the relationship between distance and time." Speed is not the car, the road or the clock. It is made from them and sits one level above them. In the same way, "the 'profitability' of a company is at a different level than the machinery used by that company." For a producer: a book of business is at a different level than the dials that built it. Each level is made from the one below it, and organizes it.
+
+**[Dilts] His own summary: the levels in the first person.** In 1987 he labeled them as the "ABC's": what I **A**m, what I **B**elieve, what I am **C**apable of, what I **D**o, my **E**nvironment. He ties them to the six "W" questions "that we use to organize our lives: where, when, what, how (the backward 'w' question), why and who."
+
+| Level | Dilts' name for it | Question | It supplies | A producer says it |
+|---|---|---|---|---|
+| Purpose | "Spiritual" (we teach it as Purpose) | For whom? For what? | Vision & Purpose | "This is for…" |
+| Identity | **A.** Who I Am | Who? | Role & Mission | "I am…" "I'm not…" |
+| Beliefs & Values | **B.** My Belief system: values and meanings | Why? | Permission & Motivation | "I believe…" "What matters is…" |
+| Capability | **C.** My Capabilities: strategies and states | How? | Maps & Plans | "I know how to…" |
+| Behavior | **D.** What I Do or have Done: specific behaviors | What? | Actions & Reactions | "I did…" "I didn't…" |
+| Environment | **E.** My Environment: external context | Where? When? | Constraints & Opportunities | "Here, on Tuesday, with this list…" |
+
+*The "It supplies" column follows Dilts' figures and body text. The printed table in the article shows Mission beside beliefs and Permission & Motivation beside identity; his figures and his sentences ("values and beliefs provide the reinforcement (motivation and permission)"; identity is "role and mission") put them as shown here. The right-hand column is ours.*
 
 **[Dilts] Two walk-throughs. Use both, back to back.**
 
@@ -128,31 +151,88 @@ Same word, five times. In his words, people "feel progressively more offended or
 
 ### Level by level
 
-Teach one at a time. For each: Dilts' definition, what it is in an agency, what it sounds like when it is the snag, and one honest test.
+Teach one at a time, in two beats. **What it is:** Dilts' own explanation from *A Brief History of Logical Levels*, what the level supplies, what it is for a person and for an organization, how much of you it takes, and what changing it looks like. **Spot it:** where you see it in an agency, what it sounds like when it is the snag, the trap, and one honest test. In the deck each level is two slides, one for each beat. Words in quotation marks are Dilts'. The line after each arrow is ours.
 
 #### Environment — Where? When?
-- **[Dilts]** "Environmental factors determine the external opportunities or constraints a person has to react to."
+
+**What it is**
+
+- **[Dilts]** "The most fundamental level of influence on our relationships and interactions is the shared environment… Environmental factors determine the context and constraints under which people operate." It is "…when and where the operations and relationships within a system or organization take place."
+- **His name for it:** "E. My Environment" (external context). **It supplies:** Constraints & Opportunities.
+- **In one plain sentence:** Everything outside you that you have to work with, and work around.
+- **For a producer:** "…external setting, weather conditions, food, noise level, etc., that surround an individual or group." → Your calendar, your list, your desk, the size of your book, the market you are selling into this year.
+- **For an agency:** "…the geographical locations of its operations, the buildings and facilities which define the 'work place,' office and factory design." → Where producers sit. Who handles service. The systems, the markets, the renewal calendar.
+- **How much of you it takes:** "To experience the environment, a person can passively adjust his or her sense organs." → The least of you. You can take it in without lifting a finger.
+- **What changing it looks like:** Dilts also looks at "the influence and impact that people… have upon their environment." → The fastest, cheapest level to change, and it runs both ways. A book of 140 small accounts is an environment a producer built.
+- **Teaching note:** By year ten most of a producer's environment is self-built: the book, the calendar, who they sit near. That is why it is real, and why it is also the best cover story.
+
+**Spot it**
+
+- **[Dilts], short form:** "Environmental factors determine the external opportunities or constraints a person has to react to."
 - **In an agency:** The calendar. The book itself: how many accounts, what size, who services them. The list. The market and carrier appetite. Who can hear you on the phone. Renewal season. The comp plan (to the producer it is environment; to the agency it is a statement of values).
 - **Sounds like:** places, times, things, other people. "It's 1/1 renewals." "I've got 140 accounts." "Two of them have open claims." "Nobody gave me a list."
 - **The trap:** Environment problems are real, common and cheap to fix. They are also the most respectable cover story on the stack.
 - **Test:** "If that were fixed by Friday, would you do it Monday?"
 
 #### Behavior — What?
-- **[Dilts]** "Behavior is made up of the specific actions or reactions taken within the environment."
+
+**What it is**
+
+- **[Dilts]** "Behavior relates to the specific physical actions and reactions through which we interact with the people and environment around us." His question for it: "What are the particular patterns of work, interaction or communication?"
+- **His name for it:** "D. What I Do or have Done" (specific behaviors). **It supplies:** Actions & Reactions.
+- **In one plain sentence:** What a camera would catch you doing. Including what you did instead.
+- **For a producer:** "…specific work routines, working habits or job related activities." → What happened between 8:00 and 9:30 on Tuesday. The dial. The 5-Layer sent. Or the email answered.
+- **For an agency:** "On an organizational level, behaviors may be defined in terms of general procedures." → How a renewal gets worked. What actually happens in the Monday sales meeting.
+- **How much of you it takes:** "To take action in a particular environment, a person needs to mobilize more of his or her nervous system." → Your hands and your voice. He files it under conscious actions.
+- **What changing it looks like:** "A particular behavioral reaction to a particular environmental stimulus is essentially a reflex or habit." → An action is chosen. A reaction is pulled out of you: the email dings, you answer. A week of reactions is what he calls a rut.
+- **Teaching note (ours):** The split between action and reaction is our reading of his two words. "I got slammed" describes a day of reactions. Note "have done" in his name for the level: behavior includes the record.
+
+**Spot it**
+
+- **[Dilts], short form:** "Behavior is made up of the specific actions or reactions taken within the environment."
 - **In an agency:** A single act you could film. The dial. The 5-Layer sent. The introduction asked for. The service plan written and delivered.
 - **Sounds like [Randy]:** "I'm too busy." "Don't have time to get around to it yet." "I'll do it when I can." "I was planning to make calls, but I got slammed." "I had a client problem I had to fix."
 - **The trap:** Behavior is where every stuck shows up, so it is where most coaching aims. It is only a behavior problem when everything above it checks out.
 - **Test:** "You know how, you believe it works, it feels like you, and it still isn't on the calendar?" Four yeses and it is structure. Any no and you are looking at a higher level.
 
 #### Capability — How?
-- **[Dilts]** "Capabilities guide and give direction to behavioral actions through a mental map, plan or strategy." At this level "we are able to select, alter and adapt a class of behaviors to a wider set of external situations."
+
+**What it is**
+
+- **[Dilts]** "Capabilities have to do with the mental strategies and maps people develop to guide their specific behaviors… 'capability' involves mastery over an entire class of behavior—i.e., knowing how to do something within a variety of conditions."
+- **His name for it:** "C. My Capabilities" (strategies and states). **It supplies:** Maps & Plans.
+- **In one plain sentence:** The map in your head that picks the right move when the situation changes.
+- **For a producer:** "…cognitive strategies and skills such as learning, memory, decision-making and creativity." → Knowing where to go when the CFO says "we're happy." Running the first call in your head before you are in the room.
+- **For an agency:** "…the infrastructures available to support communication, innovation, planning and decision-making." → Pre-call strategy sessions. A way to hand off service. A prospect database people use.
+- **How much of you it takes:** "This is a level of experience that goes beyond our perceptions of the immediate environment. You can make pictures of things that do not relate to the particular room you are in." → Your head. It works on rooms you are not in yet, which is what pre-call strategy is.
+- **What changing it looks like:** "…gradual, incremental change… corrections and adaptations… still 'within the box.'" → Teaching and practice. Better and better inside the same way of working. This is what training is built for.
+- **Teaching note:** "Maps and plans" is why Step 5, pre-call strategy, is capability work: the call is run in the head before it is run in the room. "States" (our reading) is the other half: being able to get calm and curious before the call block, and back there after a rough call.
+
+**Spot it**
+
+- **[Dilts], short form:** "Capabilities guide and give direction to behavioral actions through a mental map, plan or strategy." At this level "we are able to select, alter and adapt a class of behaviors to a wider set of external situations."
 - **In an agency:** The map in the producer's head. How they think about an incumbent relationship. What they listen for. What they do in the twenty seconds after the CFO says "send me a quote."
 - **Sounds like [Dilts]:** "know," "how," "am able," "think." **[Randy]:** "This is complicated." "I don't know what my average size account is." "I don't know who they know."
 - **The trap:** Watching the video is not capability. Neither is making the dials. See Module 4.
 - **Test:** Change the situation. A different buyer, a different stall. If the performance holds, it is capability. If it collapses, it was a memorized behavior.
 
 #### Beliefs & Values — Why?
-- **[Dilts]** "Beliefs and values provide the reinforcement (motivation and permission) that supports or denies capabilities." "Values and beliefs determine how events are given meaning."
+
+**What it is**
+
+- **[Dilts]** "Our values and beliefs provide the reinforcement (motivation and permission) that supports or inhibits particular capabilities and behaviors. Values and beliefs determine how events are given meaning, and are at the core of judgment and culture."
+- **His name for it:** "B. My Belief system" (values and meanings). **It supplies:** Permission & Motivation.
+- **In one plain sentence:** What you hold true and what matters most. They switch your skills on or off, and decide what a lost account means.
+- **For a producer:** "…a certain belief could either function as motivation or interference…" → "Buyers buy on price." "You don't ask clients for favors." Each one decides which skills you are allowed to use.
+- **For an agency:** "…at the core of judgment and culture." → What gets praised in the hallway: retention and no complaints, or new business in the same breath.
+- **How much of you it takes:** "…it makes our 'heart pound,' our 'blood boil,' or our 'skin tingle' (all effects that we cannot typically produce voluntarily)." → Your heart and gut. You cannot fake it, which is why the stomach is the tell.
+- **What changing it looks like:** "…rapid, discontinuous change… the switch from one type of 'box' to another—e.g., change in policies, values or priorities." → Not gradual. A switch. Randy's "seen and heard" question is a change of this size.
+- **How Dilts found this level:** beliefs "were not simply another type of strategy. Instead, they often tended to operate upon particular strategies." A belief is not one more skill. It is what switches skills on and off.
+- **"Meanings" (our example):** "We're happy with our agent" is a closed door to one producer and an opening to another. Same five words. The belief decides which.
+
+**Spot it**
+
+- **[Dilts], short form:** "Beliefs and values provide the reinforcement (motivation and permission) that supports or denies capabilities."
 - **Two things on one level.** A *belief* is what I hold to be true, usually cause and effect: if I do this, that happens. A *value* is what matters most when two good things collide: the relationship or the growth, being liked or being useful.
 - **The word to teach is permission.** Beliefs do more than motivate. They give or withhold permission to use what you already know how to do.
 - **In an agency:** "Buyers buy on price." "Clients stay because I answer the phone." "You don't ask people who trust you for favors." Each one quietly decides which capabilities get used.
@@ -161,14 +241,42 @@ Teach one at a time. For each: Dilts' definition, what it is in an agency, what 
 - **Test (the speed-limit test):** "You clearly can. What is it about doing it that isn't worth it to you?"
 
 #### Identity — Who?
-- **[Dilts]** Identity "consolidates whole systems of beliefs and values into a sense of self." It is "role and mission."
+
+**What it is**
+
+- **[Dilts]** "…the who behind the why, how, what, where and when." "It is our perception of our identity that organizes our beliefs, capabilities and behaviors into a single system."
+- **His name for it:** "A. Who I Am" (identity). **It supplies:** Role & Mission.
+- **In one plain sentence:** Who you take yourself to be at work. Every other level is organized around it.
+- **For a producer:** "…a mission is defined in terms of the service performed by people in a particular role with respect to others…" → Role: "the relationship guy," "a networker," "a producer." Mission: what owners get because you are in that role.
+- **For an agency:** "…the individual's or organization's sense of identity…" → "We're a service agency." "We're a sales organization." As said by the people who are not producers.
+- **How much of you it takes:** "A sense of self arises from a total mobilization of the nervous system at all of the other levels." → All of you. Which is why "maybe you're not a producer" is still there at 2 a.m.
+- **What changing it looks like:** "…not only are they outside the 'box,' they are outside of the 'building'—e.g., transition of role, brand or identity." → From account manager with a producer's title to producer. From the best producer in the building to the one who leads five.
+- **The cascade [Dilts]:** "A particular identity or role is expressed in terms of several key values and beliefs, which determine the priorities to be followed by individuals within the role." Role is the ego side, mission the soul side (Module 7).
+
+**Spot it**
+
+- **[Dilts], short form:** Identity "consolidates whole systems of beliefs and values into a sense of self."
 - **In an agency:** "The relationship guy." "The technical one." "A networker." "A service agency." "A salesman, not a manager." None of these is a job title. Each one makes some actions feel natural and others feel like wearing someone else's clothes.
 - **Sounds like [Dilts]:** "I am a…" **[Randy]:** "Hey man, this is just not me. I'm more of a networker." "I'm just not comfortable asking."
 - **[Dilts] Two smokers.** One quits because it bothers other people: you are helping him change a habit. Another says, "If I can quit smoking, I can do anything. I can really be the person I've always wanted to be." With the second, "you'll be dealing with who the person is and who they'll become." Same behavior, different level. Two producers can skip the same call block for the same difference.
 - **Test:** "Picture yourself doing this every week for a year. Is that person you? Do you want to be that person?"
 
 #### Purpose — For whom? For what?
-- **[Dilts]** The level he calls spiritual: "we are a part of a larger system that reaches beyond ourselves as individuals to our family, community and global systems." It gives "vision, meaning and purpose" to everything under it. We teach it as **Purpose**.
+
+**What it is**
+
+- **[Dilts]** "This level has to do with people's perceptions of the larger systems to which they belong and within which they participate… for whom or for what their actions are directed, providing a sense of vision, meaning and purpose for their actions, capabilities, beliefs and role identity."
+- **His name for it:** "Spiritual" (we teach it as Purpose). **It supplies:** Vision & Purpose.
+- **In one plain sentence:** What you are part of that is bigger than you, and who is better off because you did the work.
+- **For a producer:** His figure names the rings: Family, Profession, Community, Planet. → Your family. The owners you protect and the people on their payroll. The town those businesses keep going.
+- **For an agency:** "…a group 'mind,' a group 'spirit'…" → What people mean by team spirit: a room that is for something besides the owners' number.
+- **How much of you it takes:** "…our sense of being part of something, on a very deep level, that is beyond ourselves." → More than you. It is the one level you cannot reach by looking harder at yourself.
+- **What changing it looks like:** "…awakening to something completely new, unique and transformative." → The big version is rare. Most weeks it is one honest answer to "for whom?"
+- **The rings [Dilts' figure]:** above identity the picture widens to Family, Profession, Community, Planet, with the questions "Who else? For whom?" He says "we could call this level one of 'trans-mission.'" Keep it concrete. Name the people.
+
+**Spot it**
+
+- **[Dilts], short form:** "We are a part of a larger system that reaches beyond ourselves as individuals to our family, community and global systems."
 - **In commercial insurance the larger system is concrete.** Your family. The owner who personally guaranteed the loan. The people who get paid on Friday if the claim is handled right. The account team whose jobs your book feeds. Whoever owns the agency after you.
 - **Sounds like:** Not an objection. A flatness. "What's another hundred grand going to change?" "I'm just trying to keep up."
 - **The trap:** A revenue number is not a purpose. It is an ambition (Module 7). Both are needed.
@@ -182,8 +290,13 @@ This is the distinction people confuse most, and v1 undersold it.
 
 **[Dilts]** "Behaviors without any inner map, plan or strategy to guide them… are like knee jerk reactions, habits or rituals. At the level of capability we are able to select, alter and adapt a class of behaviors to a wider set of external situations."
 
+And from *A Brief History of Logical Levels*: capability "involves mastery over an entire class of behavior—i.e., knowing how to do something within a variety of conditions." One dial is a behavior. Getting appointments, from any list, against any stall, is the class.
+
 | | Behavior | Capability |
 |---|---|---|
+| Dilts' name for it | "What I Do or have Done" | "My Capabilities": strategies and states |
+| It supplies | Actions & Reactions | Maps & Plans |
+| Where it lives | In the room, on the calendar | In your head: it "goes beyond our perceptions of the immediate environment" |
 | What it is | One act, in one situation | The map that produces the right act when the situation changes |
 | Piano | Pressing a key | Playing music |
 | Producer | Reading the opening line | Hearing "we're happy with our agent" and knowing where to go |
@@ -191,6 +304,8 @@ This is the distinction people confuse most, and v1 undersold it.
 | Shows up in | The calendar, the call log | Results per attempt, and what happens off-script |
 
 **One line to remember:** Behavior is the act. Capability is the range.
+
+**Why pre-call strategy is capability, not behavior [Dilts].** "You can make pictures of things that do not relate to the particular room you are in… You can imagine events that may happen years from now." A producer with the capability has already run the first call in his head: who is in the room, what they will say, where it can go. Step 5 is that, done on purpose. A producer without it is meeting the call for the first time when it happens.
 
 **The four boxes.** Ask two questions: *Are they doing it? Do they have the map?*
 
@@ -247,7 +362,7 @@ Set-up: the sales leader says, *"Ask your ten best clients for introductions thi
 
 ---
 
-## Module 6 — Why the higher levels win (8 min)
+## Module 6 — Why the higher levels win (11 min)
 
 **[Dilts] The rule.** "The function of each level is to synthesize, organize and direct the interactions on the level below it. Changing something on an upper level would necessarily 'radiate' downward, precipitating change on the lower levels. Changing something on a lower level could, but would not necessarily, affect the upper levels."
 
@@ -260,6 +375,24 @@ Draw it: one identity, a handful of beliefs, a dozen capabilities, a hundred beh
 - It is "much more expedient to teach a person to spell by providing an effective strategy for spelling rather than to simply punish them whenever they misspelled a word."
 
 **In an agency:** the mandated call block, the activity dashboard, the contest, the performance plan. Each can put a body in a chair. None reaches the belief. And a producer who is made to sit in a call block he doesn't believe in spends the hour planning how to get out of it.
+
+**[Dilts] Five sizes of change.** Dilts built the levels on Gregory Bateson's levels of learning, and sums them up as five sizes of change. Each one reaches a level higher.
+
+| Size (our name) | Bateson | Dilts' description | Reaches | In an agency |
+|---|---|---|---|---|
+| **A new world** | Learning IV | "…revolutionary change… awakening to something completely new, unique and transformative." | Purpose | Rare. A new answer to "for whom?" that reorganizes everything under it. |
+| **Out of the building** | Learning III | "…evolutionary change… outside of the 'building'—e.g., transition of role, brand or identity." | Identity | From account manager with a producer's title to producer. From a service agency to a sales organization. |
+| **A different box** | Learning II | "…rapid, discontinuous change… the switch from one type of 'box' to another—e.g., change in policies, values or priorities." | Beliefs & Values | Stop quoting, start winning. Same producer, same skills, a different game. |
+| **Better in the same box** | Learning I | "…gradual, incremental change… still 'within the box'—e.g., establishing and refining new procedures and capabilities." | Capability | A tighter script. A cleaner voicemail. More role-plays. This is the size training delivers. |
+| **No change** | Learning 0 | "…stuck in a rut or trapped 'inside the box'—e.g., habits, resistance, inertia." | Behavior in its environment | The same week again. Renewals, service, the same forty clients. |
+
+His figure puts each size between two levels: Learning I is "adjustment or enrichment of behaviors due to refinement of internal representation." Learning II is "shifts in the overall behavioral approach due to a reinterpretation of the context." Learning III is "changes in an entire system of beliefs and values or a shift to another system." Learning IV is "getting outside the system into the larger 'system of systems.'"
+
+Randy's 5-Layer question is a textbook Learning II, a reinterpretation of the context. Nothing about the tool changed. What it meant changed.
+
+**[Dilts] The spell checker.** "Running a spell checking program on that data would be like Learning I. A spell check program makes corrective changes in a particular set of data." But "if the data being checked… is not text but numbers and financial figures that need to be updated, no amount of running the spell checker will be able to make the proper corrections. Instead, the user would have to switch to a spread sheet." "Getting out of the box of one program and switching to another is like Learning II."
+
+**In an agency:** training delivers "better in the same box." It is a good spell checker. Another script for the producer who says "cold call doesn't work" is the spell checker run on a spreadsheet. Before choosing the fix, ask what size of change this producer needs.
 
 **The honest other half: "could, but would not necessarily."** Sometimes a behavior does travel up. One booked appointment from a 5-Layer sequence can change what a producer believes. It only counts if the belief is open to it. Dilts' teacher had the evidence in front of her and discounted it.
 
@@ -322,6 +455,7 @@ All **[Composite]** unless marked. Run each the same way: read the symptom, let 
 - **What it is: Identity, held in place by values.** He is "the guy who takes care of his clients." Everything under that is in order. He believes responsiveness is why clients stay. He is superb at fixing problems. He spends the day doing it. His desk is built for it. The stack is perfectly aligned, around keeping what he has. Prospecting is not merely unscheduled. It takes time from the thing that makes him who he is.
 - **Why the fixes failed:** The activity standard was Dilts' rope. He complied for a month.
 - **The move:** Do not attack "takes care of his clients." Raise it. Taking care of your best 25 means a written service plan (Step 7), not a fast callback. Taking care of 140 means nobody gets your best. Then build down: belief (my best clients stay for what I do before they call), capability (the written plan, the introduction ask), behavior (plans for the top ten, small accounts to the service team), environment (the calendar that results).
+- **Size of change:** Out of the building (Learning III). Dilts' own example of this size is a 'transition of role, brand or identity.' The CRM and the activity standard were same-box fixes.
 - **48-hour proof:** Two lists, the accounts that are his and the accounts that go to the team, and one written service plan.
 
 ### Case 2 — The Script Reader
@@ -334,6 +468,7 @@ All **[Composite]** unless marked. Run each the same way: read the symptom, let 
 - **The test:** Role-play with a different title and a different stall. It collapses.
 - **The move:** Teach before you coach. He needs the thinking: why an incumbent relationship holds, and where it is thin. Then BSAS drilled against five different stalls, not one.
 - **What happens if it is missed:** Dilts notes that activity at one level influences the level above it. Six more months of this and it becomes a belief ("cold call doesn't work"), then an identity ("I'm not cut out for this"). Unfixed lower levels climb.
+- **Size of change:** Better in the same box (Learning I). This is the one case where teaching is the right size. The mistake was more dials, which is no change.
 - **48-hour proof:** Five recorded role-plays, five different stalls.
 
 ### Case 3 — The Quoter
@@ -344,6 +479,7 @@ All **[Composite]** unless marked. Run each the same way: read the symptom, let 
 - **What it is: Belief.** Because she believes buyers buy on price, she runs a price process, gets treated as a price check, and reads every loss as confirmation. This is what Dilts means by beliefs "determine how events are given meaning."
 - **The question that opens it:** "The last three times the incumbent matched your number and kept the account, what did the buyer actually choose?" They paid the same price and chose not to change. Price was not the decision.
 - **Then build down:** Capability is Step 5 (pre-call strategy) and Step 6 (the Wedge Sales Call). Behavior is the next first call run without asking for a shot at the quote. Randy's line for Step 6: stop quoting, start winning.
+- **Size of change:** A different box (Learning II). More markets and faster turnaround made her better inside the price box.
 - **48-hour proof:** One account pulled out of the quote queue and into pre-call strategy.
 
 ### Case 4 — The Networker
@@ -352,6 +488,7 @@ All **[Composite]** unless marked. Run each the same way: read the symptom, let 
 - **What happened:** He sat in the block for three weeks. The calls sounded like a man waiting for the hour to end. The block quietly died.
 - **What it is: Identity.** "I am." A script is a capability fix. A call block is a behavior fix. Neither touches who he says he is.
 - **The move:** Do not argue with "networker." Ask what a networker is for: being known by the people who may need you. Then Randy's own point from the 5-Layer story: 200 prospects in your database who don't know you from Adam. A networker with 200 strangers in his database is not networking yet. The 5-Layer is how they come to know who you are and what you stand for. The tool becomes an expression of the identity instead of a violation of it. *(Suggested bridge. Randy to confirm it rings true.)*
+- **Size of change:** The snag is at identity, but the move is a different box, not a new building. He stays a networker. What changes is what the 5-Layer means to a networker: Dilts' 'reinterpretation of the context.'
 - **48-hour proof:** A 5-Layer sequence to the twenty names he would most like to know.
 
 ### Case 5 — The One Who Won't Ask
@@ -360,6 +497,7 @@ All **[Composite]** unless marked. Run each the same way: read the symptom, let 
 - **How to sort it:** Test the lowest first because it is cheap. Build the who-they-know map together in fifteen minutes. If the ask still doesn't happen, capability was a mask. Move up.
 - **What it usually is: Belief and value.** Asking is taking. The value underneath is honorable: never be a burden to people who trust you.
 - **The move:** Dilts says a mentor works by "validating his or her positive intentions." So: "You don't want to impose because you take the relationship seriously. Good. Now, her friend runs a company the same size, and nobody has looked at his program the way you looked at hers. Who is protected by you staying quiet?"
+- **Size of change:** A different box (Learning II). Building the who-they-know map is a same-box fix, which is why it is the cheap test and not the cure.
 - **48-hour proof:** One ask, to the client most likely to say yes.
 
 ### Case 6 — The Coasting Top Producer
@@ -368,6 +506,7 @@ All **[Composite]** unless marked. Run each the same way: read the symptom, let 
 - **What he says:** "I've done this for 25 years." "What's another hundred grand going to change?"
 - **What it is: Purpose.** The ambition has been met and there is no "for whom, for what" beyond it. More ego fuel (money, rank) is the wrong level.
 - **The move:** The larger system. The two young producers who could learn from him. The clients' next generation. The agency after him.
+- **Size of change:** The top of Dilts' ladder, 'a new world.' Here it starts small and concrete: one honest answer to 'for whom?' A bigger goal and a new comp tier were more of the same box.
 - **48-hour proof:** He takes one young producer on his next two first calls.
 
 ### Leader cases
@@ -377,6 +516,7 @@ All **[Composite]** unless marked. Run each the same way: read the symptom, let 
 - **What he says:** "It's faster if I do it myself." "I'm a salesman, not a manager."
 - **What he tried:** Hired a sales coach. Bought a CRM. Set producer goals.
 - **What it is: his own Identity.** **[Dilts]** "The position of 'leader' is a role in a particular system. A person in the formal role of a leader may or may not possess leadership skills and be capable of leading."
+- **Size of change:** Out of the building (Learning III), a 'transition of role.' The coach and the CRM were same-box fixes aimed at his producers.
 - **The move:** His identity before their behavior. From the best producer in the building to the reason there are five of them. Then down: belief (my leverage is other people's first calls), capability (diagnose a level, run a real one-on-one), behavior (weekly one-on-ones, joint calls where he does not take over), environment (hand off his own small accounts, the same move as Case 1).
 
 #### Leader case 2 — The Scoreboard Manager
@@ -400,6 +540,7 @@ All **[Composite]** unless marked. Run each the same way: read the symptom, let 
 | Environment | Producers sit with their service work | Calendars and desks that make selling possible |
 
 - **The move:** Walk it down one level at a time, and say out loud what the agency will stop doing.
+- **Size of change:** Service agency to sales organization is out of the building (Learning III): 'transition of role, brand or identity.' The speech by itself was no change.
 
 ---
 
@@ -503,9 +644,10 @@ Most sales management lives in the top row. Leader cases 1–3 (Module 8) are wh
 
 | | Modules | Minutes |
 |---|---|---|
-| **Part A — See the levels** | 1–7 | ≈ 60 |
+| **Part A — See the levels** | 1–7 | ≈ 75 |
 | **Part B — Diagnose and lead** | 8–11 | ≈ 55 |
-| **Single-session cut (≈ 70 min)** | 1, 2, 3 (table only), 4, 5, two cases from 8, 9, close | |
+| **Part A held to 60** | Module 3: show both slides ("What it is" and "Spot it") for the level the room argues about, usually Beliefs & Values, and only "What it is" for the other five (saves about 8). Module 6: keep the spell checker, skip the five-sizes table (saves about 3). Module 7: the two-halves table and the two questions; leave the three producers for the workbook (saves about 4) | ≈ 60 |
+| **Single-session cut (≈ 70 min)** | 1, 2, 3 (summary table only), 4, 5, two cases from 8, 9, close | |
 | **Applied session — 7 Steps · Stop Fixing the Wrong Problem** | Same levels, rule and 24 statements, run on one stuck Step. Stands alone, or follows Part B. See [[Monday Mastermind — Dilts Stuck Diagnostic]] | ≈ 50 |
 
 ---
