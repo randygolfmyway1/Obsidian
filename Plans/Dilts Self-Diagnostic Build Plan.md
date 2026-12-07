@@ -10,8 +10,8 @@
 
 | Door | What it is | Where |
 |---|---|---|
-| Mini-course | Teaches the model: two Masterminds, 45 slides, 13-page workbook | [[Logical Levels Mini-Course — Outline]] |
-| 7 Steps session | Applies it: which Step is stuck, and at which level. One Mastermind, 19 slides, two-page worksheet | [[Monday Mastermind — Dilts Stuck Diagnostic]] |
+| Mini-course | Teaches the model: two Masterminds, 54 slides, 15-page workbook | [[Logical Levels Mini-Course — Outline]] |
+| 7 Steps session | Applies it: which Step is stuck, and at which level. One Mastermind, 20 slides, two-page worksheet | [[Monday Mastermind — Dilts Stuck Diagnostic]] |
 | Bignition tool | The same diagnostic, self-serve | [[Bignition — Dilts Self-Diagnostic Spec]] |
 
 All three use the same six levels, the same rule, the same 24 statements and the same six kinds of help.
@@ -27,6 +27,7 @@ All three use the same six levels, the same rule, the same 24 statements and the
 | Level read from language cues only | Level scored from 24 statements, confirmed with one question. Language is evidence and a mask check |
 | "Right fix" per level | One of Dilts' six kinds of help per level: guide, coach, teacher, mentor, sponsor, awakener |
 | Example lines mixed Randy's and ours | Randy's lines are marked and verbatim. Everything else is marked typical |
+| Each level had a one-line definition (v2.0) | v2.1: each level carries Dilts' own explanation from *A Brief History of Logical Levels*: his name for it, what it supplies, and what size of change it is |
 
 ---
 
@@ -81,14 +82,28 @@ Two ideas carry the whole product:
 
 ## The six levels (producer edition)
 
-| Level | Dilts' question | In a producer's week | Listen for (Dilts) | The fix that fails | The help that fits (Dilts' role) |
-|---|---|---|---|---|---|
-| Purpose | For whom? For what? | The larger system: family, the owner and his people, the agency after you | A flatness, not an objection | A bigger number, a new comp tier | **Awakener.** For whom, for what |
-| Identity | Who? | "The relationship guy." "A networker." "A service agency" | "I am a…" "I'm not a…" | Call blocks and quotas | **Sponsor.** Raise the identity; do not attack it |
-| Beliefs & Values | Why? | What I hold true, and what matters most. Gives or withholds permission | "if… then…," "one should…," "we have to…" | Another script, more accountability | **Mentor.** Honor the reason, ask the question that reopens it |
-| Capability | How? | The map that produces the right act when the buyer leaves the script | "know," "how," "am able," "think" | More dials | **Teacher.** Teach the map, then drill it |
-| Behavior | What? | One act you could film: the dial, the 5-Layer sent, the ask | Specific actions: "do," "act," "say" | More training, mindset work | **Coach.** One specific observation, one specific change |
-| Environment | Where? When? | The calendar, the book, the list, the market, who can hear you | Places, times, things, people | A pep talk | **Guide / caretaker.** Protect the block, move the accounts, load the list |
+| Level | Dilts' question | It supplies (Dilts) | In a producer's week | Listen for (Dilts) | The fix that fails | The help that fits (Dilts' role) |
+|---|---|---|---|---|---|---|
+| Purpose | For whom? For what? | Vision & Purpose | The larger system: family, the owner and his people, the agency after you | A flatness, not an objection | A bigger number, a new comp tier | **Awakener.** For whom, for what |
+| Identity | Who? | Role & Mission | "The relationship guy." "A networker." "A service agency" | "I am a…" "I'm not a…" | Call blocks and quotas | **Sponsor.** Raise the identity; do not attack it |
+| Beliefs & Values | Why? | Permission & Motivation | What I hold true, and what matters most. Gives or withholds permission | "if… then…," "one should…," "we have to…" | Another script, more accountability | **Mentor.** Honor the reason, ask the question that reopens it |
+| Capability | How? | Maps & Plans | The map that produces the right act when the buyer leaves the script | "know," "how," "am able," "think" | More dials | **Teacher.** Teach the map, then drill it |
+| Behavior | What? | Actions & Reactions | One act you could film: the dial, the 5-Layer sent, the ask | Specific actions: "do," "act," "say" | More training, mindset work | **Coach.** One specific observation, one specific change |
+| Environment | Where? When? | Constraints & Opportunities | The calendar, the book, the list, the market, who can hear you | Places, times, things, people | A pep talk | **Guide / caretaker.** Protect the block, move the accounts, load the list |
+
+**Dilts' explanation of each level** (his words, his name for it, the person and organization form, how much of you it takes, what changing it looks like) is in Module 3 of [[Logical Levels Mini-Course — Outline]] and in "Level explanations" in [[Bignition — Dilts Self-Diagnostic Spec]]. Source and verbatim text: [[Logical Levels — Dilts Sources]].
+
+**Five sizes of change** (Dilts' summary of Bateson's levels of learning). The fix has to be the same size as the problem.
+
+| Size | Bateson | Reaches | In an agency |
+|---|---|---|---|
+| A new world | Learning IV | Purpose | Rare. A new answer to "for whom?" that reorganizes everything under it. |
+| Out of the building | Learning III | Identity | From account manager with a producer's title to producer. From a service agency to a sales organization. |
+| A different box | Learning II | Beliefs & Values | Stop quoting, start winning. Same producer, same skills, a different game. |
+| Better in the same box | Learning I | Capability | A tighter script. A cleaner voicemail. More role-plays. This is the size training delivers. |
+| No change | Learning 0 | Behavior in its environment | The same week again. Renewals, service, the same forty clients. |
+
+Training delivers "better in the same box." Dilts' spell checker: "no amount of running the spell checker will be able to make the proper corrections" when the data is numbers. A belief needs a different box.
 
 ### The rule (hard product constraint)
 
@@ -235,8 +250,8 @@ Same brain, two doors. The Mastermind proves the language and the fixes in publi
 | Phase | Name | Outcome | Status |
 |---|---|---|---|
 | 0 | Language bank | Phrases per Step × level (1 · 3 · 4 seeded, four levels) | Seeded. Gaps listed above |
-| 1a | Mini-course | Outline, 45-slide deck, 13-page workbook | Built (v2) |
-| 1b | 7 Steps Mastermind session | Run-of-show, 19-slide deck, two-page worksheet | Built (v2) |
+| 1a | Mini-course | Outline, 54-slide deck, 15-page workbook | Built (v2.1: Dilts' explanation of each level added) |
+| 1b | 7 Steps Mastermind session | Run-of-show, 20-slide deck, two-page worksheet | Built (v2.1) |
 | 1c | Real cases | Replace composites with Randy's cases | Waiting on Randy: [[Logical Levels — Real Case Capture]] |
 | 2 | Field refine | Run the sessions; collect quotes and paper results; compare with the coach's call | Next |
 | 3 | Bignition self-diagnostic | Pick Step → own words → 24 statements → confirm → result | Spec written (v2) |

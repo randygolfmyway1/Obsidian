@@ -15,6 +15,7 @@ The Mastermind ships first to harden the language. This spec is the productizati
 | Level guessed from free-text cues | Level scored from 24 statements. Free text is kept as evidence and as a mask check |
 | "Wrong fix / right fix" | Wrong fix, plus one of Dilts' six kinds of help, matched to the level |
 | "Never drop down" | Find the highest level that is really stuck, shift it there, then build every level beneath it |
+| Result named the level and stopped (v2.0) | v2.1: the result explains the level, in Dilts' words and in one plain sentence, says what the level supplies, and tells the producer what size of change it is. Copy is in "Level explanations" below |
 
 ---
 
@@ -122,6 +123,8 @@ If the words point to a higher level than the lowest score, show both and ask th
 
 ### Screen 5 — Result
 - **Step** and **level** ("Step 3 · Beliefs & Values")
+- **What this level is:** Dilts' explanation, one plain sentence, and what the level supplies ("Beliefs & Values supply permission and motivation"). Copy from "Level explanations" below. A producer who is told "it's a belief" and does not know what a belief is, in this model, has been handed a label
+- **What size of change this is:** one line, from the same table ("Not gradual. A switch.")
 - **Six bars**, 0–8, lowest highlighted
 - **Evidence quote:** a snippet of their own words from Screen 2
 - **Wrong-fix warning** for that level
@@ -139,6 +142,27 @@ If the words point to a higher level than the lowest score, show both and ask th
 | Identity | Call blocks and quotas get the body, not the person | **Sponsor** | Do not attack the identity. Raise it so the Step becomes part of it |
 | Purpose | A bigger number or a new comp tier is more of what already stopped working | **Awakener** | For whom, for what. Widen the system they are part of |
 
+### Level explanations (result screen and Learning Center copy)
+
+Source: Robert Dilts, *A Brief History of Logical Levels* (Source 1 in [[Logical Levels — Dilts Sources]]). Text in quotation marks is his, verbatim, and is tested against the article by `Plans/Mastermind Assets/build/check_quotes.py`. The plain sentence, the producer line and the wording of the size line are ours. The same copy drives the "What it is" slide for each level in the course deck and workbook page 3 (`EXPLAIN` in `ll_common.py`), so change it there first.
+
+| Level | Dilts' name for it | It supplies | Dilts explains it | In one plain sentence | For a producer | What size of change this is |
+|---|---|---|---|---|---|---|
+| **Purpose** | Spiritual (shown as Purpose) | Vision & Purpose | "This level has to do with people's perceptions of the larger systems to which they belong and within which they participate… for whom or for what their actions are directed, providing a sense of vision, meaning and purpose for their actions, capabilities, beliefs and role identity." | What you are part of that is bigger than you, and who is better off because you did the work. | Your family. The owners you protect and the people on their payroll. The town those businesses keep going. | The top of Dilts' ladder. In practice it starts small: one honest answer to "for whom?" |
+| **Identity** | A. Who I Am | Role & Mission | "…the who behind the why, how, what, where and when." "It is our perception of our identity that organizes our beliefs, capabilities and behaviors into a single system." | Who you take yourself to be at work. Every other level is organized around it. | Role: "the relationship guy," "a networker," "a producer." Mission: what owners get because you are in that role. | Out of the building (Learning III): a "transition of role, brand or identity." Expect it to take a sponsor and more than one conversation. |
+| **Beliefs & Values** | B. My Belief system | Permission & Motivation | "Our values and beliefs provide the reinforcement (motivation and permission) that supports or inhibits particular capabilities and behaviors. Values and beliefs determine how events are given meaning, and are at the core of judgment and culture." | What you hold true and what matters most. They switch your skills on or off, and decide what a lost account means. | "Buyers buy on price." "You don't ask clients for favors." Each one decides which skills you are allowed to use. | A different box (Learning II): "rapid, discontinuous change." Not gradual. A switch, usually opened by a question and held by a proof. |
+| **Capability** | C. My Capabilities | Maps & Plans | "Capabilities have to do with the mental strategies and maps people develop to guide their specific behaviors… 'capability' involves mastery over an entire class of behavior—i.e., knowing how to do something within a variety of conditions." | The map in your head that picks the right move when the situation changes. | Knowing where to go when the CFO says "we're happy." Running the first call in your head before you are in the room. | Better in the same box (Bateson's Learning I): "gradual, incremental change." Teaching and practice. This is the one level training is built for. |
+| **Behavior** | D. What I Do or have Done | Actions & Reactions | "Behavior relates to the specific physical actions and reactions through which we interact with the people and environment around us." His question for it: "What are the particular patterns of work, interaction or communication?" | What a camera would catch you doing. Including what you did instead. | What happened between 8:00 and 9:30 on Tuesday. The dial. The 5-Layer sent. Or the email answered. | Dilts calls a repeated reaction "a reflex or habit," and the result "stuck in a rut." The change is one chosen action in place of a reaction, on the calendar. |
+| **Environment** | E. My Environment | Constraints & Opportunities | "The most fundamental level of influence on our relationships and interactions is the shared environment… Environmental factors determine the context and constraints under which people operate." | Everything outside you that you have to work with, and work around. | Your calendar, your list, your desk, the size of your book, the market you are selling into this year. | The smallest change on the list. Nothing about you has to change. Rearrange the week. |
+
+**Rules for this copy**
+
+- Show the level name the course uses. The top level is "Purpose" on screen; Dilts' word "spiritual" appears only inside his quote.
+- Keep his quote and our sentence visually distinct (his in italics with his name; ours in plain text).
+- "It supplies" follows Dilts' figures and body text. The printed table in the article has Mission and Permission & Motivation one row out of place; see the note in [[Logical Levels — Dilts Sources]].
+- Do not add the brain-anatomy mapping from the article (limbic system, immune system and so on). We do not teach it.
+- **Learning Center lessons:** one short lesson per level, in the same two beats as the deck. *What it is* (this table, plus "for an agency," "how much of you it takes" and "what changing it looks like" from Module 3 of the Outline). *Spot it* (where you see it, what it sounds like, the trap, the test). The result screen deep-links to the lesson for the diagnosed level.
+
 ### Screen 6 — Save and share
 - Save to the producer's profile or journal
 - Optional: share with my leader (producer chooses each time)
@@ -152,6 +176,8 @@ If the words point to a higher level than the lowest score, show both and ask th
 When a producer shares a result, the leader sees:
 
 - Step · level · the producer's own words
+- What that level is: Dilts' explanation and the plain sentence, from "Level explanations," so the leader and the producer are using the word the same way
+- The size of change it is, so the leader does not expect a belief to move the way a skill does
 - The kind of help to give, and the wrong fix to avoid
 - The six one-on-one questions, bottom up, with the instruction "Stop climbing when the answer changes register"
 
