@@ -11,11 +11,11 @@
 
 | Asset | Location |
 |---|---|
-| Deck (19 slides, speaker notes) | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem.pptx` |
+| Deck (20 slides, speaker notes) | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem.pptx` |
 | Producer worksheet (two pages, one sheet) | `Plans/Mastermind Assets/7-Steps-Stop-Fixing-the-Wrong-Problem-Worksheet.pdf` |
 | Generators | `Plans/Mastermind Assets/build/build_7steps_deck.py`, `build_7steps_worksheet.py` (shared content in `ll_common.py`) |
-| Google Slides | https://docs.google.com/presentation/d/1VWhxCjIlgYfSzwQPPU4UJD8H_8c9FZBsBA8xrmcm17g/edit |
-| PowerPoint (Drive) | https://docs.google.com/presentation/d/1QemSgiNNqxeHJNv7i7xP-oCV_FJDwjlg/edit |
+| Google Slides (v2.1) | https://docs.google.com/presentation/d/1xrwfzP3QlcVS-yiyM1xUVRroytzjB_oYMJJwe9b3GXk/edit |
+| PowerPoint (Drive, v2.1) | https://docs.google.com/presentation/d/1ER08pQQ_jP_Rgexy2lzUOIYHe8Omba6Q/edit |
 | Worksheet PDF (Drive) | https://drive.google.com/file/d/15CbqyJNEy940Oim47DFPs_Hv-gkfiafu/view |
 
 **Spine:** 7 Steps to 7 Figures + Robert Dilts' six levels: Environment → Behavior → Capability → Beliefs & Values → Identity → Purpose  
@@ -51,14 +51,25 @@ We were stuck with this producer at the behavior level: *use the 5-Layer.* When 
 
 Ask everyone to pick the one Step they know they should be doing and are not. It is their thread for the session.
 
-### 3. The six levels and the rule (8 min) · slides 5–7
-- **A stuck Step is one of six problems.** Walk the stack from the bottom, each level with Dilts' question and one line.
+### 3. The six levels and the rule (8 min) · slides 5–8
+- **A stuck Step is one of six problems.** Walk the stack from the bottom, each level with Dilts' question, what the level supplies, and one line.
+
+| Level | Dilts' question | It supplies [Dilts] | When it is the snag |
+|---|---|---|---|
+| Purpose | For whom? For what? | Vision & Purpose | No reason beyond the number |
+| Identity | Who? | Role & Mission | "That's not me" |
+| Beliefs & Values | Why? | Permission & Motivation | They can, and their own beliefs don't allow it |
+| Capability | How? | Maps & Plans | No map once the buyer leaves the script |
+| Behavior | What? | Actions & Reactions | A week of reactions, no chosen actions |
+| Environment | Where? When? | Constraints & Opportunities | No slot, no list, nowhere for service work to go |
+
 - **The rule:** Find the highest level that is really stuck. Shift it there. Then build every level beneath it.
 - **[Dilts]** "Changing something on an upper level would necessarily 'radiate' downward, precipitating change on the lower levels. Changing something on a lower level could, but would not necessarily, affect the upper levels."
+- **[Dilts] The spell checker (slide 7).** "If the data being checked… is not text but numbers and financial figures that need to be updated, no amount of running the spell checker will be able to make the proper corrections." Training delivers "better in the same box." A stuck belief needs a different box. That is why another script does not fix it. Dilts' full explanation of each level and the five sizes of change are in Module 3 and Module 6 of the [[Logical Levels Mini-Course — Outline]].
 - **Four moves:** Pick the Step → hear the level → test low, then climb → shift it, then build down.
 - **The first answer is usually lower than the real one.** "I got slammed" costs nothing to say. Stop climbing when the answer changes register: from logistics, to "should," to "I'm not."
 
-### 4. Quick reference and the four boxes (5 min) · slides 8–9
+### 4. Quick reference and the four boxes (5 min) · slides 9–10
 
 | Level | Listen for (Dilts) | The fix that fails | The help that fits |
 |---|---|---|---|
@@ -71,7 +82,7 @@ Ask everyone to pick the one Step they know they should be doing and are not. It
 
 **Behavior is not capability.** Behavior is the act; capability is the range. Four boxes: Performing, Ritual (activity without results), Withheld (can and doesn't; Randy's 5-Layer producer), Untrained.
 
-### 5. Worked example — Step 3 Prospecting (8 min) · slides 10–13
+### 5. Worked example — Step 3 Prospecting (8 min) · slides 11–14
 One Step, six ways to be stuck. **R** = Randy's line, verbatim. *Typical* = an illustration, not a quote.
 
 | Level | What you hear | The fix that fails | What helps |
@@ -85,7 +96,7 @@ One Step, six ways to be stuck. **R** = Randy's line, verbatim. *Typical* = an i
 
 **Ask the room:** *If you give "I'm more of a networker" another Bold Statement script, what happens?*
 
-### 6. Lightning examples (5 min) · slides 14–15
+### 6. Lightning examples (5 min) · slides 15–16
 
 **Step 1 · Goals [Randy]**
 - Behavior: "I'm too busy." "I'll do it when I can."
@@ -100,7 +111,7 @@ One Step, six ways to be stuck. **R** = Randy's line, verbatim. *Typical* = an i
 
 Test the lowest first (build the who-they-know map together). If the ask still doesn't happen, that was a mask. It is usually a belief: asking is taking.
 
-### 7. Live diagnostic exercise (15 min) · slides 16–18
+### 7. Live diagnostic exercise (15 min) · slides 17–19
 Two-page worksheet (PDF or chat):
 
 1. Circle the Step you're stuck on. Prefer 1, 3 or 4 today.
@@ -123,7 +134,7 @@ Two-page worksheet (PDF or chat):
 
 Then diagnose two or three producers live, using their own words.
 
-### 8. Close and homework (3 min) · slide 19
+### 8. Close and homework (3 min) · slide 20
 - Put the proof on the calendar or in Bignition today
 - Reply in the Mastermind thread: Step · Level · Proof
 - Leaders: write down the level before you prescribe anything
@@ -150,7 +161,11 @@ Then diagnose two or three producers live, using their own words.
 
 ---
 
-## Previous version (four levels, superseded)
+## Previous versions (superseded)
+
+**v2.0 (19 slides, before "what each level supplies" and the spell checker):** [Google Slides](https://docs.google.com/presentation/d/1VWhxCjIlgYfSzwQPPU4UJD8H_8c9FZBsBA8xrmcm17g/edit) · [PowerPoint](https://docs.google.com/presentation/d/1QemSgiNNqxeHJNv7i7xP-oCV_FJDwjlg/edit)
+
+**Four-level version:**
 
 22 slides and a one-page worksheet built on Behavior → Identity and "never solve a higher-level problem with a lower-level tool."
 

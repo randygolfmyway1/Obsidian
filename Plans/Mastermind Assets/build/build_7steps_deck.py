@@ -10,8 +10,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_deck import BOT, CW, HEAD, LM, TOP, W, Deck, box, card, chip, four_boxes, four_lines, level_table, text
-from ll_common import (CONFIRM, GOLD, INK, LEVELS, MUTE, NAVY, PROOFS, QUICK_REF, RULE, SOFT, STEPS, TOP_DOWN,
-                       WHITE, mix)
+from ll_common import (CONFIRM, EXPLAIN, GOLD, INK, LEVELS, MUTE, NAVY, PROOFS, QUICK_REF, RULE, SOFT,
+                       SPELL_CHECKER, STEPS, TOP_DOWN, WHITE, mix)
 
 FOOT = "7 Steps  ·  Stop Fixing the Wrong Problem  ·  The Wedge Group"
 
@@ -29,7 +29,7 @@ def build(paths):
         "This is the applied session. It uses the same six levels, the same rule and the same self-diagnostic "
         "as the Logical Levels mini-course, pointed at one question: which of the 7 Steps is stuck, and at "
         "which level?\n\nIt runs on its own in about 50 minutes, or as the third session after Parts A and B "
-        "of the course. If the room has had the course, move quickly through slides 5 to 9."))
+        "of the course. If the room has had the course, move quickly through slides 5 to 10."))
     text(s, LM, 1.15, 7.2, 0.35, "7 STEPS TO 7 FIGURES", size=14, bold=True, color=GOLD, fit=False)
     text(s, LM, 1.6, 7.3, 2.6, "Stop Fixing the Wrong Problem", size=58, font=HEAD, color=WHITE, ls=1.02)
     box(s, LM + 0.05, 4.3, 0.9, 0.05, fill=GOLD)
@@ -123,8 +123,13 @@ def build(paths):
 
     # 5 — six problems
     s = d.content("The big idea", "A stuck Step is one of six problems",
-                  source="Levels and questions: Robert Dilts  ·  Lines marked R: Randy’s field notes",
-                  notes=("Robert Dilts' six levels, each with its question. Walk it from the bottom. The lines for "
+                  source="Levels, questions and what each supplies: Robert Dilts  ·  Lines marked R: Randy’s field notes",
+                  notes=("Robert Dilts' six levels, each with its question and what it supplies. Walk it from the "
+                         "bottom. Environment supplies the constraints and opportunities. Behavior is the actions "
+                         "and reactions. Capability supplies the maps and plans. Beliefs and values supply "
+                         "permission and motivation, which is why a producer can know the script and not be allowed "
+                         "by his own beliefs to use it. Identity supplies role and mission. Purpose supplies the "
+                         "vision: for whom, for what.\n\nThe lines for "
                          "Behavior, Capability, Beliefs and Identity are verbatim from Randy's field notes. The "
                          "Environment and Purpose lines are typical, not quotes.\n\nSecond idea to plant: a stuck "
                          "producer is not broken. Their levels are lined up around something other than the goal, "
@@ -134,12 +139,15 @@ def build(paths):
         name, qu, col = LEVELS[key]
         cue, line_, randy, _, _ = QUICK_REF[key]
         yy = TOP + i * (rh + g)
-        box(s, LM, yy, 3.0, rh, fill=col, radius=0.08)
-        text(s, LM + 0.22, yy, 2.7, rh, name, size=18, bold=True, color=WHITE, anchor="m", fit=False)
-        card(s, LM + 3.1, yy, 2.9, rh)
-        text(s, LM + 3.28, yy, 2.6, rh, qu, size=16, color=col, bold=True, anchor="m", fit=False)
-        card(s, LM + 6.1, yy, CW - 6.1, rh)
-        text(s, LM + 6.32, yy, CW - 7.1, rh, line_, size=17, font=HEAD, italic=True, anchor="m")
+        box(s, LM, yy, 2.7, rh, fill=col, radius=0.08)
+        text(s, LM + 0.22, yy, 2.4, rh, name, size=18, bold=True, color=WHITE, anchor="m", fit=False)
+        card(s, LM + 2.8, yy, 3.5, rh)
+        text(s, LM + 2.98, yy, 3.2, rh,
+             [{"t": qu, "size": 15.5, "color": col, "bold": True, "gap": 1},
+              {"t": "Supplies " + EXPLAIN[key]["supplies"].lower().replace("&", "and"), "size": 12, "color": MUTE}],
+             anchor="m", ls=1.0, fit=False)
+        card(s, LM + 6.4, yy, CW - 6.4, rh)
+        text(s, LM + 6.6, yy, CW - 7.4, rh, line_, size=16.5, font=HEAD, italic=True, anchor="m")
         if randy:
             text(s, LM + CW - 0.6, yy, 0.45, rh, "R", size=12, bold=True, color=GOLD, anchor="m", align="c", fit=False)
 
@@ -164,7 +172,18 @@ def build(paths):
           {"t": "Robert Dilts", "size": 12, "bold": True, "color": mix(NAVY, WHITE, 0.6)}], anchor="t", ls=1.2)
     d.footer(s, dark=True)
 
-    # 7 — how you use it
+    # 7 — the spell checker
+    d.quote("Why another script doesn’t fix it", SPELL_CHECKER, "Robert Dilts, A Brief History of Logical Levels",
+            kicker="Training delivers “better in the same box.” A stuck belief needs a different box.",
+            notes=("Dilts' computer analogy. A spell checker 'makes corrective changes in a particular set of data.' "
+                   "If the data is numbers, you 'have to switch to a spread sheet.' He uses it to explain Gregory "
+                   "Bateson's sizes of change: gradual improvement 'within the box' (a tighter script, more "
+                   "role-plays), then the 'rapid, discontinuous' switch to a different box, 'e.g., change in "
+                   "policies, values or priorities.'\n\nRandy's 5-Layer question was a different box. Nothing about "
+                   "the tool changed. What it meant changed. Nothing is wrong with the spell checker. It is the "
+                   "wrong program for that data."), qsize=30)
+
+    # 8 — how you use it
     s = d.content("How you use it", "Four moves",
                   notes=("1. The Step keeps it concrete. 2. Write down their exact words before you interpret them. "
                          "3. People report the safest level first: 'I got slammed' costs nothing to say. So rule out "
@@ -191,7 +210,7 @@ def build(paths):
          [("Stop climbing when the answer changes register:  ", {"bold": True}),
           ("from logistics, to “should,” to “I’m not.”", {"font": HEAD, "italic": True})], size=18, anchor="m")
 
-    # 8 — quick reference
+    # 9 — quick reference
     s = d.content("Quick reference", "Hear the level. Match the help.",
                   source="Listening cues and six kinds of help: Robert Dilts",
                   notes=("The middle column is where most coaching goes wrong: the right effort at the wrong level. "
@@ -202,7 +221,7 @@ def build(paths):
                 {k: [{"t": QUICK_REF[k][0], "bold": True, "color": LEVELS[k][2]}, QUICK_REF[k][3], QUICK_REF[k][4]]
                  for k in TOP_DOWN}, size=13.5, chip_w=1.9)
 
-    # 9 — four boxes
+    # 10 — four boxes
     s = d.content("The one people confuse", "Are they doing it? Do they have the map?",
                   source="Our tool, built on Dilts’ behavior / capability distinction",
                   notes=("Behavior is one act you could film. Capability is the map that produces the right act when "
@@ -212,12 +231,12 @@ def build(paths):
                          "without a map is ritual."))
     four_boxes(s)
 
-    # 10 — section: Step 3
+    # 11 — section: Step 3
     d.section("Worked example", "Step 3 · Prospecting & Appointments",
               "One Step. Six ways to be stuck. Each one needs a different kind of help.",
               notes="About 8 minutes. Two table slides, then the question slide.")
 
-    # 11–12 — Step 3 through six levels
+    # 12–13 — Step 3 through six levels
     step3 = {
         "env": ([q("“Nobody gave me a list.”"), {"t": "Typical", "size": 10.5, "color": MUTE}],
                 "“You need to want it more.”",
@@ -264,7 +283,7 @@ def build(paths):
     level_table(s, LM, TOP - 0.1, CW, BOT - TOP + 0.1, ["pur", "idn", "bel"], cols,
                 {k: list(step3[k]) for k in ("pur", "idn", "bel")}, size=15, chip_w=2.1)
 
-    # 13 — the question
+    # 14 — the question
     s = d.slide(bg=NAVY, notes=(
         "Let the room answer. What they will say: he complies for a few weeks, the calls sound like a man "
         "waiting for the hour to end, and the block quietly dies. A script is a capability fix. A call block is "
@@ -278,7 +297,7 @@ def build(paths):
     text(s, LM, 5.5, CW, 0.6, "Right Step. Right tool. Wrong level.", size=20, color=mix(NAVY, WHITE, 0.75), align="c")
     d.footer(s, dark=True)
 
-    # 14 — Step 1 Goals
+    # 15 — Step 1 Goals
     s = d.content("Lightning example", "Step 1 · Goals", source="All lines: Randy’s field notes",
                   notes=("All of these lines are verbatim from Randy's notes. The Step 1 bank has no belief or "
                          "identity lines yet. Listen for them on this call and write them down.\n\nWatch: 'This is "
@@ -315,7 +334,7 @@ def build(paths):
           {"t": "Ask: “What’s your number, and what is it for?”", "font": HEAD, "italic": True, "size": 19,
            "color": mix(GOLD, WHITE, 0.45)}], size=16.5, color=WHITE, anchor="m", ls=1.2)
 
-    # 15 — Step 4 RHI
+    # 16 — Step 4 RHI
     s = d.content("Lightning example", "Step 4 · Red Hot Introductions", tag="All four lines: Randy’s field notes",
                   notes=("All four lines are verbatim from Randy's field notes on warm introductions. One producer "
                          "can say all four in the same conversation. Sort by testing the lowest first because it is "
@@ -324,7 +343,7 @@ def build(paths):
                          "positive intentions.' The wording of the move on the right is ours, not a Randy quote."))
     four_lines(s)
 
-    # 16 — your turn
+    # 17 — your turn
     s = d.content("Your turn", "The worksheet · 15 minutes",
                   notes=("Hand out or screen-share the two-page worksheet. Page 1 is the Step, their own words, and "
                          "the listening cues. Page 2 is the 24 statements and the lock. The 24 statements take about "
@@ -349,7 +368,7 @@ def build(paths):
           {"t": "Test the lower one first. It is cheap to rule out. If the stall survives that fix, the higher "
                 "one is the real one."}], size=16, anchor="m", ls=1.16)
 
-    # 17 — confirm
+    # 18 — confirm
     s = d.content("Confirm the level", "One question for each level",
                   notes=("If two levels tie, test the lower one first. The behavior question is the useful one to "
                          "slow down on: whichever part of it gets a 'no' names the real level. 'I don't know how' is "
@@ -358,7 +377,7 @@ def build(paths):
                 {k: [{"t": "“" + CONFIRM[k].replace("'", "’") + "”", "font": HEAD, "italic": True, "size": 18}] for k in TOP_DOWN},
                 head_h=0, chip_w=2.6)
 
-    # 18 — proofs
+    # 19 — proofs
     s = d.content("Lock it", "One proof inside 48 hours, at the level you named",
                   source="Examples. Write your own for your Step",
                   notes=("Question first, proof second, then build down. A proof at the wrong level proves nothing: "
@@ -368,7 +387,7 @@ def build(paths):
     level_table(s, LM, TOP, CW, BOT - TOP, TOP_DOWN, [("", 1.0)],
                 {k: [{"t": PROOFS[k], "size": 16.5}] for k in TOP_DOWN}, head_h=0, chip_w=2.6)
 
-    # 19 — close
+    # 20 — close
     s = d.slide(bg=NAVY, notes=(
         "Producers: the proof goes on the calendar or into Bignition before they leave the call. Reply in the "
         "Mastermind thread with Step, Level, Proof.\n\nLeaders: before you prescribe anything this week, write "
